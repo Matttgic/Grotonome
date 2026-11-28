@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T15:30:01.348084+01:00",
+  "generated_at": "2026-11-28T15:36:01.786034+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 91,
+  "unmatched": 89,
   "unpriced": 9,
   "shopping": [
     {
@@ -44,6 +44,15 @@
       "surebet": false
     },
     {
+      "match": "Manchester United – Brentford",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09575012800819249,
+      "surebet": false
+    },
+    {
       "match": "Auxerre – Marseille",
       "books": [
         "pmu",
@@ -62,6 +71,15 @@
       "surebet": false
     },
     {
+      "match": "Angers – Lens",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09824957651044608,
+      "surebet": false
+    },
+    {
       "match": "Lyon – AS Monaco",
       "books": [
         "pmu",
@@ -71,12 +89,12 @@
       "surebet": false
     },
     {
-      "match": "Angers – Lens",
+      "match": "Málaga – Athletic Bilbao",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09924643257976573,
+      "margin": 0.10023549270187204,
       "surebet": false
     },
     {
@@ -107,15 +125,6 @@
       "surebet": false
     },
     {
-      "match": "Manchester United – Brentford",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10224363450169904,
-      "surebet": false
-    },
-    {
       "match": "Le Havre – Strasbourg",
       "books": [
         "pmu",
@@ -140,15 +149,6 @@
         "netbet"
       ],
       "margin": 0.10479881111382827,
-      "surebet": false
-    },
-    {
-      "match": "Málaga – Athletic Bilbao",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10486083960288961,
       "surebet": false
     },
     {
@@ -195,7 +195,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.277
+      "elapsed_s": 0.417
     },
     {
       "name": "unibet",
@@ -209,9 +209,9 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 17, ligue 2: 0, premier league: 19, laliga: 20, serie a: 18, bundesliga: 15, champions league: 18",
-      "events": 107,
-      "elapsed_s": 3.922
+      "detail": "ligue 1: 17, ligue 2: 0, premier league: 19, laliga: 20, serie a: 18, bundesliga: 13, champions league: 18",
+      "events": 105,
+      "elapsed_s": 3.833
     },
     {
       "name": "netbet",
@@ -219,15 +219,15 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 9 (page partielle), laliga: 8 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 33,
-      "elapsed_s": 5.829
+      "elapsed_s": 6.706
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "485 matchs listés sur 10 page(s), prix chargés après appariement",
-      "events": 485,
-      "elapsed_s": 6.17
+      "detail": "476 matchs listés sur 10 page(s), prix chargés après appariement",
+      "events": 476,
+      "elapsed_s": 5.719
     },
     {
       "name": "matchbook",
@@ -243,7 +243,7 @@
       "ok": true,
       "detail": "935 matchs nommés sur 72 h, prix après appariement",
       "events": 935,
-      "elapsed_s": 1.688
+      "elapsed_s": 0.742
     },
     {
       "name": "the-odds-api",
@@ -257,9 +257,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": false,
-      "detail": "0 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 6.544
+      "elapsed_s": 4.017
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.791
+      "elapsed_s": 0.733
     }
   ],
   "performance": {
