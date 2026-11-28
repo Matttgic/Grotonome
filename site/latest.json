@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T17:48:57.878747+01:00",
+  "generated_at": "2026-11-28T17:54:57.747619+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 93,
-  "unpriced": 6,
+  "unmatched": 95,
+  "unpriced": 8,
   "shopping": [
     {
       "match": "AS Rome – Monza",
@@ -14,16 +14,6 @@
         "netbet"
       ],
       "margin": 0.08289855072463781,
-      "surebet": false
-    },
-    {
-      "match": "Real Madrid – Alaves",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.08344058344058336,
       "surebet": false
     },
     {
@@ -37,16 +27,6 @@
       "surebet": false
     },
     {
-      "match": "Elche – Atletico Madrid",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.08786374915407169,
-      "surebet": false
-    },
-    {
       "match": "Inter Milan – Genoa",
       "books": [
         "winamax",
@@ -56,21 +36,22 @@
       "surebet": false
     },
     {
+      "match": "Real Madrid – Alaves",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.0916305916305915,
+      "surebet": false
+    },
+    {
       "match": "Deportivo La Corogne – FC Barcelone",
       "books": [
         "winamax",
         "netbet"
       ],
       "margin": 0.09263188918361331,
-      "surebet": false
-    },
-    {
-      "match": "Torino – Lazio Rome",
-      "books": [
-        "winamax",
-        "netbet"
-      ],
-      "margin": 0.09265244559362218,
       "surebet": false
     },
     {
@@ -110,6 +91,16 @@
         "netbet"
       ],
       "margin": 0.10035491922643502,
+      "surebet": false
+    },
+    {
+      "match": "Elche – Atletico Madrid",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10042701165826395,
       "surebet": false
     },
     {
@@ -196,6 +187,15 @@
       ],
       "margin": 0.11100142757342879,
       "surebet": false
+    },
+    {
+      "match": "Torino – Lazio Rome",
+      "books": [
+        "winamax",
+        "netbet"
+      ],
+      "margin": 0.11261186761489972,
+      "surebet": false
     }
   ],
   "sources": [
@@ -203,9 +203,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "20 matchs de football avant-match dans la page publique",
-      "events": 20,
-      "elapsed_s": 0.58
+      "detail": "22 matchs de football avant-match dans la page publique",
+      "events": 22,
+      "elapsed_s": 0.43
     },
     {
       "name": "unibet",
@@ -221,7 +221,7 @@
       "ok": true,
       "detail": "ligue 1: 16, ligue 2: 0, premier league: 17, laliga: 19, serie a: 18, bundesliga: 13, champions league: 18",
       "events": 101,
-      "elapsed_s": 3.27
+      "elapsed_s": 3.279
     },
     {
       "name": "netbet",
@@ -229,7 +229,7 @@
       "ok": true,
       "detail": "ligue 1: 7 (page partielle), premier league: 7 (page partielle), laliga: 7 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 29,
-      "elapsed_s": 4.15
+      "elapsed_s": 4.184
     },
     {
       "name": "smarkets",
@@ -237,7 +237,7 @@
       "ok": true,
       "detail": "357 matchs listés sur 8 page(s), prix chargés après appariement",
       "events": 357,
-      "elapsed_s": 3.983
+      "elapsed_s": 3.98
     },
     {
       "name": "matchbook",
@@ -245,15 +245,15 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.309
+      "elapsed_s": 0.304
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "635 matchs nommés sur 72 h, prix après appariement",
-      "events": 635,
-      "elapsed_s": 0.576
+      "detail": "642 matchs nommés sur 72 h, prix après appariement",
+      "events": 642,
+      "elapsed_s": 0.56
     },
     {
       "name": "the-odds-api",
@@ -269,7 +269,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.209
+      "elapsed_s": 5.993
     },
     {
       "name": "olybet",
@@ -301,7 +301,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.442
+      "elapsed_s": 0.173
     }
   ],
   "performance": {
