@@ -17838,3 +17838,4 @@
 {"at": "2026-11-28T16:42:57.928929+00:00", "kind": "book", "source": "winamax", "competition": "LaLiga", "home": "Elche", "away": "Atletico Madrid", "kickoff": "2026-11-28T17:30:00+00:00", "odds": [5.6, 4.2, 1.43], "probs": null}
 {"at": "2026-11-28T16:42:57.928929+00:00", "kind": "book", "source": "pmu", "competition": "bundesliga", "home": "VfB Stuttgart", "away": "Eintracht Frankfurt", "kickoff": "2026-11-28T17:30:00+00:00", "odds": [1.68, 4.0, 3.5], "probs": null, "movement_at": "2026-11-28T16:41:42+00:00"}
 {"at": "2026-11-28T16:42:57.928929+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Torino", "away": "Lazio Rome", "kickoff": "2026-11-28T17:00:00+00:00", "odds": [3.5, 3.3, 1.95], "probs": null}
+{"at": "2026-11-28T16:48:57.878747+00:00", "kind": "book", "source": "winamax", "competition": "Eliteserien", "home": "Rosenborg", "away": "Molde", "kickoff": "2026-11-28T17:00:00+00:00", "odds": [1.52, 4.3, 3.9], "probs": null}
