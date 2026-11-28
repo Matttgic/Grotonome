@@ -1,15 +1,9 @@
 {
-  "generated_at": "2026-11-28T19:30:58.001173+01:00",
+  "generated_at": "2026-11-28T19:36:57.538284+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [
-    {
-      "match": "SC Austria Lustenau – Rapid Vienne",
-      "bookmaker": "winamax",
-      "reason": "coup d'envoi passé"
-    }
-  ],
+  "skipped": [],
   "unmatched": 85,
   "unpriced": 0,
   "shopping": [
@@ -80,13 +74,23 @@
       "surebet": false
     },
     {
+      "match": "Everton – Liverpool",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09470803782936033,
+      "surebet": false
+    },
+    {
       "match": "Le Mans – Lille",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.09649122807017552,
+      "margin": 0.09490995039781613,
       "surebet": false
     },
     {
@@ -116,16 +120,6 @@
         "netbet"
       ],
       "margin": 0.10056880788588107,
-      "surebet": false
-    },
-    {
-      "match": "Everton – Liverpool",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10177664033233191,
       "surebet": false
     },
     {
@@ -209,9 +203,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "19 matchs de football avant-match dans la page publique",
-      "events": 19,
-      "elapsed_s": 0.612
+      "detail": "18 matchs de football avant-match dans la page publique",
+      "events": 18,
+      "elapsed_s": 0.479
     },
     {
       "name": "unibet",
@@ -227,7 +221,7 @@
       "ok": true,
       "detail": "ligue 1: 16, ligue 2: 0, premier league: 16, laliga: 18, serie a: 17, bundesliga: 12, champions league: 18",
       "events": 97,
-      "elapsed_s": 3.377
+      "elapsed_s": 3.263
     },
     {
       "name": "netbet",
@@ -235,15 +229,15 @@
       "ok": true,
       "detail": "ligue 1: 7 (page partielle), premier league: 6 (page partielle), laliga: 6 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 26,
-      "elapsed_s": 4.022
+      "elapsed_s": 4.376
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "328 matchs listés sur 7 page(s), prix chargés après appariement",
-      "events": 328,
-      "elapsed_s": 3.523
+      "detail": "327 matchs listés sur 7 page(s), prix chargés après appariement",
+      "events": 327,
+      "elapsed_s": 3.062
     },
     {
       "name": "matchbook",
@@ -251,7 +245,7 @@
       "ok": true,
       "detail": "1 matchs avec liquidité suffisante sur la page reçue",
       "events": 1,
-      "elapsed_s": 0.409
+      "elapsed_s": 0.509
     },
     {
       "name": "pinnacle",
@@ -259,7 +253,7 @@
       "ok": true,
       "detail": "569 matchs nommés sur 72 h, prix après appariement",
       "events": 569,
-      "elapsed_s": 0.518
+      "elapsed_s": 0.488
     },
     {
       "name": "the-odds-api",
@@ -275,7 +269,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 5.178
+      "elapsed_s": 4.231
     },
     {
       "name": "olybet",
@@ -307,7 +301,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.169
+      "elapsed_s": 0.156
     }
   ],
   "performance": {
