@@ -1,17 +1,11 @@
 {
-  "generated_at": "2026-11-28T18:00:57.286157+01:00",
+  "generated_at": "2026-11-28T18:06:57.267916+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [
-    {
-      "match": "Torino – Lazio Rome",
-      "bookmaker": "winamax",
-      "reason": "coup d'envoi passé"
-    }
-  ],
-  "unmatched": 89,
-  "unpriced": 4,
+  "skipped": [],
+  "unmatched": 92,
+  "unpriced": 3,
   "shopping": [
     {
       "match": "AS Rome – Monza",
@@ -30,25 +24,6 @@
         "netbet"
       ],
       "margin": 0.08744939271255059,
-      "surebet": false
-    },
-    {
-      "match": "Inter Milan – Genoa",
-      "books": [
-        "winamax",
-        "netbet"
-      ],
-      "margin": 0.08999831750256204,
-      "surebet": false
-    },
-    {
-      "match": "Elche – Atletico Madrid",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09017223910840944,
       "surebet": false
     },
     {
@@ -80,6 +55,15 @@
       "surebet": false
     },
     {
+      "match": "Inter Milan – Genoa",
+      "books": [
+        "winamax",
+        "netbet"
+      ],
+      "margin": 0.09313114958276247,
+      "surebet": false
+    },
+    {
       "match": "Auxerre – Marseille",
       "books": [
         "winamax",
@@ -90,13 +74,32 @@
       "surebet": false
     },
     {
+      "match": "Elche – Atletico Madrid",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09523809523809534,
+      "surebet": false
+    },
+    {
       "match": "Everton – Liverpool",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.09812567282594276,
+      "margin": 0.09649122807017552,
+      "surebet": false
+    },
+    {
+      "match": "Ipswich Town – Aston Villa",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09833231855754443,
       "surebet": false
     },
     {
@@ -126,15 +129,6 @@
         "netbet"
       ],
       "margin": 0.10075380266523082,
-      "surebet": false
-    },
-    {
-      "match": "Ipswich Town – Aston Villa",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10164141414141414,
       "surebet": false
     },
     {
@@ -181,7 +175,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.11028850899627596,
+      "margin": 0.1050550817341862,
       "surebet": false
     },
     {
@@ -209,9 +203,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "20 matchs de football avant-match dans la page publique",
-      "events": 20,
-      "elapsed_s": 0.655
+      "detail": "22 matchs de football avant-match dans la page publique",
+      "events": 22,
+      "elapsed_s": 0.4
     },
     {
       "name": "unibet",
@@ -225,9 +219,9 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 16, ligue 2: 0, premier league: 17, laliga: 19, serie a: 18, bundesliga: 13, champions league: 18",
-      "events": 101,
-      "elapsed_s": 3.283
+      "detail": "ligue 1: 16, ligue 2: 0, premier league: 17, laliga: 19, serie a: 17, bundesliga: 13, champions league: 18",
+      "events": 100,
+      "elapsed_s": 3.43
     },
     {
       "name": "netbet",
@@ -235,15 +229,15 @@
       "ok": true,
       "detail": "ligue 1: 7 (page partielle), premier league: 7 (page partielle), laliga: 7 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 28,
-      "elapsed_s": 4.308
+      "elapsed_s": 3.921
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "353 matchs listés sur 8 page(s), prix chargés après appariement",
-      "events": 353,
-      "elapsed_s": 3.558
+      "detail": "346 matchs listés sur 7 page(s), prix chargés après appariement",
+      "events": 346,
+      "elapsed_s": 3.578
     },
     {
       "name": "matchbook",
@@ -251,7 +245,7 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.385
+      "elapsed_s": 0.31
     },
     {
       "name": "pinnacle",
@@ -259,7 +253,7 @@
       "ok": true,
       "detail": "613 matchs nommés sur 72 h, prix après appariement",
       "events": 613,
-      "elapsed_s": 0.576
+      "elapsed_s": 0.519
     },
     {
       "name": "the-odds-api",
@@ -275,7 +269,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.284
+      "elapsed_s": 5.245
     },
     {
       "name": "olybet",
@@ -307,7 +301,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.159
+      "elapsed_s": 0.157
     }
   ],
   "performance": {
