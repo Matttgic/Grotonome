@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T19:18:57.261303+01:00",
+  "generated_at": "2026-11-28T19:24:57.144033+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 86,
+  "unmatched": 87,
   "unpriced": 0,
   "shopping": [
     {
@@ -194,15 +194,15 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "18 matchs de football avant-match dans la page publique",
-      "events": 18,
-      "elapsed_s": 0.397
+      "detail": "19 matchs de football avant-match dans la page publique",
+      "events": 19,
+      "elapsed_s": 0.482
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "HTTP 403",
+      "detail": "recul jusqu'à 2026-11-28T20:18:57.261303+00:00 après HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -212,7 +212,7 @@
       "ok": true,
       "detail": "ligue 1: 16, ligue 2: 0, premier league: 16, laliga: 18, serie a: 17, bundesliga: 12, champions league: 18",
       "events": 97,
-      "elapsed_s": 3.321
+      "elapsed_s": 3.252
     },
     {
       "name": "netbet",
@@ -220,7 +220,7 @@
       "ok": true,
       "detail": "ligue 1: 7 (page partielle), premier league: 6 (page partielle), laliga: 6 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 26,
-      "elapsed_s": 4.357
+      "elapsed_s": 4.128
     },
     {
       "name": "smarkets",
@@ -228,23 +228,23 @@
       "ok": true,
       "detail": "327 matchs listés sur 7 page(s), prix chargés après appariement",
       "events": 327,
-      "elapsed_s": 2.962
+      "elapsed_s": 3.01
     },
     {
       "name": "matchbook",
       "kind": "sharp",
-      "ok": false,
-      "detail": "0 matchs avec liquidité suffisante sur la page reçue",
-      "events": 0,
-      "elapsed_s": 0.415
+      "ok": true,
+      "detail": "2 matchs avec liquidité suffisante sur la page reçue",
+      "events": 2,
+      "elapsed_s": 0.515
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "570 matchs nommés sur 72 h, prix après appariement",
-      "events": 570,
-      "elapsed_s": 0.512
+      "detail": "572 matchs nommés sur 72 h, prix après appariement",
+      "events": 572,
+      "elapsed_s": 0.476
     },
     {
       "name": "the-odds-api",
@@ -260,31 +260,31 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.766
+      "elapsed_s": 4.163
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-11-28T20:18:57.261303+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.064
+      "elapsed_s": 0.0
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-11-28T20:18:57.261303+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.114
+      "elapsed_s": 0.0
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
+      "detail": "recul jusqu'à 2026-11-28T20:18:57.261303+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.117
+      "elapsed_s": 0.0
     },
     {
       "name": "vbet",
@@ -292,7 +292,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.252
+      "elapsed_s": 0.17
     }
   ],
   "performance": {
