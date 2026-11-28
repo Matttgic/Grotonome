@@ -661,3 +661,4 @@
 {"home": "Levante", "away": "Racing Santander", "kickoff": "2026-11-27T20:00:00+00:00", "observed_at": "2026-11-27T19:57:59.822736+00:00", "fair_p": [0.4878580267196351, 0.2410783676887654, 0.27106360559159953], "sources": ["pinnacle"]}
 {"home": "Real Betis", "away": "Rayo Vallecano", "kickoff": "2026-11-28T13:00:00+00:00", "observed_at": "2026-11-28T12:48:01.894631+00:00", "fair_p": [0.6037702056131995, 0.22286948483696895, 0.1733603095498315], "sources": ["smarkets", "pinnacle"]}
 {"home": "Real Betis", "away": "Rayo Vallecano", "kickoff": "2026-11-28T13:00:00+00:00", "observed_at": "2026-11-28T12:54:01.830538+00:00", "fair_p": [0.6184813546411472, 0.21493133996598507, 0.1665873053928677], "sources": ["smarkets", "pinnacle"]}
+{"home": "Real Betis", "away": "Rayo Vallecano", "kickoff": "2026-11-28T13:05:00+00:00", "observed_at": "2026-11-28T13:00:01.943986+00:00", "fair_p": [0.6139215095854662, 0.21589882565492322, 0.17017966475961052], "sources": ["smarkets"]}
