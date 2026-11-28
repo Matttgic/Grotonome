@@ -1,11 +1,17 @@
 {
-  "generated_at": "2026-11-28T18:24:57.984199+01:00",
+  "generated_at": "2026-11-28T18:30:57.410769+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [],
-  "unmatched": 93,
-  "unpriced": 4,
+  "skipped": [
+    {
+      "match": "Charlotte FC – Chicago Fire",
+      "bookmaker": "winamax",
+      "reason": "coup d'envoi passé"
+    }
+  ],
+  "unmatched": 87,
+  "unpriced": 0,
   "shopping": [
     {
       "match": "AS Rome – Monza",
@@ -64,16 +70,6 @@
       "surebet": false
     },
     {
-      "match": "Elche – Atletico Madrid",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09275793650793651,
-      "surebet": false
-    },
-    {
       "match": "Auxerre – Marseille",
       "books": [
         "winamax",
@@ -81,6 +77,16 @@
         "netbet"
       ],
       "margin": 0.09394863971523004,
+      "surebet": false
+    },
+    {
+      "match": "Le Mans – Lille",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09649122807017552,
       "surebet": false
     },
     {
@@ -111,25 +117,6 @@
         "netbet"
       ],
       "margin": 0.10056880788588107,
-      "surebet": false
-    },
-    {
-      "match": "Le Mans – Lille",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10075380266523082,
-      "surebet": false
-    },
-    {
-      "match": "Ipswich Town – Aston Villa",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10180435404304,
       "surebet": false
     },
     {
@@ -204,9 +191,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "23 matchs de football avant-match dans la page publique",
-      "events": 23,
-      "elapsed_s": 0.65
+      "detail": "19 matchs de football avant-match dans la page publique",
+      "events": 19,
+      "elapsed_s": 0.399
     },
     {
       "name": "unibet",
@@ -220,25 +207,25 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 16, ligue 2: 0, premier league: 17, laliga: 19, serie a: 17, bundesliga: 13, champions league: 18",
-      "events": 100,
-      "elapsed_s": 3.44
+      "detail": "ligue 1: 16, ligue 2: 0, premier league: 16, laliga: 18, serie a: 17, bundesliga: 12, champions league: 18",
+      "events": 97,
+      "elapsed_s": 3.278
     },
     {
       "name": "netbet",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 7 (page partielle), premier league: 7 (page partielle), laliga: 7 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
-      "events": 28,
-      "elapsed_s": 4.158
+      "detail": "ligue 1: 7 (page partielle), premier league: 6 (page partielle), laliga: 6 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
+      "events": 26,
+      "elapsed_s": 4.119
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "345 matchs listés sur 7 page(s), prix chargés après appariement",
-      "events": 345,
-      "elapsed_s": 2.886
+      "detail": "339 matchs listés sur 7 page(s), prix chargés après appariement",
+      "events": 339,
+      "elapsed_s": 3.402
     },
     {
       "name": "matchbook",
@@ -246,15 +233,15 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.406
+      "elapsed_s": 0.384
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "614 matchs nommés sur 72 h, prix après appariement",
-      "events": 614,
-      "elapsed_s": 0.484
+      "detail": "600 matchs nommés sur 72 h, prix après appariement",
+      "events": 600,
+      "elapsed_s": 0.499
     },
     {
       "name": "the-odds-api",
@@ -270,7 +257,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.283
+      "elapsed_s": 5.304
     },
     {
       "name": "olybet",
@@ -302,7 +289,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.171
+      "elapsed_s": 0.15
     }
   ],
   "performance": {
