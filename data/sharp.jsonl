@@ -819,3 +819,4 @@
 {"home": "Fulham", "away": "Bournemouth", "kickoff": "2026-11-29T14:05:00+00:00", "observed_at": "2026-11-29T14:03:44.324124+00:00", "fair_p": [0.33428530127114164, 0.28020748226468073, 0.3855072164641777], "sources": ["pinnacle"]}
 {"home": "Sunderland", "away": "Tottenham", "kickoff": "2026-11-29T14:05:00+00:00", "observed_at": "2026-11-29T14:03:44.324124+00:00", "fair_p": [0.241, 0.27590000000000003, 0.4831], "sources": ["smarkets"]}
 {"home": "SC Freiburg", "away": "RB Leipzig", "kickoff": "2026-11-29T14:30:00+00:00", "observed_at": "2026-11-29T14:15:44.588478+00:00", "fair_p": [0.3730280909453033, 0.2594767760256087, 0.367495133029088], "sources": ["smarkets", "pinnacle"]}
+{"home": "SC Freiburg", "away": "RB Leipzig", "kickoff": "2026-11-29T14:30:00+00:00", "observed_at": "2026-11-29T14:21:44.126684+00:00", "fair_p": [0.3773921139649665, 0.2571154798750124, 0.3654924061600211], "sources": ["smarkets", "pinnacle"]}
