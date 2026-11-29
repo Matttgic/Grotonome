@@ -832,3 +832,4 @@
 {"home": "Arsenal", "away": "Manchester City", "kickoff": "2026-11-29T16:35:00+00:00", "observed_at": "2026-11-29T16:27:44.840815+00:00", "fair_p": [0.47396844560369344, 0.254288319917858, 0.2717432344784486], "sources": ["matchbook", "pinnacle"]}
 {"home": "Arsenal", "away": "Manchester City", "kickoff": "2026-11-29T16:30:00+00:00", "observed_at": "2026-11-29T16:27:44.840815+00:00", "fair_p": [0.47396844560369344, 0.254288319917858, 0.2717432344784486], "sources": ["matchbook", "pinnacle"]}
 {"home": "Roma", "away": "Monza", "kickoff": "2026-11-29T17:00:00+00:00", "observed_at": "2026-11-29T16:45:44.581077+00:00", "fair_p": [0.7894569489501282, 0.13355440751333003, 0.07698864353654182], "sources": ["smarkets", "pinnacle"]}
+{"home": "Roma", "away": "Monza", "kickoff": "2026-11-29T17:00:00+00:00", "observed_at": "2026-11-29T16:51:44.730831+00:00", "fair_p": [0.7878744725036015, 0.1335477027978367, 0.07857782469856173], "sources": ["smarkets", "pinnacle"]}
