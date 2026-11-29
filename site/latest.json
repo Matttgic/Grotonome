@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:10:36.006419+01:00",
+  "generated_at": "2026-11-29T23:16:35.658131+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -44,6 +44,15 @@
       "surebet": false
     },
     {
+      "match": "Tottenham – Fulham",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.1080206730579556,
+      "surebet": false
+    },
+    {
       "match": "FC Barcelone – Atlético Madrid",
       "books": [
         "pmu",
@@ -68,15 +77,6 @@
         "netbet"
       ],
       "margin": 0.10881067402806543,
-      "surebet": false
-    },
-    {
-      "match": "Tottenham – Fulham",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10972482292599528,
       "surebet": false
     },
     {
@@ -125,6 +125,24 @@
       "surebet": false
     },
     {
+      "match": "Bournemouth – Brighton",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.11619248534589466,
+      "surebet": false
+    },
+    {
+      "match": "Juventus – Udinese",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.11708346100360623,
+      "surebet": false
+    },
+    {
       "match": "Genoa – Torino",
       "books": [
         "pmu",
@@ -140,15 +158,6 @@
         "netbet"
       ],
       "margin": 0.11766031719853776,
-      "surebet": false
-    },
-    {
-      "match": "Juventus – Udinese",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.11772901428073834,
       "surebet": false
     },
     {
@@ -177,15 +186,6 @@
       ],
       "margin": 0.11938323075904966,
       "surebet": false
-    },
-    {
-      "match": "Toulouse – PSG",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.12167777061394092,
-      "surebet": false
     }
   ],
   "sources": [
@@ -195,7 +195,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.313
+      "elapsed_s": 0.682
     },
     {
       "name": "unibet",
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 5, premier league: 10, laliga: 13, serie a: 12, bundesliga: 9, champions league: 18",
       "events": 76,
-      "elapsed_s": 3.919
+      "elapsed_s": 3.881
     },
     {
       "name": "netbet",
@@ -219,7 +219,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 7 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 33,
-      "elapsed_s": 4.944
+      "elapsed_s": 5.308
     },
     {
       "name": "smarkets",
@@ -227,7 +227,7 @@
       "ok": true,
       "detail": "163 matchs listés sur 4 page(s), prix chargés après appariement",
       "events": 163,
-      "elapsed_s": 1.803
+      "elapsed_s": 1.896
     },
     {
       "name": "matchbook",
@@ -235,7 +235,7 @@
       "ok": true,
       "detail": "10 matchs avec liquidité suffisante sur la page reçue",
       "events": 10,
-      "elapsed_s": 0.553
+      "elapsed_s": 0.538
     },
     {
       "name": "pinnacle",
@@ -243,7 +243,7 @@
       "ok": true,
       "detail": "186 matchs nommés sur 72 h, prix après appariement",
       "events": 186,
-      "elapsed_s": 0.348
+      "elapsed_s": 0.359
     },
     {
       "name": "the-odds-api",
@@ -259,7 +259,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.076
+      "elapsed_s": 4.134
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.462
+      "elapsed_s": 0.336
     }
   ],
   "performance": {
@@ -309,7 +309,7 @@
     "clv_high": 0.12394554909100708,
     "clv_note": null,
     "flat_stake": true,
-    "results_note": "E0 2526: ok; F1 2526: ok; SP1 2526: ok; I1 2526: ok; D1 2526: HTTP 0; E0 2627: ok; F1 2627: ok; SP1 2627: ok; I1 2627: ok; D1 2627: ok"
+    "results_note": "E0 2526: ok; F1 2526: ok; SP1 2526: ok; I1 2526: ok; D1 2526: ok; E0 2627: ok; F1 2627: ok; SP1 2627: ok; I1 2627: ok; D1 2627: ok"
   },
   "historical_notice": "Contrôle historique (Bet365 contre Pinnacle, ouverture puis clôture, saisons 2021-2026, cinq grands championnats, test à partir de juillet 2024) : au seuil 0 %, n=128, ROI +1,2 %, CLV moyenne −0,6 %, intervalle de confiance très large et qui contient zéro. Au seuil 2 %, n=27, CLV −4,0 %. Ce n'est pas un avantage démontré. Bet365 n'est pas un bookmaker ANJ : c'est un proxy de book « soft », faute d'historique public des cotes françaises.",
   "notice": "Grotonome ne place aucun pari. Les cotes absentes restent absentes."
