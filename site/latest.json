@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T14:27:44.187345+01:00",
+  "generated_at": "2026-11-29T14:33:44.325714+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 80,
+  "unmatched": 87,
   "unpriced": 0,
   "shopping": [
     {
@@ -14,7 +14,16 @@
         "netbet",
         "betclic"
       ],
-      "margin": 0.07927511085405814,
+      "margin": 0.07330282227307405,
+      "surebet": false
+    },
+    {
+      "match": "Sunderland – Tottenham",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09630281094611504,
       "surebet": false
     },
     {
@@ -24,15 +33,6 @@
         "netbet"
       ],
       "margin": 0.09743710495819302,
-      "surebet": false
-    },
-    {
-      "match": "Sunderland – Tottenham",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09993348764200372,
       "surebet": false
     },
     {
@@ -124,7 +124,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.297
+      "elapsed_s": 0.191
     },
     {
       "name": "unibet",
@@ -140,7 +140,7 @@
       "ok": true,
       "detail": "ligue 1: 12, ligue 2: 0, premier league: 15, laliga: 16, serie a: 15, bundesliga: 12, champions league: 18",
       "events": 88,
-      "elapsed_s": 3.537
+      "elapsed_s": 3.66
     },
     {
       "name": "netbet",
@@ -148,31 +148,31 @@
       "ok": true,
       "detail": "ligue 1: 6 (page partielle), premier league: 6 (page partielle), laliga: 4 (page partielle), serie a: 5 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 21,
-      "elapsed_s": 3.795
+      "elapsed_s": 4.201
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "260 matchs listés sur 6 page(s), prix chargés après appariement",
-      "events": 260,
-      "elapsed_s": 3.278
+      "detail": "248 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 248,
+      "elapsed_s": 2.382
     },
     {
       "name": "matchbook",
       "kind": "sharp",
-      "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.404
+      "ok": false,
+      "detail": "0 matchs avec liquidité suffisante sur la page reçue",
+      "events": 0,
+      "elapsed_s": 0.394
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
-      "ok": true,
-      "detail": "522 matchs nommés sur 72 h, prix après appariement",
-      "events": 522,
-      "elapsed_s": 0.633
+      "ok": false,
+      "detail": "HTTP 401",
+      "events": 0,
+      "elapsed_s": 0.172
     },
     {
       "name": "the-odds-api",
@@ -188,7 +188,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.116
+      "elapsed_s": 4.309
     },
     {
       "name": "olybet",
@@ -220,7 +220,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.262
+      "elapsed_s": 0.501
     }
   ],
   "performance": {
