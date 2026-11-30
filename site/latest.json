@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T22:31:26.375192+01:00",
+  "generated_at": "2026-11-30T22:37:26.292840+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 122,
+  "unmatched": 121,
   "unpriced": 0,
   "shopping": [
     {
@@ -204,9 +204,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "21 matchs de football avant-match dans la page publique",
-      "events": 21,
-      "elapsed_s": 0.94
+      "detail": "20 matchs de football avant-match dans la page publique",
+      "events": 20,
+      "elapsed_s": 0.955
     },
     {
       "name": "unibet",
@@ -222,7 +222,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 9, premier league: 20, laliga: 12, serie a: 20, bundesliga: 9, champions league: 18",
       "events": 97,
-      "elapsed_s": 3.77
+      "elapsed_s": 3.784
     },
     {
       "name": "netbet",
@@ -230,7 +230,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 6 (page partielle), serie a: 6 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 31,
-      "elapsed_s": 5.736
+      "elapsed_s": 5.602
     },
     {
       "name": "smarkets",
@@ -238,7 +238,7 @@
       "ok": true,
       "detail": "189 matchs listés sur 4 page(s), prix chargés après appariement",
       "events": 189,
-      "elapsed_s": 2.411
+      "elapsed_s": 2.031
     },
     {
       "name": "matchbook",
@@ -246,15 +246,15 @@
       "ok": true,
       "detail": "10 matchs avec liquidité suffisante sur la page reçue",
       "events": 10,
-      "elapsed_s": 0.73
+      "elapsed_s": 0.931
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "261 matchs nommés sur 72 h, prix après appariement",
-      "events": 261,
-      "elapsed_s": 0.307
+      "detail": "262 matchs nommés sur 72 h, prix après appariement",
+      "events": 262,
+      "elapsed_s": 0.319
     },
     {
       "name": "the-odds-api",
@@ -302,7 +302,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.317
+      "elapsed_s": 0.326
     }
   ],
   "performance": {
