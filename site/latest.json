@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:42:24.722563+01:00",
+  "generated_at": "2026-11-30T17:48:24.150708+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -195,7 +195,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.298
+      "elapsed_s": 0.595
     },
     {
       "name": "unibet",
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 8, premier league: 20, laliga: 13, serie a: 12, bundesliga: 9, champions league: 18",
       "events": 89,
-      "elapsed_s": 4.019
+      "elapsed_s": 3.945
     },
     {
       "name": "netbet",
@@ -219,7 +219,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 7 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 34,
-      "elapsed_s": 4.987
+      "elapsed_s": 5.402
     },
     {
       "name": "smarkets",
@@ -227,23 +227,23 @@
       "ok": true,
       "detail": "196 matchs listés sur 4 page(s), prix chargés après appariement",
       "events": 196,
-      "elapsed_s": 1.754
+      "elapsed_s": 2.105
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "9 matchs avec liquidité suffisante sur la page reçue",
-      "events": 9,
-      "elapsed_s": 0.659
+      "detail": "8 matchs avec liquidité suffisante sur la page reçue",
+      "events": 8,
+      "elapsed_s": 0.828
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "267 matchs nommés sur 72 h, prix après appariement",
-      "events": 267,
-      "elapsed_s": 0.412
+      "detail": "268 matchs nommés sur 72 h, prix après appariement",
+      "events": 268,
+      "elapsed_s": 0.385
     },
     {
       "name": "the-odds-api",
@@ -259,7 +259,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.315
+      "elapsed_s": 4.273
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.569
+      "elapsed_s": 0.616
     }
   ],
   "performance": {
