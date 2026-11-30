@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:24:24.276509+01:00",
+  "generated_at": "2026-11-30T15:30:24.679641+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -8,30 +8,12 @@
   "unpriced": 0,
   "shopping": [
     {
-      "match": "Chelsea – Crystal Palace",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09448624411004714,
-      "surebet": false
-    },
-    {
       "match": "Brentford – Arsenal",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09604341963572183,
-      "surebet": false
-    },
-    {
-      "match": "Liverpool – Sunderland",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09776572046141285,
+      "margin": 0.09190263288623934,
       "surebet": false
     },
     {
@@ -53,12 +35,12 @@
       "surebet": false
     },
     {
-      "match": "FC Barcelone – Atlético Madrid",
+      "match": "Chelsea – Crystal Palace",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09891151144748833,
+      "margin": 0.09878620971032248,
       "surebet": false
     },
     {
@@ -67,7 +49,16 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.1000477252220342,
+      "margin": 0.0999526360972145,
+      "surebet": false
+    },
+    {
+      "match": "Liverpool – Sunderland",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10024420024420011,
       "surebet": false
     },
     {
@@ -76,16 +67,16 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.10310990338164272,
+      "margin": 0.10070605722779646,
       "surebet": false
     },
     {
-      "match": "Coventry City – Ipswich Town",
+      "match": "FC Barcelone – Atlético Madrid",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.10610077027987463,
+      "margin": 0.10161456866610341,
       "surebet": false
     },
     {
@@ -94,7 +85,16 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.10995475113122177,
+      "margin": 0.1029649595687332,
+      "surebet": false
+    },
+    {
+      "match": "Coventry City – Ipswich Town",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10396273745592133,
       "surebet": false
     },
     {
@@ -103,7 +103,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.11121829914035208,
+      "margin": 0.10814893143010029,
       "surebet": false
     },
     {
@@ -116,30 +116,21 @@
       "surebet": false
     },
     {
-      "match": "Lille – Auxerre",
+      "match": "Juventus – Udinese",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.11850054707197577,
+      "margin": 0.11901085704482517,
       "surebet": false
     },
     {
-      "match": "Marseille – Nice",
+      "match": "Troyes – Lyon",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.12011903808684976,
-      "surebet": false
-    },
-    {
-      "match": "Rayo Vallecano – Levante",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.12231335915546437,
+      "margin": 0.1205764376438534,
       "surebet": false
     },
     {
@@ -158,6 +149,15 @@
         "netbet"
       ],
       "margin": 0.12249176400119799,
+      "surebet": false
+    },
+    {
+      "match": "Marseille – Nice",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.12318840579710155,
       "surebet": false
     },
     {
@@ -195,7 +195,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.692
+      "elapsed_s": 0.601
     },
     {
       "name": "unibet",
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 8, premier league: 20, laliga: 13, serie a: 12, bundesliga: 9, champions league: 18",
       "events": 89,
-      "elapsed_s": 3.917
+      "elapsed_s": 3.903
     },
     {
       "name": "netbet",
@@ -219,31 +219,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 7 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 34,
-      "elapsed_s": 4.778
+      "elapsed_s": 5.494
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "197 matchs listés sur 4 page(s), prix chargés après appariement",
-      "events": 197,
-      "elapsed_s": 2.055
+      "detail": "201 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 201,
+      "elapsed_s": 2.316
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "11 matchs avec liquidité suffisante sur la page reçue",
-      "events": 11,
-      "elapsed_s": 0.856
+      "detail": "7 matchs avec liquidité suffisante sur la page reçue",
+      "events": 7,
+      "elapsed_s": 0.806
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "265 matchs nommés sur 72 h, prix après appariement",
-      "events": 265,
-      "elapsed_s": 0.508
+      "detail": "269 matchs nommés sur 72 h, prix après appariement",
+      "events": 269,
+      "elapsed_s": 0.496
     },
     {
       "name": "the-odds-api",
@@ -259,7 +259,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.213
+      "elapsed_s": 4.276
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.38
+      "elapsed_s": 0.379
     }
   ],
   "performance": {
