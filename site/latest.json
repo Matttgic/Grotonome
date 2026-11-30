@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:49:26.961275+01:00",
+  "generated_at": "2026-11-30T21:55:26.277316+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -206,7 +206,7 @@
       "ok": true,
       "detail": "18 matchs de football avant-match dans la page publique",
       "events": 18,
-      "elapsed_s": 0.487
+      "elapsed_s": 0.94
     },
     {
       "name": "unibet",
@@ -222,7 +222,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 9, premier league: 20, laliga: 12, serie a: 20, bundesliga: 9, champions league: 18",
       "events": 97,
-      "elapsed_s": 3.947
+      "elapsed_s": 3.776
     },
     {
       "name": "netbet",
@@ -230,7 +230,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 6 (page partielle), serie a: 6 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 31,
-      "elapsed_s": 5.638
+      "elapsed_s": 5.836
     },
     {
       "name": "smarkets",
@@ -238,7 +238,7 @@
       "ok": true,
       "detail": "188 matchs listés sur 4 page(s), prix chargés après appariement",
       "events": 188,
-      "elapsed_s": 2.487
+      "elapsed_s": 2.536
     },
     {
       "name": "matchbook",
@@ -246,7 +246,7 @@
       "ok": true,
       "detail": "7 matchs avec liquidité suffisante sur la page reçue",
       "events": 7,
-      "elapsed_s": 0.426
+      "elapsed_s": 0.648
     },
     {
       "name": "pinnacle",
@@ -254,7 +254,7 @@
       "ok": true,
       "detail": "266 matchs nommés sur 72 h, prix après appariement",
       "events": 266,
-      "elapsed_s": 5.66
+      "elapsed_s": 0.321
     },
     {
       "name": "the-odds-api",
@@ -270,7 +270,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.332
+      "elapsed_s": 4.218
     },
     {
       "name": "olybet",
@@ -302,7 +302,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.736
+      "elapsed_s": 0.323
     }
   ],
   "performance": {
