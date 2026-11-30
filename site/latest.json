@@ -1,18 +1,22 @@
 {
-  "generated_at": "2026-11-30T20:31:26.714879+01:00",
+  "generated_at": "2026-11-30T20:37:26.844776+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [
-    {
-      "match": "Catanzaro – Avellino",
-      "bookmaker": "winamax",
-      "reason": "coup d'envoi passé"
-    }
-  ],
+  "skipped": [],
   "unmatched": 108,
   "unpriced": 0,
   "shopping": [
+    {
+      "match": "Brentford – Arsenal",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.07645861744222393,
+      "surebet": false
+    },
     {
       "match": "Liverpool – Sunderland",
       "books": [
@@ -43,15 +47,6 @@
       "surebet": false
     },
     {
-      "match": "Brentford – Arsenal",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09190263288623934,
-      "surebet": false
-    },
-    {
       "match": "FC Barcelone – Atletico Madrid",
       "books": [
         "winamax",
@@ -62,6 +57,15 @@
       "surebet": false
     },
     {
+      "match": "Cagliari – Milan AC",
+      "books": [
+        "winamax",
+        "netbet"
+      ],
+      "margin": 0.09210053611894109,
+      "surebet": false
+    },
+    {
       "match": "Chelsea – Crystal Palace",
       "books": [
         "winamax",
@@ -69,6 +73,15 @@
         "netbet"
       ],
       "margin": 0.09350079744816586,
+      "surebet": false
+    },
+    {
+      "match": "Espanyol Barcelone – Getafe",
+      "books": [
+        "winamax",
+        "netbet"
+      ],
+      "margin": 0.09895315925466663,
       "surebet": false
     },
     {
@@ -88,24 +101,6 @@
         "netbet"
       ],
       "margin": 0.10009476427386876,
-      "surebet": false
-    },
-    {
-      "match": "Cagliari – Milan AC",
-      "books": [
-        "winamax",
-        "netbet"
-      ],
-      "margin": 0.10023549270187204,
-      "surebet": false
-    },
-    {
-      "match": "Espanyol Barcelone – Getafe",
-      "books": [
-        "winamax",
-        "netbet"
-      ],
-      "margin": 0.10154173312068049,
       "surebet": false
     },
     {
@@ -206,7 +201,7 @@
       "ok": true,
       "detail": "16 matchs de football avant-match dans la page publique",
       "events": 16,
-      "elapsed_s": 1.002
+      "elapsed_s": 0.998
     },
     {
       "name": "unibet",
@@ -230,23 +225,23 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 7 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 33,
-      "elapsed_s": 5.846
+      "elapsed_s": 5.385
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "191 matchs listés sur 4 page(s), prix chargés après appariement",
-      "events": 191,
-      "elapsed_s": 2.178
+      "detail": "189 matchs listés sur 4 page(s), prix chargés après appariement",
+      "events": 189,
+      "elapsed_s": 2.069
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "12 matchs avec liquidité suffisante sur la page reçue",
-      "events": 12,
-      "elapsed_s": 0.698
+      "detail": "11 matchs avec liquidité suffisante sur la page reçue",
+      "events": 11,
+      "elapsed_s": 0.691
     },
     {
       "name": "pinnacle",
@@ -254,7 +249,7 @@
       "ok": true,
       "detail": "259 matchs nommés sur 72 h, prix après appariement",
       "events": 259,
-      "elapsed_s": 0.331
+      "elapsed_s": 0.392
     },
     {
       "name": "the-odds-api",
@@ -302,7 +297,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.819
+      "elapsed_s": 0.319
     }
   ],
   "performance": {
