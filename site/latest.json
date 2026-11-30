@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:53:36.314014+01:00",
+  "generated_at": "2026-11-30T13:59:36.927964+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -130,7 +130,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.11938323075904966,
+      "margin": 0.12011903808684976,
       "surebet": false
     },
     {
@@ -140,6 +140,15 @@
         "netbet"
       ],
       "margin": 0.12126392080214132,
+      "surebet": false
+    },
+    {
+      "match": "Paris FC – Le Mans",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.1224851468341539,
       "surebet": false
     },
     {
@@ -177,15 +186,6 @@
       ],
       "margin": 0.12496625327159716,
       "surebet": false
-    },
-    {
-      "match": "Paris FC – Le Mans",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.12522112494632887,
-      "surebet": false
     }
   ],
   "sources": [
@@ -195,13 +195,13 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.927
+      "elapsed_s": 0.752
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "recul jusqu'à 2026-11-30T12:53:36.851798+00:00 après HTTP 403",
+      "detail": "HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 6, premier league: 20, laliga: 13, serie a: 12, bundesliga: 9, champions league: 18",
       "events": 87,
-      "elapsed_s": 4.261
+      "elapsed_s": 4.083
     },
     {
       "name": "netbet",
@@ -219,15 +219,15 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 7 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 34,
-      "elapsed_s": 4.736
+      "elapsed_s": 6.937
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "211 matchs listés sur 5 page(s), prix chargés après appariement",
-      "events": 211,
-      "elapsed_s": 2.552
+      "detail": "210 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 210,
+      "elapsed_s": 2.634
     },
     {
       "name": "matchbook",
@@ -235,7 +235,7 @@
       "ok": true,
       "detail": "6 matchs avec liquidité suffisante sur la page reçue",
       "events": 6,
-      "elapsed_s": 0.715
+      "elapsed_s": 0.657
     },
     {
       "name": "pinnacle",
@@ -243,7 +243,7 @@
       "ok": true,
       "detail": "282 matchs nommés sur 72 h, prix après appariement",
       "events": 282,
-      "elapsed_s": 0.334
+      "elapsed_s": 0.367
     },
     {
       "name": "the-odds-api",
@@ -259,31 +259,31 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.02
+      "elapsed_s": 4.055
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-11-30T12:53:36.851798+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.149
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-11-30T12:53:36.851798+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.108
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-11-30T12:53:36.851798+00:00 après HTTP 403",
+      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.392
     },
     {
       "name": "vbet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.261
+      "elapsed_s": 0.332
     }
   ],
   "performance": {
