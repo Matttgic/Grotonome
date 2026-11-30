@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:01:26.943408+01:00",
+  "generated_at": "2026-11-30T20:07:26.139593+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -36,16 +36,6 @@
       "surebet": false
     },
     {
-      "match": "Chelsea – Crystal Palace",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09350079744816586,
-      "surebet": false
-    },
-    {
       "match": "Real Sociedad – Real Madrid",
       "books": [
         "winamax",
@@ -65,12 +55,39 @@
       "surebet": false
     },
     {
+      "match": "Cagliari – Milan AC",
+      "books": [
+        "winamax",
+        "netbet"
+      ],
+      "margin": 0.09649465774751009,
+      "surebet": false
+    },
+    {
+      "match": "Chelsea – Crystal Palace",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09878620971032248,
+      "surebet": false
+    },
+    {
       "match": "FC Barcelone – Atlético Madrid",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.09891151144748833,
+      "surebet": false
+    },
+    {
+      "match": "Espanyol Barcelone – Getafe",
+      "books": [
+        "winamax",
+        "netbet"
+      ],
+      "margin": 0.09895315925466663,
       "surebet": false
     },
     {
@@ -90,24 +107,6 @@
         "netbet"
       ],
       "margin": 0.09947089947089949,
-      "surebet": false
-    },
-    {
-      "match": "Espanyol Barcelone – Getafe",
-      "books": [
-        "winamax",
-        "netbet"
-      ],
-      "margin": 0.09985823143717876,
-      "surebet": false
-    },
-    {
-      "match": "Cagliari – Milan AC",
-      "books": [
-        "winamax",
-        "netbet"
-      ],
-      "margin": 0.10023549270187204,
       "surebet": false
     },
     {
@@ -197,15 +196,15 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "16 matchs de football avant-match dans la page publique",
-      "events": 16,
-      "elapsed_s": 0.956
+      "detail": "15 matchs de football avant-match dans la page publique",
+      "events": 15,
+      "elapsed_s": 0.952
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "HTTP 403",
+      "detail": "recul jusqu'à 2026-11-30T21:01:26.943408+00:00 après HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -215,7 +214,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 8, premier league: 20, laliga: 13, serie a: 11, bundesliga: 9, champions league: 18",
       "events": 88,
-      "elapsed_s": 3.78
+      "elapsed_s": 3.768
     },
     {
       "name": "netbet",
@@ -223,23 +222,23 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 7 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 33,
-      "elapsed_s": 5.55
+      "elapsed_s": 5.164
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "196 matchs listés sur 4 page(s), prix chargés après appariement",
-      "events": 196,
-      "elapsed_s": 2.168
+      "detail": "192 matchs listés sur 4 page(s), prix chargés après appariement",
+      "events": 192,
+      "elapsed_s": 2.139
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "10 matchs avec liquidité suffisante sur la page reçue",
-      "events": 10,
-      "elapsed_s": 0.659
+      "detail": "11 matchs avec liquidité suffisante sur la page reçue",
+      "events": 11,
+      "elapsed_s": 1.0
     },
     {
       "name": "pinnacle",
@@ -247,7 +246,7 @@
       "ok": true,
       "detail": "262 matchs nommés sur 72 h, prix après appariement",
       "events": 262,
-      "elapsed_s": 0.429
+      "elapsed_s": 0.419
     },
     {
       "name": "the-odds-api",
@@ -263,31 +262,31 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.205
+      "elapsed_s": 4.333
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-11-30T21:01:26.943408+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.183
+      "elapsed_s": 0.0
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-11-30T21:01:26.943408+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.328
+      "elapsed_s": 0.0
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
+      "detail": "recul jusqu'à 2026-11-30T21:01:26.943408+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.188
+      "elapsed_s": 0.0
     },
     {
       "name": "vbet",
@@ -295,7 +294,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.32
+      "elapsed_s": 0.306
     }
   ],
   "performance": {
