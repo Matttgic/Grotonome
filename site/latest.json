@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:22:07.704027+01:00",
+  "generated_at": "2026-12-01T20:28:07.799018+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -45,21 +45,21 @@
       "surebet": false
     },
     {
+      "match": "Aston Villa – Everton",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09813963997891095,
+      "surebet": false
+    },
+    {
       "match": "Chelsea – Crystal Palace",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.09878620971032248,
-      "surebet": false
-    },
-    {
-      "match": "Aston Villa – Everton",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09931932017637735,
       "surebet": false
     },
     {
@@ -197,13 +197,13 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.441
+      "elapsed_s": 0.465
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-01T19:27:51.445681+00:00 après HTTP 403",
+      "detail": "HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -213,7 +213,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 20, laliga: 22, serie a: 20, bundesliga: 9, champions league: 18",
       "events": 116,
-      "elapsed_s": 3.875
+      "elapsed_s": 3.861
     },
     {
       "name": "netbet",
@@ -221,31 +221,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 8 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 37,
-      "elapsed_s": 5.627
+      "elapsed_s": 5.257
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "230 matchs listés sur 5 page(s), prix chargés après appariement",
-      "events": 230,
-      "elapsed_s": 2.496
+      "detail": "229 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 229,
+      "elapsed_s": 2.418
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "11 matchs avec liquidité suffisante sur la page reçue",
-      "events": 11,
-      "elapsed_s": 0.507
+      "detail": "10 matchs avec liquidité suffisante sur la page reçue",
+      "events": 10,
+      "elapsed_s": 0.503
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "291 matchs nommés sur 72 h, prix après appariement",
-      "events": 291,
-      "elapsed_s": 0.597
+      "detail": "294 matchs nommés sur 72 h, prix après appariement",
+      "events": 294,
+      "elapsed_s": 0.513
     },
     {
       "name": "the-odds-api",
@@ -261,31 +261,31 @@
       "ok": true,
       "detail": "2 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 2,
-      "elapsed_s": 3.892
+      "elapsed_s": 3.864
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-01T19:27:51.445681+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.081
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-01T19:27:51.445681+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.164
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-01T19:27:51.445681+00:00 après HTTP 403",
+      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.284
     },
     {
       "name": "vbet",
@@ -293,7 +293,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.25
+      "elapsed_s": 0.542
     }
   ],
   "performance": {
