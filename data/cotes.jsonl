@@ -20587,3 +20587,6 @@
 {"at": "2026-12-02T01:28:48.800692+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Marseille", "away": "Nice", "kickoff": "2026-12-06T19:45:00+00:00", "odds": [1.82, 3.65, 3.35], "probs": null}
 {"at": "2026-12-02T01:34:49.046054+00:00", "kind": "book", "source": "netbet", "competition": "premier league", "home": "Hull City", "away": "Nottingham Forest", "kickoff": "2026-12-02T19:30:00+00:00", "odds": [3.7, 3.3, 1.85], "probs": null}
 {"at": "2026-12-02T01:34:49.046054+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Séville", "away": "Malaga", "kickoff": "2026-12-07T20:00:00+00:00", "odds": [1.36, 4.2, 6.5], "probs": null}
+{"at": "2026-12-02T01:46:48.342523+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Strasbourg", "away": "Lorient", "kickoff": "2026-12-05T19:45:00+00:00", "odds": [1.93, 3.2, 3.4], "probs": null}
+{"at": "2026-12-02T01:46:48.342523+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Rayo Vallecano", "away": "Levante", "kickoff": "2026-12-05T15:15:00+00:00", "odds": [1.67, 3.65, 4.0], "probs": null}
+{"at": "2026-12-02T01:46:48.342523+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Osasuna", "away": "Elche", "kickoff": "2026-12-06T13:00:00+00:00", "odds": [1.93, 3.3, 3.3], "probs": null}
