@@ -1,12 +1,21 @@
 {
-  "generated_at": "2026-12-02T20:25:18.836094+01:00",
+  "generated_at": "2026-12-02T20:31:18.583758+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 116,
-  "unpriced": 5,
+  "unmatched": 111,
+  "unpriced": 1,
   "shopping": [
+    {
+      "match": "Bournemouth – Brighton",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09230233368164398,
+      "surebet": false
+    },
     {
       "match": "Tottenham – Fulham",
       "books": [
@@ -17,12 +26,12 @@
       "surebet": false
     },
     {
-      "match": "Bournemouth – Brighton",
+      "match": "Brentford – Arsenal",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09832000662158236,
+      "margin": 0.1011830479708482,
       "surebet": false
     },
     {
@@ -31,7 +40,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.09891151144748833,
+      "margin": 0.10161456866610341,
       "surebet": false
     },
     {
@@ -40,16 +49,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.10066588327457882,
-      "surebet": false
-    },
-    {
-      "match": "Hull City – Nottingham Forest",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10165282527275687,
+      "margin": 0.10243264341624991,
       "surebet": false
     },
     {
@@ -62,30 +62,12 @@
       "surebet": false
     },
     {
-      "match": "Liverpool – Sunderland",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.1034188034188035,
-      "surebet": false
-    },
-    {
       "match": "Lens – Le Havre",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.10422605651412842,
-      "surebet": false
-    },
-    {
-      "match": "Brentford – Arsenal",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10649725017624201,
       "surebet": false
     },
     {
@@ -113,15 +95,6 @@
         "netbet"
       ],
       "margin": 0.11087061087061079,
-      "surebet": false
-    },
-    {
-      "match": "Chelsea – Crystal Palace",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.11128595156919308,
       "surebet": false
     },
     {
@@ -186,6 +159,24 @@
       ],
       "margin": 0.11832611832611839,
       "surebet": false
+    },
+    {
+      "match": "Osasuna – Elche",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.12092669235526388,
+      "surebet": false
+    },
+    {
+      "match": "Strasbourg – Lorient",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.12208156458459674,
+      "surebet": false
     }
   ],
   "sources": [
@@ -195,7 +186,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.282
+      "elapsed_s": 0.294
     },
     {
       "name": "unibet",
@@ -209,41 +200,41 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 18, ligue 2: 9, premier league: 19, laliga: 21, serie a: 20, bundesliga: 15, champions league: 18",
-      "events": 120,
-      "elapsed_s": 3.905
+      "detail": "ligue 1: 18, ligue 2: 9, premier league: 15, laliga: 21, serie a: 20, bundesliga: 15, champions league: 18",
+      "events": 116,
+      "elapsed_s": 4.008
     },
     {
       "name": "netbet",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 9 (page partielle), premier league: 9 (page partielle), laliga: 7 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
-      "events": 35,
-      "elapsed_s": 5.275
+      "detail": "ligue 1: 9 (page partielle), premier league: 5 (page partielle), laliga: 7 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
+      "events": 31,
+      "elapsed_s": 5.144
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "402 matchs listés sur 9 page(s), prix chargés après appariement",
-      "events": 402,
-      "elapsed_s": 4.647
+      "detail": "396 matchs listés sur 8 page(s), prix chargés après appariement",
+      "events": 396,
+      "elapsed_s": 4.18
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "11 matchs avec liquidité suffisante sur la page reçue",
-      "events": 11,
-      "elapsed_s": 0.663
+      "detail": "5 matchs avec liquidité suffisante sur la page reçue",
+      "events": 5,
+      "elapsed_s": 0.439
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "426 matchs nommés sur 72 h, prix après appariement",
-      "events": 426,
-      "elapsed_s": 0.574
+      "detail": "421 matchs nommés sur 72 h, prix après appariement",
+      "events": 421,
+      "elapsed_s": 0.602
     },
     {
       "name": "the-odds-api",
