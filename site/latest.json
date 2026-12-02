@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:28:48.800692+01:00",
+  "generated_at": "2026-12-02T02:34:49.046054+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -109,21 +109,21 @@
       "surebet": false
     },
     {
-      "match": "Hull City – Nottingham Forest",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.1122559938264025,
-      "surebet": false
-    },
-    {
       "match": "Marseille – Nice",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.11327822465404358,
+      "surebet": false
+    },
+    {
+      "match": "Hull City – Nottingham Forest",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.11384111384111373,
       "surebet": false
     },
     {
@@ -197,13 +197,13 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.319
+      "elapsed_s": 0.478
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-02T01:34:07.832307+00:00 après HTTP 403",
+      "detail": "HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -213,7 +213,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 19, laliga: 22, serie a: 20, bundesliga: 10, champions league: 18",
       "events": 116,
-      "elapsed_s": 3.973
+      "elapsed_s": 4.158
     },
     {
       "name": "netbet",
@@ -221,15 +221,15 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 9 (page partielle), laliga: 8 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 5.385
+      "elapsed_s": 5.278
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "206 matchs listés sur 5 page(s), prix chargés après appariement",
-      "events": 206,
-      "elapsed_s": 2.563
+      "detail": "203 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 203,
+      "elapsed_s": 3.161
     },
     {
       "name": "matchbook",
@@ -237,15 +237,15 @@
       "ok": true,
       "detail": "9 matchs avec liquidité suffisante sur la page reçue",
       "events": 9,
-      "elapsed_s": 0.795
+      "elapsed_s": 0.868
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "271 matchs nommés sur 72 h, prix après appariement",
-      "events": 271,
-      "elapsed_s": 0.393
+      "detail": "275 matchs nommés sur 72 h, prix après appariement",
+      "events": 275,
+      "elapsed_s": 0.48
     },
     {
       "name": "the-odds-api",
@@ -261,31 +261,31 @@
       "ok": true,
       "detail": "2 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 2,
-      "elapsed_s": 4.051
+      "elapsed_s": 4.057
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-02T01:34:07.832307+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.183
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-02T01:34:07.832307+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.104
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-02T01:34:07.832307+00:00 après HTTP 403",
+      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.358
     },
     {
       "name": "vbet",
@@ -293,7 +293,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.621
+      "elapsed_s": 0.391
     }
   ],
   "performance": {
