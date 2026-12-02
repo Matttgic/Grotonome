@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T14:54:18.667995+01:00",
+  "generated_at": "2026-12-02T15:00:18.461027+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 143,
-  "unpriced": 5,
+  "unmatched": 144,
+  "unpriced": 6,
   "shopping": [
     {
       "match": "Liverpool – Sunderland",
@@ -24,6 +24,16 @@
         "netbet"
       ],
       "margin": 0.085002750253103,
+      "surebet": false
+    },
+    {
+      "match": "FC Barcelone – Atletico Madrid",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.08579274272638115,
       "surebet": false
     },
     {
@@ -55,16 +65,6 @@
         "netbet"
       ],
       "margin": 0.08976202261138733,
-      "surebet": false
-    },
-    {
-      "match": "FC Barcelone – Atletico Madrid",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09045112781954878,
       "surebet": false
     },
     {
@@ -157,16 +157,6 @@
       "surebet": false
     },
     {
-      "match": "Paris FC – Le Mans",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10269296474607859,
-      "surebet": false
-    },
-    {
       "match": "Marseille – Nice",
       "books": [
         "winamax",
@@ -202,6 +192,15 @@
       ],
       "margin": 0.11272375423318826,
       "surebet": false
+    },
+    {
+      "match": "Rennes – Brest",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.11506037821827286,
+      "surebet": false
     }
   ],
   "sources": [
@@ -209,9 +208,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "37 matchs de football avant-match dans la page publique",
-      "events": 37,
-      "elapsed_s": 0.963
+      "detail": "36 matchs de football avant-match dans la page publique",
+      "events": 36,
+      "elapsed_s": 0.512
     },
     {
       "name": "unibet",
@@ -227,7 +226,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 19, laliga: 22, serie a: 20, bundesliga: 10, champions league: 18",
       "events": 116,
-      "elapsed_s": 3.769
+      "elapsed_s": 3.952
     },
     {
       "name": "netbet",
@@ -235,31 +234,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 9 (page partielle), laliga: 8 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 6.006
+      "elapsed_s": 5.739
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "309 matchs listés sur 7 page(s), prix chargés après appariement",
-      "events": 309,
-      "elapsed_s": 3.995
+      "detail": "318 matchs listés sur 7 page(s), prix chargés après appariement",
+      "events": 318,
+      "elapsed_s": 4.131
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "1 matchs avec liquidité suffisante sur la page reçue",
-      "events": 1,
-      "elapsed_s": 1.025
+      "detail": "2 matchs avec liquidité suffisante sur la page reçue",
+      "events": 2,
+      "elapsed_s": 0.694
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "376 matchs nommés sur 72 h, prix après appariement",
-      "events": 376,
-      "elapsed_s": 0.383
+      "detail": "383 matchs nommés sur 72 h, prix après appariement",
+      "events": 383,
+      "elapsed_s": 0.423
     },
     {
       "name": "the-odds-api",
@@ -275,7 +274,7 @@
       "ok": true,
       "detail": "2 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 2,
-      "elapsed_s": 4.271
+      "elapsed_s": 4.515
     },
     {
       "name": "olybet",
@@ -307,7 +306,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.699
+      "elapsed_s": 0.334
     }
   ],
   "performance": {
