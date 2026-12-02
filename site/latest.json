@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:06:18.819972+01:00",
+  "generated_at": "2026-12-02T15:12:18.318737+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -138,16 +138,6 @@
       "surebet": false
     },
     {
-      "match": "Hull City – Nottingham Forest",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10132485426603077,
-      "surebet": false
-    },
-    {
       "match": "Rayo Vallecano – Levante",
       "books": [
         "pmu",
@@ -164,6 +154,16 @@
         "netbet"
       ],
       "margin": 0.10360360360360366,
+      "surebet": false
+    },
+    {
+      "match": "Hull City – Nottingham Forest",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10445632798573978,
       "surebet": false
     },
     {
@@ -210,7 +210,7 @@
       "ok": true,
       "detail": "36 matchs de football avant-match dans la page publique",
       "events": 36,
-      "elapsed_s": 0.98
+      "elapsed_s": 0.964
     },
     {
       "name": "unibet",
@@ -226,7 +226,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 19, laliga: 22, serie a: 20, bundesliga: 10, champions league: 18",
       "events": 116,
-      "elapsed_s": 3.791
+      "elapsed_s": 3.858
     },
     {
       "name": "netbet",
@@ -234,7 +234,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 9 (page partielle), laliga: 8 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 5.767
+      "elapsed_s": 6.05
     },
     {
       "name": "smarkets",
@@ -242,23 +242,23 @@
       "ok": true,
       "detail": "318 matchs listés sur 7 page(s), prix chargés après appariement",
       "events": 318,
-      "elapsed_s": 4.075
+      "elapsed_s": 4.981
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.972
+      "detail": "5 matchs avec liquidité suffisante sur la page reçue",
+      "events": 5,
+      "elapsed_s": 0.977
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "383 matchs nommés sur 72 h, prix après appariement",
-      "events": 383,
-      "elapsed_s": 0.343
+      "detail": "385 matchs nommés sur 72 h, prix après appariement",
+      "events": 385,
+      "elapsed_s": 0.443
     },
     {
       "name": "the-odds-api",
@@ -274,7 +274,7 @@
       "ok": true,
       "detail": "2 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 2,
-      "elapsed_s": 4.255
+      "elapsed_s": 4.158
     },
     {
       "name": "olybet",
@@ -306,7 +306,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.311
+      "elapsed_s": 0.309
     }
   ],
   "performance": {
