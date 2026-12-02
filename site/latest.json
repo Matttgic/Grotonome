@@ -1,11 +1,17 @@
 {
-  "generated_at": "2026-12-02T15:54:19.000745+01:00",
+  "generated_at": "2026-12-02T16:00:18.169735+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [],
-  "unmatched": 143,
-  "unpriced": 9,
+  "skipped": [
+    {
+      "match": "FK Arsenal Dzerzhinsk – Slutsk",
+      "bookmaker": "winamax",
+      "reason": "coup d'envoi passé"
+    }
+  ],
+  "unmatched": 141,
+  "unpriced": 14,
   "shopping": [
     {
       "match": "Liverpool – Sunderland",
@@ -87,16 +93,6 @@
       "surebet": false
     },
     {
-      "match": "Monaco – Angers",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09837610555313914,
-      "surebet": false
-    },
-    {
       "match": "Tottenham – Fulham",
       "books": [
         "winamax",
@@ -165,6 +161,15 @@
       "surebet": false
     },
     {
+      "match": "AS Monaco – Angers",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10714803537770035,
+      "surebet": false
+    },
+    {
       "match": "Juventus – Udinese",
       "books": [
         "pmu",
@@ -208,7 +213,7 @@
       "ok": true,
       "detail": "35 matchs de football avant-match dans la page publique",
       "events": 35,
-      "elapsed_s": 0.942
+      "elapsed_s": 0.937
     },
     {
       "name": "unibet",
@@ -224,7 +229,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 19, laliga: 22, serie a: 20, bundesliga: 14, champions league: 18",
       "events": 120,
-      "elapsed_s": 3.799
+      "elapsed_s": 3.821
     },
     {
       "name": "netbet",
@@ -232,15 +237,15 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 9 (page partielle), laliga: 8 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 5.336
+      "elapsed_s": 5.622
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "331 matchs listés sur 7 page(s), prix chargés après appariement",
-      "events": 331,
-      "elapsed_s": 3.849
+      "detail": "405 matchs listés sur 9 page(s), prix chargés après appariement",
+      "events": 405,
+      "elapsed_s": 6.157
     },
     {
       "name": "matchbook",
@@ -248,15 +253,15 @@
       "ok": true,
       "detail": "4 matchs avec liquidité suffisante sur la page reçue",
       "events": 4,
-      "elapsed_s": 1.132
+      "elapsed_s": 1.041
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "399 matchs nommés sur 72 h, prix après appariement",
-      "events": 399,
-      "elapsed_s": 0.361
+      "detail": "429 matchs nommés sur 72 h, prix après appariement",
+      "events": 429,
+      "elapsed_s": 0.477
     },
     {
       "name": "the-odds-api",
@@ -272,7 +277,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.135
+      "elapsed_s": 4.227
     },
     {
       "name": "olybet",
@@ -304,7 +309,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.753
+      "elapsed_s": 0.317
     }
   ],
   "performance": {
