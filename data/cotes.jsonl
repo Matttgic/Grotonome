@@ -20590,3 +20590,4 @@
 {"at": "2026-12-02T01:46:48.342523+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Strasbourg", "away": "Lorient", "kickoff": "2026-12-05T19:45:00+00:00", "odds": [1.93, 3.2, 3.4], "probs": null}
 {"at": "2026-12-02T01:46:48.342523+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Rayo Vallecano", "away": "Levante", "kickoff": "2026-12-05T15:15:00+00:00", "odds": [1.67, 3.65, 4.0], "probs": null}
 {"at": "2026-12-02T01:46:48.342523+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Osasuna", "away": "Elche", "kickoff": "2026-12-06T13:00:00+00:00", "odds": [1.93, 3.3, 3.3], "probs": null}
+{"at": "2026-12-02T01:58:48.998211+00:00", "kind": "sharp", "source": "matchbook", "competition": "", "home": "Dynamo Kyiv", "away": "Livyi Bereh", "kickoff": "2026-12-02T11:00:00+00:00", "odds": null, "probs": [0.7200206569369242, 0.19507501377275238, 0.09347488655350929]}
