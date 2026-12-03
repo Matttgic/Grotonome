@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:44:37.891236+01:00",
+  "generated_at": "2026-12-03T10:50:37.420154+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -209,9 +209,9 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 18, ligue 2: 9, premier league: 17, laliga: 20, serie a: 20, bundesliga: 15, champions league: 18",
-      "events": 117,
-      "elapsed_s": 3.935
+      "detail": "ligue 1: 18, ligue 2: 9, premier league: 19, laliga: 20, serie a: 20, bundesliga: 15, champions league: 18",
+      "events": 119,
+      "elapsed_s": 3.64
     },
     {
       "name": "netbet",
@@ -219,7 +219,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 11 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 40,
-      "elapsed_s": 5.002
+      "elapsed_s": 4.713
     },
     {
       "name": "smarkets",
@@ -227,15 +227,15 @@
       "ok": true,
       "detail": "415 matchs listés sur 9 page(s), prix chargés après appariement",
       "events": 415,
-      "elapsed_s": 4.126
+      "elapsed_s": 4.731
     },
     {
       "name": "matchbook",
       "kind": "sharp",
-      "ok": false,
-      "detail": "0 matchs avec liquidité suffisante sur la page reçue",
-      "events": 0,
-      "elapsed_s": 0.507
+      "ok": true,
+      "detail": "2 matchs avec liquidité suffisante sur la page reçue",
+      "events": 2,
+      "elapsed_s": 0.42
     },
     {
       "name": "pinnacle",
@@ -259,7 +259,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 3.965
+      "elapsed_s": 3.955
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.253
+      "elapsed_s": 0.265
     }
   ],
   "performance": {
