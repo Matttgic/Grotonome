@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:29:18.803647+01:00",
+  "generated_at": "2026-12-03T20:35:18.725280+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -212,7 +212,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 21, laliga: 20, serie a: 20, bundesliga: 18, champions league: 18",
       "events": 124,
-      "elapsed_s": 4.085
+      "elapsed_s": 3.923
     },
     {
       "name": "netbet",
@@ -220,23 +220,23 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 6.595
+      "elapsed_s": 6.145
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "497 matchs listés sur 10 page(s), prix chargés après appariement",
-      "events": 497,
-      "elapsed_s": 5.609
+      "detail": "498 matchs listés sur 10 page(s), prix chargés après appariement",
+      "events": 498,
+      "elapsed_s": 5.696
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "10 matchs avec liquidité suffisante sur la page reçue",
-      "events": 10,
-      "elapsed_s": 0.699
+      "detail": "15 matchs avec liquidité suffisante sur la page reçue",
+      "events": 15,
+      "elapsed_s": 0.674
     },
     {
       "name": "pinnacle",
@@ -244,7 +244,7 @@
       "ok": true,
       "detail": "733 matchs nommés sur 72 h, prix après appariement",
       "events": 733,
-      "elapsed_s": 0.689
+      "elapsed_s": 0.774
     },
     {
       "name": "the-odds-api",
@@ -260,7 +260,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 3.874
+      "elapsed_s": 3.91
     },
     {
       "name": "olybet",
@@ -292,7 +292,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.31
+      "elapsed_s": 0.467
     }
   ],
   "performance": {
