@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:32:24.019463+01:00",
+  "generated_at": "2026-12-03T05:38:23.117988+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -177,7 +177,7 @@
       "ok": true,
       "detail": "33 matchs de football avant-match dans la page publique",
       "events": 33,
-      "elapsed_s": 0.463
+      "elapsed_s": 0.311
     },
     {
       "name": "unibet",
@@ -193,7 +193,7 @@
       "ok": false,
       "detail": "ligue 1: HTTP 410, ligue 2: HTTP 410, premier league: HTTP 410, laliga: HTTP 410, serie a: HTTP 410, bundesliga: HTTP 410, champions league: HTTP 410",
       "events": 0,
-      "elapsed_s": 2.525
+      "elapsed_s": 2.527
     },
     {
       "name": "netbet",
@@ -201,7 +201,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 11 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 40,
-      "elapsed_s": 5.263
+      "elapsed_s": 4.593
     },
     {
       "name": "smarkets",
@@ -209,15 +209,15 @@
       "ok": true,
       "detail": "386 matchs listés sur 8 page(s), prix chargés après appariement",
       "events": 386,
-      "elapsed_s": 3.88
+      "elapsed_s": 3.795
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.416
+      "detail": "5 matchs avec liquidité suffisante sur la page reçue",
+      "events": 5,
+      "elapsed_s": 0.434
     },
     {
       "name": "pinnacle",
@@ -241,7 +241,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 3.818
+      "elapsed_s": 3.814
     },
     {
       "name": "olybet",
@@ -273,7 +273,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.172
+      "elapsed_s": 0.152
     }
   ],
   "performance": {
