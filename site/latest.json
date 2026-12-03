@@ -1,9 +1,15 @@
 {
-  "generated_at": "2026-12-03T04:02:23.696402+01:00",
+  "generated_at": "2026-12-03T04:08:23.522402+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [],
+  "skipped": [
+    {
+      "match": "San Jose Earthquakes – Houston Dynamo",
+      "bookmaker": "winamax",
+      "reason": "coup d'envoi passé"
+    }
+  ],
   "unmatched": 44,
   "unpriced": 0,
   "shopping": [
@@ -139,9 +145,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "25 matchs de football avant-match dans la page publique",
-      "events": 25,
-      "elapsed_s": 0.391
+      "detail": "26 matchs de football avant-match dans la page publique",
+      "events": 26,
+      "elapsed_s": 0.296
     },
     {
       "name": "unibet",
@@ -157,7 +163,7 @@
       "ok": false,
       "detail": "ligue 1: HTTP 410, ligue 2: HTTP 410, premier league: HTTP 410, laliga: HTTP 410, serie a: HTTP 410, bundesliga: HTTP 410, champions league: HTTP 410",
       "events": 0,
-      "elapsed_s": 2.53
+      "elapsed_s": 2.532
     },
     {
       "name": "netbet",
@@ -165,23 +171,23 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 11 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 40,
-      "elapsed_s": 4.713
+      "elapsed_s": 4.545
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "377 matchs listés sur 8 page(s), prix chargés après appariement",
-      "events": 377,
-      "elapsed_s": 3.729
+      "detail": "382 matchs listés sur 8 page(s), prix chargés après appariement",
+      "events": 382,
+      "elapsed_s": 3.829
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "12 matchs avec liquidité suffisante sur la page reçue",
-      "events": 12,
-      "elapsed_s": 0.487
+      "detail": "11 matchs avec liquidité suffisante sur la page reçue",
+      "events": 11,
+      "elapsed_s": 0.406
     },
     {
       "name": "pinnacle",
@@ -205,7 +211,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 7:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 3.873
+      "elapsed_s": 3.884
     },
     {
       "name": "olybet",
@@ -237,7 +243,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.182
+      "elapsed_s": 0.255
     }
   ],
   "performance": {
