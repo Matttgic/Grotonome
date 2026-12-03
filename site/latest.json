@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T17:59:18.718747+01:00",
+  "generated_at": "2026-12-03T18:05:18.527090+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
   "unmatched": 115,
-  "unpriced": 18,
+  "unpriced": 20,
   "shopping": [
     {
       "match": "Toulouse – PSG",
@@ -214,7 +214,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 21, laliga: 20, serie a: 20, bundesliga: 17, champions league: 18",
       "events": 123,
-      "elapsed_s": 3.867
+      "elapsed_s": 3.852
     },
     {
       "name": "netbet",
@@ -222,15 +222,15 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 6.25
+      "elapsed_s": 8.769
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "488 matchs listés sur 10 page(s), prix chargés après appariement",
-      "events": 488,
-      "elapsed_s": 6.002
+      "detail": "493 matchs listés sur 10 page(s), prix chargés après appariement",
+      "events": 493,
+      "elapsed_s": 5.442
     },
     {
       "name": "matchbook",
@@ -238,15 +238,15 @@
       "ok": true,
       "detail": "8 matchs avec liquidité suffisante sur la page reçue",
       "events": 8,
-      "elapsed_s": 0.744
+      "elapsed_s": 0.731
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "701 matchs nommés sur 72 h, prix après appariement",
-      "events": 701,
-      "elapsed_s": 0.662
+      "detail": "702 matchs nommés sur 72 h, prix après appariement",
+      "events": 702,
+      "elapsed_s": 0.627
     },
     {
       "name": "the-odds-api",
@@ -262,7 +262,7 @@
       "ok": true,
       "detail": "3 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 3,
-      "elapsed_s": 4.021
+      "elapsed_s": 4.442
     },
     {
       "name": "olybet",
@@ -294,7 +294,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.41
+      "elapsed_s": 0.766
     }
   ],
   "performance": {
