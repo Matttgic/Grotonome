@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T18:59:18.130774+01:00",
+  "generated_at": "2026-12-03T19:05:19.043502+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 116,
+  "unmatched": 120,
   "unpriced": 22,
   "shopping": [
     {
@@ -35,6 +35,15 @@
         "betclic"
       ],
       "margin": 0.0988483325205387,
+      "surebet": false
+    },
+    {
+      "match": "Tottenham – Fulham",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10190798527169265,
       "surebet": false
     },
     {
@@ -107,15 +116,6 @@
         "netbet"
       ],
       "margin": 0.10875593238415182,
-      "surebet": false
-    },
-    {
-      "match": "Tottenham – Fulham",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10916619612271794,
       "surebet": false
     },
     {
@@ -214,7 +214,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 21, laliga: 20, serie a: 20, bundesliga: 17, champions league: 18",
       "events": 123,
-      "elapsed_s": 4.109
+      "elapsed_s": 3.93
     },
     {
       "name": "netbet",
@@ -222,31 +222,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 5.641
+      "elapsed_s": 6.197
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "494 matchs listés sur 10 page(s), prix chargés après appariement",
-      "events": 494,
-      "elapsed_s": 5.674
+      "detail": "491 matchs listés sur 10 page(s), prix chargés après appariement",
+      "events": 491,
+      "elapsed_s": 5.582
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "10 matchs avec liquidité suffisante sur la page reçue",
-      "events": 10,
-      "elapsed_s": 0.878
+      "detail": "11 matchs avec liquidité suffisante sur la page reçue",
+      "events": 11,
+      "elapsed_s": 0.99
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "718 matchs nommés sur 72 h, prix après appariement",
-      "events": 718,
-      "elapsed_s": 0.836
+      "detail": "714 matchs nommés sur 72 h, prix après appariement",
+      "events": 714,
+      "elapsed_s": 0.725
     },
     {
       "name": "the-odds-api",
@@ -262,7 +262,7 @@
       "ok": true,
       "detail": "3 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 3,
-      "elapsed_s": 3.911
+      "elapsed_s": 3.915
     },
     {
       "name": "olybet",
@@ -294,7 +294,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.757
+      "elapsed_s": 0.78
     }
   ],
   "performance": {
