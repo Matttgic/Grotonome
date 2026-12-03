@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:44:23.153059+01:00",
+  "generated_at": "2026-12-03T04:50:23.123738+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -31,7 +31,7 @@
         "winamax",
         "netbet"
       ],
-      "margin": 0.0961337973363876,
+      "margin": 0.0961248441079714,
       "surebet": false
     },
     {
@@ -177,7 +177,7 @@
       "ok": true,
       "detail": "32 matchs de football avant-match dans la page publique",
       "events": 32,
-      "elapsed_s": 0.488
+      "elapsed_s": 0.48
     },
     {
       "name": "unibet",
@@ -193,7 +193,7 @@
       "ok": false,
       "detail": "ligue 1: HTTP 410, ligue 2: HTTP 410, premier league: HTTP 410, laliga: HTTP 410, serie a: HTTP 410, bundesliga: HTTP 410, champions league: HTTP 410",
       "events": 0,
-      "elapsed_s": 2.523
+      "elapsed_s": 2.524
     },
     {
       "name": "netbet",
@@ -201,7 +201,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 11 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 40,
-      "elapsed_s": 4.487
+      "elapsed_s": 4.736
     },
     {
       "name": "smarkets",
@@ -209,7 +209,7 @@
       "ok": true,
       "detail": "382 matchs listés sur 8 page(s), prix chargés après appariement",
       "events": 382,
-      "elapsed_s": 4.069
+      "elapsed_s": 3.808
     },
     {
       "name": "matchbook",
@@ -217,7 +217,7 @@
       "ok": true,
       "detail": "12 matchs avec liquidité suffisante sur la page reçue",
       "events": 12,
-      "elapsed_s": 0.411
+      "elapsed_s": 0.427
     },
     {
       "name": "pinnacle",
@@ -241,7 +241,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 3.831
+      "elapsed_s": 3.844
     },
     {
       "name": "olybet",
@@ -273,7 +273,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.167
+      "elapsed_s": 0.242
     }
   ],
   "performance": {
