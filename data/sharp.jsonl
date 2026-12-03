@@ -960,3 +960,4 @@
 {"home": "Al Jazira Club", "away": "Al Ain", "kickoff": "2026-12-03T15:25:00+00:00", "observed_at": "2026-12-03T15:16:08.299926+00:00", "fair_p": [0.35514796206827326, 0.2821434875524077, 0.36270855037931904], "sources": ["smarkets", "pinnacle"]}
 {"home": "Al Jazira Club", "away": "Al Ain", "kickoff": "2026-12-03T15:25:00+00:00", "observed_at": "2026-12-03T15:22:08.969498+00:00", "fair_p": [0.363740877736679, 0.281665500349895, 0.35459362191342597], "sources": ["smarkets"]}
 {"home": "Aris Limassol", "away": "Omonia 29th May", "kickoff": "2026-12-03T16:00:00+00:00", "observed_at": "2026-12-03T15:46:09.046368+00:00", "fair_p": [0.8559820538384846, 0.0983050847457627, 0.045712861415752745], "sources": ["smarkets"]}
+{"home": "Aris Limassol", "away": "Omonia 29th May", "kickoff": "2026-12-03T16:00:00+00:00", "observed_at": "2026-12-03T15:52:08.962650+00:00", "fair_p": [0.8531789599760455, 0.10190637788202415, 0.04491466214193033], "sources": ["smarkets"]}
