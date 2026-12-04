@@ -1,28 +1,40 @@
 {
-  "generated_at": "2026-12-04T22:27:27.510707+01:00",
+  "generated_at": "2026-12-04T22:33:27.800143+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 100,
+  "unmatched": 102,
   "unpriced": 22,
   "shopping": [
+    {
+      "match": "Paris FC – Le Mans",
+      "books": [
+        "pmu",
+        "netbet",
+        "betclic"
+      ],
+      "margin": 0.08534132123401328,
+      "surebet": false
+    },
     {
       "match": "Lens – Le Havre",
       "books": [
         "pmu",
-        "netbet"
+        "netbet",
+        "betclic"
       ],
-      "margin": 0.09250149075730452,
+      "margin": 0.08537898363479757,
       "surebet": false
     },
     {
       "match": "Lille – Auxerre",
       "books": [
         "pmu",
-        "netbet"
+        "netbet",
+        "betclic"
       ],
-      "margin": 0.09499200196874624,
+      "margin": 0.08715296355745794,
       "surebet": false
     },
     {
@@ -53,21 +65,21 @@
       "surebet": false
     },
     {
+      "match": "Chelsea – Liverpool",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09789199097574741,
+      "surebet": false
+    },
+    {
       "match": "Aston Villa – Crystal Palace",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.09884190681389704,
-      "surebet": false
-    },
-    {
-      "match": "Chelsea – Liverpool",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09929311556023901,
       "surebet": false
     },
     {
@@ -95,15 +107,6 @@
         "netbet"
       ],
       "margin": 0.09967320261437917,
-      "surebet": false
-    },
-    {
-      "match": "Paris FC – Le Mans",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10037684138403558,
       "surebet": false
     },
     {
@@ -152,6 +155,15 @@
       "surebet": false
     },
     {
+      "match": "Bournemouth – Hull City",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10367504835589947,
+      "surebet": false
+    },
+    {
       "match": "Rennes – Brest",
       "books": [
         "pmu",
@@ -177,15 +189,6 @@
       ],
       "margin": 0.10436821574403465,
       "surebet": false
-    },
-    {
-      "match": "Bournemouth – Hull City",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10827274950532462,
-      "surebet": false
     }
   ],
   "sources": [
@@ -195,7 +198,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.581
+      "elapsed_s": 0.22
     },
     {
       "name": "unibet",
@@ -211,7 +214,7 @@
       "ok": true,
       "detail": "ligue 1: 17, ligue 2: 3, premier league: 20, laliga: 19, serie a: 19, bundesliga: 17, champions league: 18",
       "events": 113,
-      "elapsed_s": 3.949
+      "elapsed_s": 4.06
     },
     {
       "name": "netbet",
@@ -219,7 +222,7 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 10 (page partielle), laliga: 9 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 5.196
+      "elapsed_s": 5.298
     },
     {
       "name": "smarkets",
@@ -227,15 +230,15 @@
       "ok": true,
       "detail": "486 matchs listés sur 10 page(s), prix chargés après appariement",
       "events": 486,
-      "elapsed_s": 5.385
+      "elapsed_s": 5.182
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "10 matchs avec liquidité suffisante sur la page reçue",
-      "events": 10,
-      "elapsed_s": 0.714
+      "detail": "9 matchs avec liquidité suffisante sur la page reçue",
+      "events": 9,
+      "elapsed_s": 0.774
     },
     {
       "name": "pinnacle",
@@ -243,7 +246,7 @@
       "ok": true,
       "detail": "846 matchs nommés sur 72 h, prix après appariement",
       "events": 846,
-      "elapsed_s": 0.714
+      "elapsed_s": 0.823
     },
     {
       "name": "the-odds-api",
@@ -256,10 +259,10 @@
     {
       "name": "betclic",
       "kind": "book",
-      "ok": false,
-      "detail": "ligue 1: HTTP 503. betclic.fr répond 403 (CloudFront). La page SportyTrader est lue, mais son horloge n'est pas calée sur une heure UTC connue : cotes non utilisées.",
-      "events": 0,
-      "elapsed_s": 15.664
+      "ok": true,
+      "detail": "3 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
+      "events": 3,
+      "elapsed_s": 4.921
     },
     {
       "name": "olybet",
@@ -291,7 +294,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.467
+      "elapsed_s": 0.683
     }
   ],
   "performance": {
