@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-04T10:26:17.758365+01:00",
+  "generated_at": "2026-12-04T10:32:17.705231+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [],
-  "unmatched": 154,
-  "unpriced": 39,
+  "skipped": [
+    {
+      "match": "Meshakhte Tkibuli – Gagra",
+      "bookmaker": "winamax",
+      "reason": "coup d'envoi passé"
+    },
+    {
+      "match": "FC Tokyo – Kawasaki Frontale",
+      "bookmaker": "winamax",
+      "reason": "coup d'envoi passé"
+    }
+  ],
+  "unmatched": 148,
+  "unpriced": 35,
   "shopping": [
     {
       "match": "Paris FC – Le Mans",
@@ -16,16 +27,6 @@
         "betclic"
       ],
       "margin": 0.06982701509017297,
-      "surebet": false
-    },
-    {
-      "match": "FC Barcelone – Celta Vigo",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.07812030075187959,
       "surebet": false
     },
     {
@@ -43,9 +44,20 @@
       "books": [
         "winamax",
         "pmu",
+        "netbet",
+        "betclic"
+      ],
+      "margin": 0.08604423833231034,
+      "surebet": false
+    },
+    {
+      "match": "FC Barcelone – Celta Vigo",
+      "books": [
+        "winamax",
+        "pmu",
         "netbet"
       ],
-      "margin": 0.0921004398826979,
+      "margin": 0.0861640587956376,
       "surebet": false
     },
     {
@@ -55,7 +67,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.09243697478991586,
+      "margin": 0.0897047343527575,
       "surebet": false
     },
     {
@@ -206,9 +218,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "41 matchs de football avant-match dans la page publique",
-      "events": 41,
-      "elapsed_s": 0.778
+      "detail": "40 matchs de football avant-match dans la page publique",
+      "events": 40,
+      "elapsed_s": 0.676
     },
     {
       "name": "unibet",
@@ -224,7 +236,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 18, champions league: 18",
       "events": 123,
-      "elapsed_s": 3.257
+      "elapsed_s": 3.252
     },
     {
       "name": "netbet",
@@ -232,31 +244,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 4.437
+      "elapsed_s": 4.596
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "547 matchs listés sur 11 page(s), prix chargés après appariement",
-      "events": 547,
-      "elapsed_s": 4.883
+      "detail": "544 matchs listés sur 11 page(s), prix chargés après appariement",
+      "events": 544,
+      "elapsed_s": 6.702
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "5 matchs avec liquidité suffisante sur la page reçue",
-      "events": 5,
-      "elapsed_s": 0.398
+      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
+      "events": 3,
+      "elapsed_s": 0.445
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "881 matchs nommés sur 72 h, prix après appariement",
-      "events": 881,
-      "elapsed_s": 0.559
+      "detail": "873 matchs nommés sur 72 h, prix après appariement",
+      "events": 873,
+      "elapsed_s": 0.566
     },
     {
       "name": "the-odds-api",
@@ -270,9 +282,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": true,
-      "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
-      "events": 1,
-      "elapsed_s": 4.197
+      "detail": "2 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
+      "events": 2,
+      "elapsed_s": 4.926
     },
     {
       "name": "olybet",
@@ -304,7 +316,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.155
+      "elapsed_s": 0.166
     }
   ],
   "performance": {
