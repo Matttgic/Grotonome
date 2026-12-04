@@ -22385,3 +22385,4 @@
 {"at": "2026-12-04T03:01:39.018356+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Lille", "away": "Auxerre", "kickoff": "2026-12-05T16:15:00+00:00", "odds": [1.4, 4.1, 6.2], "probs": null}
 {"at": "2026-12-04T03:07:38.266827+00:00", "kind": "book", "source": "pmu", "competition": "laliga", "home": "Rayo Vallecano", "away": "Levante", "kickoff": "2026-12-05T15:15:00+00:00", "odds": [1.72, 3.55, 3.8], "probs": null, "movement_at": "2026-12-04T03:05:24+00:00"}
 {"at": "2026-12-04T03:07:38.266827+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Rayo Vallecano", "away": "Levante", "kickoff": "2026-12-05T15:15:00+00:00", "odds": [1.68, 3.6, 4.0], "probs": null}
+{"at": "2026-12-04T03:13:38.742446+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Racing Santander", "away": "Deportivo La Corogne", "kickoff": "2026-12-05T13:00:00+00:00", "odds": [2.2, 3.5, 2.67], "probs": null}
