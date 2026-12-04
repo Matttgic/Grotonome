@@ -993,3 +993,4 @@
 {"home": "Montpellier", "away": "Nantes", "kickoff": "2026-12-04T19:00:00+00:00", "observed_at": "2026-12-04T18:57:27.289585+00:00", "fair_p": [0.36143576917235, 0.3013814015887567, 0.33718282923889337], "sources": ["matchbook", "smarkets", "pinnacle"]}
 {"home": "Grenoble", "away": "Guingamp", "kickoff": "2026-12-04T19:00:00+00:00", "observed_at": "2026-12-04T18:57:27.289585+00:00", "fair_p": [0.24284702080006823, 0.2644850097670349, 0.4926679694328969], "sources": ["pinnacle"]}
 {"home": "Bayern Munich", "away": "SC Paderborn 07", "kickoff": "2026-12-04T19:30:00+00:00", "observed_at": "2026-12-04T19:15:27.663452+00:00", "fair_p": [0.8291038065740833, 0.10745329203716655, 0.06344290138875013], "sources": ["smarkets"]}
+{"home": "Bayern Munich", "away": "SC Paderborn 07", "kickoff": "2026-12-04T19:30:00+00:00", "observed_at": "2026-12-04T19:21:27.878144+00:00", "fair_p": [0.8341307814992026, 0.10720693779904307, 0.05866228070175439], "sources": ["smarkets"]}
