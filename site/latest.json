@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:09:27.701901+01:00",
+  "generated_at": "2026-12-04T19:15:28.002135+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -7,15 +7,6 @@
   "unmatched": 116,
   "unpriced": 29,
   "shopping": [
-    {
-      "match": "Toulouse – PSG",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.08752389844826802,
-      "surebet": false
-    },
     {
       "match": "Lille – Auxerre",
       "books": [
@@ -71,12 +62,12 @@
       "surebet": false
     },
     {
-      "match": "Aston Villa – Crystal Palace",
+      "match": "AS Monaco – Angers",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.0956773498518717,
+      "margin": 0.09734908214572613,
       "surebet": false
     },
     {
@@ -85,16 +76,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.09666189225749977,
-      "surebet": false
-    },
-    {
-      "match": "AS Monaco – Angers",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09734908214572613,
+      "margin": 0.09751203852327439,
       "surebet": false
     },
     {
@@ -113,6 +95,24 @@
         "netbet"
       ],
       "margin": 0.09941019786910199,
+      "surebet": false
+    },
+    {
+      "match": "Toulouse – PSG",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.0996376811594204,
+      "surebet": false
+    },
+    {
+      "match": "Aston Villa – Crystal Palace",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09970863260604412,
       "surebet": false
     },
     {
@@ -195,7 +195,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 1.951
+      "elapsed_s": 0.636
     },
     {
       "name": "unibet",
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 18, champions league: 18",
       "events": 123,
-      "elapsed_s": 3.898
+      "elapsed_s": 4.041
     },
     {
       "name": "netbet",
@@ -219,31 +219,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 5.117
+      "elapsed_s": 5.75
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "521 matchs listés sur 11 page(s), prix chargés après appariement",
-      "events": 521,
-      "elapsed_s": 6.232
+      "detail": "524 matchs listés sur 11 page(s), prix chargés après appariement",
+      "events": 524,
+      "elapsed_s": 5.629
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "7 matchs avec liquidité suffisante sur la page reçue",
-      "events": 7,
-      "elapsed_s": 0.827
+      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
+      "events": 3,
+      "elapsed_s": 0.857
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "908 matchs nommés sur 72 h, prix après appariement",
-      "events": 908,
-      "elapsed_s": 0.952
+      "detail": "913 matchs nommés sur 72 h, prix après appariement",
+      "events": 913,
+      "elapsed_s": 0.774
     },
     {
       "name": "the-odds-api",
@@ -257,9 +257,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": false,
-      "detail": "0 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.745
+      "elapsed_s": 4.652
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.419
+      "elapsed_s": 0.645
     }
   ],
   "performance": {
