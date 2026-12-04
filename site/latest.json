@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T16:02:36.965887+01:00",
+  "generated_at": "2026-12-04T16:08:36.884880+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 117,
+  "unmatched": 115,
   "unpriced": 27,
   "shopping": [
     {
@@ -31,7 +31,16 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.09810590903027872,
+      "margin": 0.09826034063260347,
+      "surebet": false
+    },
+    {
+      "match": "Rennes – Brest",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09833231855754443,
       "surebet": false
     },
     {
@@ -177,15 +186,6 @@
       ],
       "margin": 0.11208575384937891,
       "surebet": false
-    },
-    {
-      "match": "Rennes – Brest",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.11230479816867245,
-      "surebet": false
     }
   ],
   "sources": [
@@ -195,7 +195,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.594
+      "elapsed_s": 0.221
     },
     {
       "name": "unibet",
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 18, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 18, champions league: 18",
       "events": 123,
-      "elapsed_s": 3.934
+      "elapsed_s": 3.948
     },
     {
       "name": "netbet",
@@ -219,31 +219,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 5.946
+      "elapsed_s": 5.203
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "525 matchs listés sur 11 page(s), prix chargés après appariement",
-      "events": 525,
-      "elapsed_s": 6.26
+      "detail": "526 matchs listés sur 11 page(s), prix chargés après appariement",
+      "events": 526,
+      "elapsed_s": 5.531
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.806
+      "detail": "8 matchs avec liquidité suffisante sur la page reçue",
+      "events": 8,
+      "elapsed_s": 0.734
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "866 matchs nommés sur 72 h, prix après appariement",
-      "events": 866,
-      "elapsed_s": 0.829
+      "detail": "868 matchs nommés sur 72 h, prix après appariement",
+      "events": 868,
+      "elapsed_s": 0.819
     },
     {
       "name": "the-odds-api",
@@ -259,7 +259,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.577
+      "elapsed_s": 4.817
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.392
+      "elapsed_s": 0.584
     }
   ],
   "performance": {
