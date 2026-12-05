@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T14:55:10.446248+01:00",
+  "generated_at": "2026-12-05T15:01:10.382495+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 111,
-  "unpriced": 5,
+  "unmatched": 93,
+  "unpriced": 16,
   "shopping": [
     {
       "match": "Lens – Le Havre",
@@ -32,7 +32,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.08776844070961731,
+      "margin": 0.09357564163876941,
       "surebet": false
     },
     {
@@ -81,15 +81,6 @@
       "surebet": false
     },
     {
-      "match": "Aston Villa – Crystal Palace",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09844056545459434,
-      "surebet": false
-    },
-    {
       "match": "AS Monaco – Angers",
       "books": [
         "pmu",
@@ -105,6 +96,15 @@
         "netbet"
       ],
       "margin": 0.09961636277425745,
+      "surebet": false
+    },
+    {
+      "match": "Aston Villa – Crystal Palace",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09967320261437917,
       "surebet": false
     },
     {
@@ -153,6 +153,15 @@
       "surebet": false
     },
     {
+      "match": "Bournemouth – Hull City",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10659636062861866,
+      "surebet": false
+    },
+    {
       "match": "Athletic Bilbao – Real Madrid",
       "books": [
         "pmu",
@@ -178,15 +187,6 @@
       ],
       "margin": 0.10957792207792205,
       "surebet": false
-    },
-    {
-      "match": "Bournemouth – Hull City",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.11102898474209377,
-      "surebet": false
     }
   ],
   "sources": [
@@ -196,7 +196,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.342
+      "elapsed_s": 0.289
     },
     {
       "name": "unibet",
@@ -212,23 +212,23 @@
       "ok": true,
       "detail": "ligue 1: 17, ligue 2: 2, premier league: 19, laliga: 18, serie a: 19, bundesliga: 17, champions league: 18",
       "events": 110,
-      "elapsed_s": 3.893
+      "elapsed_s": 3.805
     },
     {
       "name": "netbet",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 8 (page partielle), premier league: 9 (page partielle), laliga: 8 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
-      "events": 34,
-      "elapsed_s": 5.043
+      "detail": "ligue 1: 8 (page partielle), premier league: 9 (page partielle), laliga: 8 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
+      "events": 33,
+      "elapsed_s": 4.589
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "469 matchs listés sur 10 page(s), prix chargés après appariement",
-      "events": 469,
-      "elapsed_s": 3.562
+      "detail": "472 matchs listés sur 10 page(s), prix chargés après appariement",
+      "events": 472,
+      "elapsed_s": 4.368
     },
     {
       "name": "matchbook",
@@ -236,15 +236,15 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.51
+      "elapsed_s": 0.432
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
-      "ok": false,
-      "detail": "HTTP 401",
-      "events": 0,
-      "elapsed_s": 13.907
+      "ok": true,
+      "detail": "914 matchs nommés sur 72 h, prix après appariement",
+      "events": 914,
+      "elapsed_s": 0.726
     },
     {
       "name": "the-odds-api",
@@ -260,7 +260,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.178
+      "elapsed_s": 4.972
     },
     {
       "name": "olybet",
@@ -292,7 +292,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.605
+      "elapsed_s": 0.576
     }
   ],
   "performance": {
