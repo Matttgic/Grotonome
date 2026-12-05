@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:38:31.406099+01:00",
+  "generated_at": "2026-12-05T20:44:31.981097+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -8,12 +8,13 @@
   "unpriced": 1,
   "shopping": [
     {
-      "match": "AS Monaco – Angers",
+      "match": "Strasbourg – Lorient",
       "books": [
         "pmu",
-        "netbet"
+        "netbet",
+        "betclic"
       ],
-      "margin": 0.09090909090909083,
+      "margin": 0.09015821759449949,
       "surebet": false
     },
     {
@@ -26,22 +27,12 @@
       "surebet": false
     },
     {
-      "match": "Strasbourg – Lorient",
-      "books": [
-        "pmu",
-        "netbet",
-        "betclic"
-      ],
-      "margin": 0.09442079218955501,
-      "surebet": false
-    },
-    {
-      "match": "FC Barcelone – Celta Vigo",
+      "match": "AS Monaco – Angers",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09512401693889894,
+      "margin": 0.09523809523809534,
       "surebet": false
     },
     {
@@ -51,6 +42,15 @@
         "netbet"
       ],
       "margin": 0.09604027485037703,
+      "surebet": false
+    },
+    {
+      "match": "FC Barcelone – Celta Vigo",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09845735027223235,
       "surebet": false
     },
     {
@@ -81,21 +81,21 @@
       "surebet": false
     },
     {
-      "match": "Paris FC – Le Mans",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10070605722779646,
-      "surebet": false
-    },
-    {
       "match": "Athletic Bilbao – Real Madrid",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.10249433106575956,
+      "surebet": false
+    },
+    {
+      "match": "Paris FC – Le Mans",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10294718770438194,
       "surebet": false
     },
     {
@@ -176,7 +176,7 @@
       "ok": true,
       "detail": "ligue 1: 16, ligue 2: 2, premier league: 14, laliga: 16, serie a: 17, bundesliga: 11, champions league: 18",
       "events": 94,
-      "elapsed_s": 4.357
+      "elapsed_s": 4.067
     },
     {
       "name": "netbet",
@@ -184,7 +184,7 @@
       "ok": true,
       "detail": "ligue 1: 7 (page partielle), premier league: 4 (page partielle), laliga: 6 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 24,
-      "elapsed_s": 5.277
+      "elapsed_s": 5.432
     },
     {
       "name": "smarkets",
@@ -192,7 +192,7 @@
       "ok": true,
       "detail": "307 matchs listés sur 7 page(s), prix chargés après appariement",
       "events": 307,
-      "elapsed_s": 4.273
+      "elapsed_s": 4.141
     },
     {
       "name": "matchbook",
@@ -200,7 +200,7 @@
       "ok": true,
       "detail": "7 matchs avec liquidité suffisante sur la page reçue",
       "events": 7,
-      "elapsed_s": 0.644
+      "elapsed_s": 0.942
     },
     {
       "name": "pinnacle",
@@ -208,7 +208,7 @@
       "ok": true,
       "detail": "534 matchs nommés sur 72 h, prix après appariement",
       "events": 534,
-      "elapsed_s": 0.698
+      "elapsed_s": 0.679
     },
     {
       "name": "the-odds-api",
@@ -222,9 +222,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": true,
-      "detail": "1 matchs via SportyTrader, horloge 7:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 5.22
+      "elapsed_s": 5.739
     },
     {
       "name": "olybet",
@@ -256,7 +256,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.458
+      "elapsed_s": 0.53
     }
   ],
   "performance": {
