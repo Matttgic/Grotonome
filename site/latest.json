@@ -1,38 +1,25 @@
 {
-  "generated_at": "2026-12-05T20:44:31.981097+01:00",
+  "generated_at": "2026-12-05T20:50:31.787559+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [],
-  "unmatched": 76,
-  "unpriced": 1,
-  "shopping": [
+  "skipped": [
     {
       "match": "Strasbourg – Lorient",
-      "books": [
-        "pmu",
-        "netbet",
-        "betclic"
-      ],
-      "margin": 0.09015821759449949,
-      "surebet": false
-    },
+      "bookmaker": "betclic",
+      "reason": "coup d'envoi passé"
+    }
+  ],
+  "unmatched": 74,
+  "unpriced": 0,
+  "shopping": [
     {
-      "match": "Lens – Le Havre",
+      "match": "FC Barcelone – Celta Vigo",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09090909090909083,
-      "surebet": false
-    },
-    {
-      "match": "AS Monaco – Angers",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09523809523809534,
+      "margin": 0.09512401693889894,
       "surebet": false
     },
     {
@@ -42,15 +29,6 @@
         "netbet"
       ],
       "margin": 0.09604027485037703,
-      "surebet": false
-    },
-    {
-      "match": "FC Barcelone – Celta Vigo",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09845735027223235,
       "surebet": false
     },
     {
@@ -77,7 +55,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.09979962545794052,
+      "margin": 0.10056311519411287,
       "surebet": false
     },
     {
@@ -87,15 +65,6 @@
         "netbet"
       ],
       "margin": 0.10249433106575956,
-      "surebet": false
-    },
-    {
-      "match": "Paris FC – Le Mans",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10294718770438194,
       "surebet": false
     },
     {
@@ -174,41 +143,41 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 16, ligue 2: 2, premier league: 14, laliga: 16, serie a: 17, bundesliga: 11, champions league: 18",
-      "events": 94,
-      "elapsed_s": 4.067
+      "detail": "ligue 1: 12, ligue 2: 1, premier league: 14, laliga: 16, serie a: 16, bundesliga: 11, champions league: 18",
+      "events": 88,
+      "elapsed_s": 4.261
     },
     {
       "name": "netbet",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 7 (page partielle), premier league: 4 (page partielle), laliga: 6 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
-      "events": 24,
-      "elapsed_s": 5.432
+      "detail": "ligue 1: 3 (page partielle), premier league: 4 (page partielle), laliga: 6 (page partielle), serie a: 6 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
+      "events": 19,
+      "elapsed_s": 5.493
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "307 matchs listés sur 7 page(s), prix chargés après appariement",
-      "events": 307,
-      "elapsed_s": 4.141
+      "detail": "313 matchs listés sur 7 page(s), prix chargés après appariement",
+      "events": 313,
+      "elapsed_s": 4.286
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "7 matchs avec liquidité suffisante sur la page reçue",
-      "events": 7,
-      "elapsed_s": 0.942
+      "detail": "4 matchs avec liquidité suffisante sur la page reçue",
+      "events": 4,
+      "elapsed_s": 0.889
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "534 matchs nommés sur 72 h, prix après appariement",
-      "events": 534,
-      "elapsed_s": 0.679
+      "detail": "540 matchs nommés sur 72 h, prix après appariement",
+      "events": 540,
+      "elapsed_s": 0.735
     },
     {
       "name": "the-odds-api",
@@ -222,9 +191,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": true,
-      "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "1 matchs via SportyTrader, horloge 7:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 5.739
+      "elapsed_s": 5.52
     },
     {
       "name": "olybet",
@@ -256,7 +225,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.53
+      "elapsed_s": 0.499
     }
   ],
   "performance": {
