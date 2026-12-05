@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:08:31.713485+01:00",
+  "generated_at": "2026-12-06T00:14:31.579015+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -18,12 +18,12 @@
       "surebet": false
     },
     {
-      "match": "Troyes – Lyon",
+      "match": "Marseille – Nice",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09786100278252263,
+      "margin": 0.09604027485037703,
       "surebet": false
     },
     {
@@ -54,12 +54,12 @@
       "surebet": false
     },
     {
-      "match": "Marseille – Nice",
+      "match": "Troyes – Lyon",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.10439495904331442,
+      "margin": 0.10346010692585983,
       "surebet": false
     },
     {
@@ -122,7 +122,7 @@
       "ok": true,
       "detail": "ligue 1: 12, ligue 2: 1, premier league: 13, laliga: 15, serie a: 16, bundesliga: 11, champions league: 18",
       "events": 86,
-      "elapsed_s": 4.097
+      "elapsed_s": 4.135
     },
     {
       "name": "netbet",
@@ -130,7 +130,7 @@
       "ok": true,
       "detail": "ligue 1: 3 (page partielle), premier league: 3 (page partielle), laliga: 5 (page partielle), serie a: 6 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 17,
-      "elapsed_s": 5.452
+      "elapsed_s": 5.236
     },
     {
       "name": "smarkets",
@@ -138,15 +138,15 @@
       "ok": true,
       "detail": "302 matchs listés sur 7 page(s), prix chargés après appariement",
       "events": 302,
-      "elapsed_s": 4.509
+      "elapsed_s": 3.963
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "8 matchs avec liquidité suffisante sur la page reçue",
-      "events": 8,
-      "elapsed_s": 0.96
+      "detail": "9 matchs avec liquidité suffisante sur la page reçue",
+      "events": 9,
+      "elapsed_s": 0.846
     },
     {
       "name": "pinnacle",
@@ -154,7 +154,7 @@
       "ok": true,
       "detail": "533 matchs nommés sur 72 h, prix après appariement",
       "events": 533,
-      "elapsed_s": 0.655
+      "elapsed_s": 0.709
     },
     {
       "name": "the-odds-api",
@@ -170,7 +170,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 7:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.873
+      "elapsed_s": 4.959
     },
     {
       "name": "olybet",
@@ -202,7 +202,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.372
+      "elapsed_s": 0.45
     }
   ],
   "performance": {
