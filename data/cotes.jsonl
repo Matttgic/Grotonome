@@ -24157,3 +24157,5 @@
 {"at": "2026-12-05T18:01:10.549476+00:00", "kind": "book", "source": "netbet", "competition": "premier league", "home": "Brentford", "away": "Manchester City", "kickoff": "2026-12-05T20:00:00+00:00", "odds": [3.15, 3.65, 1.97], "probs": null}
 {"at": "2026-12-05T18:01:10.549476+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Athletic Bilbao", "away": "Real Madrid", "kickoff": "2026-12-06T15:15:00+00:00", "odds": [5.0, 4.5, 1.47], "probs": null}
 {"at": "2026-12-05T18:01:10.549476+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Fiorentina", "away": "Cagliari", "kickoff": "2026-12-07T19:45:00+00:00", "odds": [1.58, 3.7, 4.7], "probs": null}
+{"at": "2026-12-05T18:07:11.039053+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Athletic Bilbao", "away": "Real Madrid", "kickoff": "2026-12-06T15:15:00+00:00", "odds": [5.1, 4.5, 1.47], "probs": null}
+{"at": "2026-12-05T18:07:11.039053+00:00", "kind": "book", "source": "betclic", "competition": "ligue 1", "home": "Strasbourg", "away": "Lorient", "kickoff": "2026-12-05T19:45:00+00:00", "odds": [2.15, 3.33, 3.15], "probs": null}
