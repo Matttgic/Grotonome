@@ -23459,3 +23459,4 @@
 {"at": "2026-12-05T04:41:23.291365+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Monza", "away": "Côme", "kickoff": "2026-12-05T14:00:00+00:00", "odds": [6.4, 4.3, 1.37], "probs": null}
 {"at": "2026-12-05T04:41:23.291365+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Naples", "away": "Lecce", "kickoff": "2026-12-05T19:45:00+00:00", "odds": [1.26, 5.0, 7.75], "probs": null}
 {"at": "2026-12-05T04:41:23.291365+00:00", "kind": "sharp", "source": "matchbook", "competition": "", "home": "Tokyo Verdy", "away": "Kyoto Sanga", "kickoff": "2026-12-05T05:00:00+00:00", "odds": null, "probs": [0.2964418643886887, 0.2964418643886887, 0.4082234628043442]}
+{"at": "2026-12-05T04:47:23.764742+00:00", "kind": "book", "source": "winamax", "competition": "Premier League", "home": "Leeds", "away": "Ipswich", "kickoff": "2026-12-05T15:00:00+00:00", "odds": [1.37, 4.5, 6.0], "probs": null}
