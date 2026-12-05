@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:53:23.241955+01:00",
+  "generated_at": "2026-12-05T05:59:23.290471+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -109,6 +109,16 @@
       "surebet": false
     },
     {
+      "match": "Chelsea – Liverpool",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09078309078309088,
+      "surebet": false
+    },
+    {
       "match": "Monza – Côme",
       "books": [
         "winamax",
@@ -144,16 +154,6 @@
         "netbet"
       ],
       "margin": 0.09356819650937287,
-      "surebet": false
-    },
-    {
-      "match": "Chelsea – Liverpool",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09559078309078317,
       "surebet": false
     },
     {
@@ -213,13 +213,13 @@
       "ok": true,
       "detail": "39 matchs de football avant-match dans la page publique",
       "events": 39,
-      "elapsed_s": 0.975
+      "elapsed_s": 0.948
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-05T04:58:11.105745+00:00 après HTTP 403",
+      "detail": "HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -229,7 +229,7 @@
       "ok": true,
       "detail": "ligue 1: 17, ligue 2: 3, premier league: 20, laliga: 19, serie a: 19, bundesliga: 17, champions league: 18",
       "events": 113,
-      "elapsed_s": 3.785
+      "elapsed_s": 3.92
     },
     {
       "name": "netbet",
@@ -237,31 +237,31 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 10 (page partielle), laliga: 9 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 5.432
+      "elapsed_s": 6.295
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "536 matchs listés sur 11 page(s), prix chargés après appariement",
-      "events": 536,
-      "elapsed_s": 5.93
+      "detail": "532 matchs listés sur 11 page(s), prix chargés après appariement",
+      "events": 532,
+      "elapsed_s": 5.906
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.952
+      "detail": "5 matchs avec liquidité suffisante sur la page reçue",
+      "events": 5,
+      "elapsed_s": 1.037
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "1059 matchs nommés sur 72 h, prix après appariement",
-      "events": 1059,
-      "elapsed_s": 0.572
+      "detail": "1060 matchs nommés sur 72 h, prix après appariement",
+      "events": 1060,
+      "elapsed_s": 0.708
     },
     {
       "name": "the-odds-api",
@@ -277,31 +277,31 @@
       "ok": true,
       "detail": "2 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 2,
-      "elapsed_s": 4.257
+      "elapsed_s": 5.582
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-05T04:58:11.105745+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.121
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-05T04:58:11.105745+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.053
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-05T04:58:11.105745+00:00 après HTTP 403",
+      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.141
     },
     {
       "name": "vbet",
@@ -309,7 +309,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.905
+      "elapsed_s": 0.328
     }
   ],
   "performance": {
