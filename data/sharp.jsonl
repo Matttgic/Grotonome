@@ -1077,3 +1077,4 @@
 {"home": "Manchester United", "away": "Coventry City", "kickoff": "2026-12-05T16:35:00+00:00", "observed_at": "2026-12-05T16:31:10.552302+00:00", "fair_p": [0.5979382730490647, 0.21847895683960092, 0.18358277011133445], "sources": ["pinnacle"]}
 {"home": "Manchester United", "away": "Coventry City", "kickoff": "2026-12-05T16:35:00+00:00", "observed_at": "2026-12-05T16:31:10.552302+00:00", "fair_p": [0.5979382730490647, 0.21847895683960092, 0.18358277011133445], "sources": ["pinnacle"]}
 {"home": "Frosinone", "away": "Inter Milan", "kickoff": "2026-12-05T17:00:00+00:00", "observed_at": "2026-12-05T16:49:10.100292+00:00", "fair_p": [0.14886086046163816, 0.18640011964704123, 0.6647390198913207], "sources": ["smarkets"]}
+{"home": "Frosinone", "away": "Inter Milan", "kickoff": "2026-12-05T17:00:00+00:00", "observed_at": "2026-12-05T16:55:10.682583+00:00", "fair_p": [0.1444726747372092, 0.18457629651771038, 0.6709510287450805], "sources": ["smarkets"]}
