@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:24:55.245421+01:00",
+  "generated_at": "2026-12-05T19:26:31.877999+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -158,9 +158,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": false,
-      "detail": "0 matchs de football avant-match dans la page publique",
+      "detail": "HTTP 403",
       "events": 0,
-      "elapsed_s": 0.652
+      "elapsed_s": 0.129
     },
     {
       "name": "unibet",
@@ -176,7 +176,7 @@
       "ok": true,
       "detail": "ligue 1: 16, ligue 2: 2, premier league: 14, laliga: 16, serie a: 17, bundesliga: 11, champions league: 18",
       "events": 94,
-      "elapsed_s": 3.698
+      "elapsed_s": 4.156
     },
     {
       "name": "netbet",
@@ -184,7 +184,7 @@
       "ok": true,
       "detail": "ligue 1: 7 (page partielle), premier league: 4 (page partielle), laliga: 6 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 24,
-      "elapsed_s": 4.313
+      "elapsed_s": 5.212
     },
     {
       "name": "smarkets",
@@ -192,15 +192,15 @@
       "ok": true,
       "detail": "308 matchs listés sur 7 page(s), prix chargés après appariement",
       "events": 308,
-      "elapsed_s": 2.994
+      "elapsed_s": 4.01
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.438
+      "detail": "1 matchs avec liquidité suffisante sur la page reçue",
+      "events": 1,
+      "elapsed_s": 0.88
     },
     {
       "name": "pinnacle",
@@ -208,7 +208,7 @@
       "ok": true,
       "detail": "553 matchs nommés sur 72 h, prix après appariement",
       "events": 553,
-      "elapsed_s": 0.486
+      "elapsed_s": 0.771
     },
     {
       "name": "the-odds-api",
@@ -222,9 +222,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": true,
-      "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "1 matchs via SportyTrader, horloge 7:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 3.999
+      "elapsed_s": 5.58
     },
     {
       "name": "olybet",
@@ -256,7 +256,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.174
+      "elapsed_s": 0.433
     }
   ],
   "performance": {
