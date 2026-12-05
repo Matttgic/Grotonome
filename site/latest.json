@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:08:31.853360+01:00",
+  "generated_at": "2026-12-05T21:14:31.106447+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -121,7 +121,7 @@
       "ok": true,
       "detail": "ligue 1: 12, ligue 2: 1, premier league: 13, laliga: 15, serie a: 16, bundesliga: 11, champions league: 18",
       "events": 86,
-      "elapsed_s": 4.158
+      "elapsed_s": 4.287
     },
     {
       "name": "netbet",
@@ -129,31 +129,31 @@
       "ok": true,
       "detail": "ligue 1: 3 (page partielle), premier league: 3 (page partielle), laliga: 5 (page partielle), serie a: 6 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 17,
-      "elapsed_s": 5.301
+      "elapsed_s": 5.393
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "314 matchs listés sur 7 page(s), prix chargés après appariement",
-      "events": 314,
-      "elapsed_s": 3.827
+      "detail": "313 matchs listés sur 7 page(s), prix chargés après appariement",
+      "events": 313,
+      "elapsed_s": 4.254
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.684
+      "detail": "2 matchs avec liquidité suffisante sur la page reçue",
+      "events": 2,
+      "elapsed_s": 0.599
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "537 matchs nommés sur 72 h, prix après appariement",
-      "events": 537,
-      "elapsed_s": 0.688
+      "detail": "536 matchs nommés sur 72 h, prix après appariement",
+      "events": 536,
+      "elapsed_s": 0.709
     },
     {
       "name": "the-odds-api",
@@ -167,9 +167,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": false,
-      "detail": "0 matchs via SportyTrader, horloge 7:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "0 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.788
+      "elapsed_s": 4.758
     },
     {
       "name": "olybet",
@@ -201,7 +201,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.477
+      "elapsed_s": 0.538
     }
   ],
   "performance": {
