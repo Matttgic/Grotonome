@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:56:31.126242+01:00",
+  "generated_at": "2026-12-05T20:02:31.249741+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -14,7 +14,7 @@
         "netbet",
         "betclic"
       ],
-      "margin": 0.07134743642400743,
+      "margin": 0.07606052703317445,
       "surebet": false
     },
     {
@@ -23,16 +23,25 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.09038448346823968,
+      "margin": 0.0855767911605474,
       "surebet": false
     },
     {
-      "match": "Lens – Le Havre",
+      "match": "FC Barcelone – Celta Vigo",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09492924528301883,
+      "margin": 0.0952121624687996,
+      "surebet": false
+    },
+    {
+      "match": "AS Monaco – Angers",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09593780641546434,
       "surebet": false
     },
     {
@@ -45,30 +54,12 @@
       "surebet": false
     },
     {
-      "match": "Paris FC – Le Mans",
+      "match": "Lens – Le Havre",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09780844155844148,
-      "surebet": false
-    },
-    {
-      "match": "FC Barcelone – Celta Vigo",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.0982890855457228,
-      "surebet": false
-    },
-    {
-      "match": "AS Monaco – Angers",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09886007409518394,
+      "margin": 0.09864253393665146,
       "surebet": false
     },
     {
@@ -96,6 +87,15 @@
         "netbet"
       ],
       "margin": 0.10249433106575956,
+      "surebet": false
+    },
+    {
+      "match": "Paris FC – Le Mans",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10294718770438194,
       "surebet": false
     },
     {
@@ -176,7 +176,7 @@
       "ok": true,
       "detail": "ligue 1: 16, ligue 2: 2, premier league: 14, laliga: 16, serie a: 17, bundesliga: 11, champions league: 18",
       "events": 94,
-      "elapsed_s": 4.157
+      "elapsed_s": 4.175
     },
     {
       "name": "netbet",
@@ -184,31 +184,31 @@
       "ok": true,
       "detail": "ligue 1: 7 (page partielle), premier league: 4 (page partielle), laliga: 6 (page partielle), serie a: 7 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 24,
-      "elapsed_s": 5.644
+      "elapsed_s": 5.745
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "307 matchs listés sur 7 page(s), prix chargés après appariement",
-      "events": 307,
-      "elapsed_s": 4.205
+      "detail": "314 matchs listés sur 7 page(s), prix chargés après appariement",
+      "events": 314,
+      "elapsed_s": 4.115
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "7 matchs avec liquidité suffisante sur la page reçue",
-      "events": 7,
-      "elapsed_s": 0.918
+      "detail": "8 matchs avec liquidité suffisante sur la page reçue",
+      "events": 8,
+      "elapsed_s": 0.93
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "544 matchs nommés sur 72 h, prix après appariement",
-      "events": 544,
-      "elapsed_s": 0.72
+      "detail": "538 matchs nommés sur 72 h, prix après appariement",
+      "events": 538,
+      "elapsed_s": 0.704
     },
     {
       "name": "the-odds-api",
@@ -222,9 +222,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": true,
-      "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "1 matchs via SportyTrader, horloge 7:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 5.683
+      "elapsed_s": 5.25
     },
     {
       "name": "olybet",
@@ -256,7 +256,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.543
+      "elapsed_s": 0.485
     }
   ],
   "performance": {
