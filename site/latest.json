@@ -1,12 +1,23 @@
 {
-  "generated_at": "2026-12-05T06:59:23.503829+01:00",
+  "generated_at": "2026-12-05T07:05:23.953155+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 124,
-  "unpriced": 30,
+  "unmatched": 119,
+  "unpriced": 26,
   "shopping": [
+    {
+      "match": "Lens – Le Havre",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet",
+        "betclic"
+      ],
+      "margin": 0.07280219780219777,
+      "surebet": false
+    },
     {
       "match": "Paris FC – Le Mans",
       "books": [
@@ -16,17 +27,6 @@
         "betclic"
       ],
       "margin": 0.07599617394550195,
-      "surebet": false
-    },
-    {
-      "match": "Lens – Le Havre",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet",
-        "betclic"
-      ],
-      "margin": 0.07876522702104083,
       "surebet": false
     },
     {
@@ -144,17 +144,17 @@
         "winamax",
         "netbet"
       ],
-      "margin": 0.09157448377581123,
+      "margin": 0.09342498331014348,
       "surebet": false
     },
     {
-      "match": "Brentford – Manchester City",
+      "match": "Nottingham Forest – Brighton",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.0919871794871796,
+      "margin": 0.0946025055614097,
       "surebet": false
     },
     {
@@ -178,13 +178,13 @@
       "surebet": false
     },
     {
-      "match": "Nottingham Forest – Brighton",
+      "match": "Brentford – Manchester City",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.09665299780267,
+      "margin": 0.09694749694749705,
       "surebet": false
     },
     {
@@ -212,9 +212,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "37 matchs de football avant-match dans la page publique",
-      "events": 37,
-      "elapsed_s": 0.97
+      "detail": "34 matchs de football avant-match dans la page publique",
+      "events": 34,
+      "elapsed_s": 0.996
     },
     {
       "name": "unibet",
@@ -230,7 +230,7 @@
       "ok": true,
       "detail": "ligue 1: 17, ligue 2: 3, premier league: 20, laliga: 19, serie a: 19, bundesliga: 17, champions league: 18",
       "events": 113,
-      "elapsed_s": 4.036
+      "elapsed_s": 3.941
     },
     {
       "name": "netbet",
@@ -238,31 +238,31 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 10 (page partielle), laliga: 9 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 6.254
+      "elapsed_s": 6.658
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "537 matchs listés sur 11 page(s), prix chargés après appariement",
-      "events": 537,
-      "elapsed_s": 6.367
+      "detail": "535 matchs listés sur 11 page(s), prix chargés après appariement",
+      "events": 535,
+      "elapsed_s": 6.856
     },
     {
       "name": "matchbook",
       "kind": "sharp",
-      "ok": true,
-      "detail": "2 matchs avec liquidité suffisante sur la page reçue",
-      "events": 2,
-      "elapsed_s": 1.071
+      "ok": false,
+      "detail": "0 matchs avec liquidité suffisante sur la page reçue",
+      "events": 0,
+      "elapsed_s": 0.912
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "1079 matchs nommés sur 72 h, prix après appariement",
-      "events": 1079,
-      "elapsed_s": 0.644
+      "detail": "1081 matchs nommés sur 72 h, prix après appariement",
+      "events": 1081,
+      "elapsed_s": 0.593
     },
     {
       "name": "the-odds-api",
@@ -278,7 +278,7 @@
       "ok": true,
       "detail": "3 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 3,
-      "elapsed_s": 5.696
+      "elapsed_s": 4.313
     },
     {
       "name": "olybet",
@@ -310,7 +310,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.338
+      "elapsed_s": 0.366
     }
   ],
   "performance": {
