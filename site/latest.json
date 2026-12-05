@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T08:05:23.598413+01:00",
+  "generated_at": "2026-12-05T08:11:24.008596+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 116,
-  "unpriced": 27,
+  "unmatched": 123,
+  "unpriced": 29,
   "shopping": [
     {
       "match": "Paris FC – Le Mans",
@@ -19,6 +19,16 @@
       "surebet": false
     },
     {
+      "match": "Lille – Auxerre",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.07533467308898745,
+      "surebet": false
+    },
+    {
       "match": "Lens – Le Havre",
       "books": [
         "winamax",
@@ -26,7 +36,7 @@
         "netbet",
         "betclic"
       ],
-      "margin": 0.07280219780219777,
+      "margin": 0.07683445586671378,
       "surebet": false
     },
     {
@@ -36,28 +46,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.08261863922241286,
-      "surebet": false
-    },
-    {
-      "match": "Lille – Auxerre",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.08479093786440117,
-      "surebet": false
-    },
-    {
-      "match": "Strasbourg – Lorient",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet",
-        "betclic"
-      ],
-      "margin": 0.08523594718381444,
+      "margin": 0.07756813417190767,
       "surebet": false
     },
     {
@@ -71,6 +60,16 @@
       "surebet": false
     },
     {
+      "match": "Monaco – Angers",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.08644628099173568,
+      "surebet": false
+    },
+    {
       "match": "Brentford – Manchester City",
       "books": [
         "winamax",
@@ -81,13 +80,14 @@
       "surebet": false
     },
     {
-      "match": "Monaco – Angers",
+      "match": "Strasbourg – Lorient",
       "books": [
         "winamax",
         "pmu",
-        "netbet"
+        "netbet",
+        "betclic"
       ],
-      "margin": 0.08773660357238078,
+      "margin": 0.08697628829067128,
       "surebet": false
     },
     {
@@ -120,13 +120,13 @@
       "surebet": false
     },
     {
-      "match": "Villarreal – Real Sociedad",
+      "match": "Chelsea – Liverpool",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.09076046489041412,
+      "margin": 0.09078309078309088,
       "surebet": false
     },
     {
@@ -140,13 +140,22 @@
       "surebet": false
     },
     {
-      "match": "Chelsea – Liverpool",
+      "match": "Aston Villa – Crystal Palace",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.0944854232525465,
+      "margin": 0.09267072980153146,
+      "surebet": false
+    },
+    {
+      "match": "Monza – Côme",
+      "books": [
+        "winamax",
+        "netbet"
+      ],
+      "margin": 0.09396858158468069,
       "surebet": false
     },
     {
@@ -170,22 +179,13 @@
       "surebet": false
     },
     {
-      "match": "Monza – Côme",
-      "books": [
-        "winamax",
-        "netbet"
-      ],
-      "margin": 0.09620822324201539,
-      "surebet": false
-    },
-    {
-      "match": "Aston Villa – Crystal Palace",
+      "match": "Villarreal – Real Sociedad",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.09650479160660774,
+      "margin": 0.0967327534713982,
       "surebet": false
     },
     {
@@ -213,9 +213,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "36 matchs de football avant-match dans la page publique",
-      "events": 36,
-      "elapsed_s": 0.951
+      "detail": "37 matchs de football avant-match dans la page publique",
+      "events": 37,
+      "elapsed_s": 0.945
     },
     {
       "name": "unibet",
@@ -231,7 +231,7 @@
       "ok": true,
       "detail": "ligue 1: 17, ligue 2: 3, premier league: 20, laliga: 19, serie a: 19, bundesliga: 17, champions league: 18",
       "events": 113,
-      "elapsed_s": 3.794
+      "elapsed_s": 4.11
     },
     {
       "name": "netbet",
@@ -239,7 +239,7 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 10 (page partielle), laliga: 9 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 5.428
+      "elapsed_s": 6.439
     },
     {
       "name": "smarkets",
@@ -247,15 +247,15 @@
       "ok": true,
       "detail": "549 matchs listés sur 11 page(s), prix chargés après appariement",
       "events": 549,
-      "elapsed_s": 5.678
+      "elapsed_s": 6.84
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "6 matchs avec liquidité suffisante sur la page reçue",
-      "events": 6,
-      "elapsed_s": 0.989
+      "detail": "4 matchs avec liquidité suffisante sur la page reçue",
+      "events": 4,
+      "elapsed_s": 0.969
     },
     {
       "name": "pinnacle",
@@ -263,7 +263,7 @@
       "ok": true,
       "detail": "1096 matchs nommés sur 72 h, prix après appariement",
       "events": 1096,
-      "elapsed_s": 0.671
+      "elapsed_s": 0.551
     },
     {
       "name": "the-odds-api",
@@ -277,9 +277,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": true,
-      "detail": "3 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "3 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 3,
-      "elapsed_s": 4.261
+      "elapsed_s": 5.106
     },
     {
       "name": "olybet",
@@ -311,7 +311,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.357
+      "elapsed_s": 0.301
     }
   ],
   "performance": {
