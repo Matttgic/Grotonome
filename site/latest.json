@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:19:10.822424+01:00",
+  "generated_at": "2026-12-05T16:25:10.701913+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -45,12 +45,12 @@
       "surebet": false
     },
     {
-      "match": "Manchester United – Coventry City",
+      "match": "FC Barcelone – Celta Vigo",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.09526657552973328,
+      "margin": 0.0952121624687996,
       "surebet": false
     },
     {
@@ -63,12 +63,12 @@
       "surebet": false
     },
     {
-      "match": "FC Barcelone – Celta Vigo",
+      "match": "Athletic Bilbao – Real Madrid",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.0982890855457228,
+      "margin": 0.09789789789789793,
       "surebet": false
     },
     {
@@ -123,15 +123,6 @@
         "netbet"
       ],
       "margin": 0.10124927532936989,
-      "surebet": false
-    },
-    {
-      "match": "Athletic Bilbao – Real Madrid",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.1029484029484029,
       "surebet": false
     },
     {
@@ -196,7 +187,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.649
+      "elapsed_s": 0.585
     },
     {
       "name": "unibet",
@@ -212,7 +203,7 @@
       "ok": true,
       "detail": "ligue 1: 17, ligue 2: 2, premier league: 16, laliga: 17, serie a: 18, bundesliga: 12, champions league: 18",
       "events": 100,
-      "elapsed_s": 3.707
+      "elapsed_s": 3.783
     },
     {
       "name": "netbet",
@@ -220,15 +211,15 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 6 (page partielle), laliga: 7 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 29,
-      "elapsed_s": 4.595
+      "elapsed_s": 4.96
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "367 matchs listés sur 8 page(s), prix chargés après appariement",
-      "events": 367,
-      "elapsed_s": 3.765
+      "detail": "368 matchs listés sur 8 page(s), prix chargés après appariement",
+      "events": 368,
+      "elapsed_s": 3.445
     },
     {
       "name": "matchbook",
@@ -236,15 +227,15 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.427
+      "elapsed_s": 0.417
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "702 matchs nommés sur 72 h, prix après appariement",
-      "events": 702,
-      "elapsed_s": 0.699
+      "detail": "700 matchs nommés sur 72 h, prix après appariement",
+      "events": 700,
+      "elapsed_s": 0.71
     },
     {
       "name": "the-odds-api",
@@ -260,7 +251,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.088
+      "elapsed_s": 5.085
     },
     {
       "name": "olybet",
@@ -292,7 +283,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.236
+      "elapsed_s": 0.338
     }
   ],
   "performance": {
