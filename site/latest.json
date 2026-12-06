@@ -1,28 +1,12 @@
 {
-  "generated_at": "2026-12-06T17:00:49.328234+01:00",
+  "generated_at": "2026-12-06T17:06:49.201027+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [
-    {
-      "match": "Sturm Graz – Austria Vienne",
-      "bookmaker": "winamax",
-      "reason": "coup d'envoi passé"
-    }
-  ],
+  "skipped": [],
   "unmatched": 102,
   "unpriced": 0,
   "shopping": [
-    {
-      "match": "Rennes – Brest",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.08858858858858842,
-      "surebet": false
-    },
     {
       "match": "Getafe – Valence",
       "books": [
@@ -30,6 +14,16 @@
         "netbet"
       ],
       "margin": 0.09019029750737051,
+      "surebet": false
+    },
+    {
+      "match": "Tottenham – Arsenal",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09356819650937287,
       "surebet": false
     },
     {
@@ -42,13 +36,13 @@
       "surebet": false
     },
     {
-      "match": "Tottenham – Arsenal",
+      "match": "Rennes – Brest",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.09660383490412738,
+      "margin": 0.09609609609609615,
       "surebet": false
     },
     {
@@ -202,9 +196,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "13 matchs de football avant-match dans la page publique",
-      "events": 13,
-      "elapsed_s": 0.936
+      "detail": "12 matchs de football avant-match dans la page publique",
+      "events": 12,
+      "elapsed_s": 0.951
     },
     {
       "name": "unibet",
@@ -220,7 +214,7 @@
       "ok": true,
       "detail": "ligue 1: 11, ligue 2: 1, premier league: 11, laliga: 13, serie a: 14, bundesliga: 10, champions league: 18",
       "events": 78,
-      "elapsed_s": 3.792
+      "elapsed_s": 3.768
     },
     {
       "name": "netbet",
@@ -228,31 +222,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 37,
-      "elapsed_s": 5.686
+      "elapsed_s": 5.647
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "218 matchs listés sur 5 page(s), prix chargés après appariement",
-      "events": 218,
-      "elapsed_s": 2.084
+      "detail": "209 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 209,
+      "elapsed_s": 2.997
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "2 matchs avec liquidité suffisante sur la page reçue",
-      "events": 2,
-      "elapsed_s": 0.647
+      "detail": "1 matchs avec liquidité suffisante sur la page reçue",
+      "events": 1,
+      "elapsed_s": 0.745
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "256 matchs nommés sur 72 h, prix après appariement",
-      "events": 256,
-      "elapsed_s": 0.436
+      "detail": "257 matchs nommés sur 72 h, prix après appariement",
+      "events": 257,
+      "elapsed_s": 0.361
     },
     {
       "name": "the-odds-api",
@@ -266,9 +260,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": false,
-      "detail": "0 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.218
+      "elapsed_s": 4.517
     },
     {
       "name": "olybet",
@@ -300,7 +294,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.278
+      "elapsed_s": 0.713
     }
   ],
   "performance": {
