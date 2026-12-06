@@ -1,10 +1,16 @@
 {
-  "generated_at": "2026-12-06T14:42:02.415843+01:00",
+  "generated_at": "2026-12-06T14:48:02.388919+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [],
-  "unmatched": 87,
+  "skipped": [
+    {
+      "match": "ESTAC Troyes – Lyon",
+      "bookmaker": "betclic",
+      "reason": "cote Betclic figée, sharp bougé d'au moins 2 points"
+    }
+  ],
+  "unmatched": 88,
   "unpriced": 0,
   "shopping": [
     {
@@ -24,16 +30,7 @@
         "netbet",
         "betclic"
       ],
-      "margin": 0.0856922912760476,
-      "surebet": false
-    },
-    {
-      "match": "Athletic Bilbao – Real Madrid",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09223166194680443,
+      "margin": 0.08389945366231455,
       "surebet": false
     },
     {
@@ -52,6 +49,15 @@
         "netbet"
       ],
       "margin": 0.09675961513242193,
+      "surebet": false
+    },
+    {
+      "match": "Athletic Bilbao – Real Madrid",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09851018546670742,
       "surebet": false
     },
     {
@@ -197,13 +203,13 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.565
+      "elapsed_s": 0.564
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "HTTP 403",
+      "detail": "recul jusqu'à 2026-12-06T15:42:02.415843+00:00 après HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -213,7 +219,7 @@
       "ok": true,
       "detail": "ligue 1: 12, ligue 2: 1, premier league: 13, laliga: 14, serie a: 15, bundesliga: 11, champions league: 18",
       "events": 84,
-      "elapsed_s": 3.775
+      "elapsed_s": 3.774
     },
     {
       "name": "netbet",
@@ -221,15 +227,15 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 7 (page partielle), laliga: 10 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 34,
-      "elapsed_s": 4.567
+      "elapsed_s": 4.652
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "262 matchs listés sur 6 page(s), prix chargés après appariement",
-      "events": 262,
-      "elapsed_s": 2.714
+      "detail": "261 matchs listés sur 6 page(s), prix chargés après appariement",
+      "events": 261,
+      "elapsed_s": 3.771
     },
     {
       "name": "matchbook",
@@ -237,15 +243,15 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.422
+      "elapsed_s": 0.318
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "455 matchs nommés sur 72 h, prix après appariement",
-      "events": 455,
-      "elapsed_s": 0.481
+      "detail": "456 matchs nommés sur 72 h, prix après appariement",
+      "events": 456,
+      "elapsed_s": 0.516
     },
     {
       "name": "the-odds-api",
@@ -261,31 +267,31 @@
       "ok": true,
       "detail": "2 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 2,
-      "elapsed_s": 4.663
+      "elapsed_s": 4.093
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-12-06T15:42:02.415843+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.083
+      "elapsed_s": 0.0
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-12-06T15:42:02.415843+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.13
+      "elapsed_s": 0.0
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
+      "detail": "recul jusqu'à 2026-12-06T15:42:02.415843+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.441
+      "elapsed_s": 0.0
     },
     {
       "name": "vbet",
@@ -293,7 +299,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.369
+      "elapsed_s": 0.24
     }
   ],
   "performance": {
