@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:36:02.924756+01:00",
+  "generated_at": "2026-12-06T12:42:02.599343+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -195,13 +195,13 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.309
+      "elapsed_s": 0.353
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "HTTP 403",
+      "detail": "recul jusqu'à 2026-12-06T13:36:02.924756+00:00 après HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 12, ligue 2: 1, premier league: 13, laliga: 15, serie a: 15, bundesliga: 11, champions league: 18",
       "events": 85,
-      "elapsed_s": 3.958
+      "elapsed_s": 3.744
     },
     {
       "name": "netbet",
@@ -219,7 +219,7 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 7 (page partielle), laliga: 11 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 35,
-      "elapsed_s": 4.296
+      "elapsed_s": 4.236
     },
     {
       "name": "smarkets",
@@ -227,15 +227,15 @@
       "ok": true,
       "detail": "307 matchs listés sur 7 page(s), prix chargés après appariement",
       "events": 307,
-      "elapsed_s": 3.729
+      "elapsed_s": 3.581
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "5 matchs avec liquidité suffisante sur la page reçue",
-      "events": 5,
-      "elapsed_s": 0.409
+      "detail": "6 matchs avec liquidité suffisante sur la page reçue",
+      "events": 6,
+      "elapsed_s": 0.567
     },
     {
       "name": "pinnacle",
@@ -259,31 +259,31 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 3.902
+      "elapsed_s": 4.519
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-12-06T13:36:02.924756+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.145
+      "elapsed_s": 0.0
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-12-06T13:36:02.924756+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.052
+      "elapsed_s": 0.0
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
+      "detail": "recul jusqu'à 2026-12-06T13:36:02.924756+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.454
+      "elapsed_s": 0.0
     },
     {
       "name": "vbet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.372
+      "elapsed_s": 0.297
     }
   ],
   "performance": {
