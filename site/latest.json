@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:12:49.166116+01:00",
+  "generated_at": "2026-12-06T18:18:49.902711+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -8,22 +8,14 @@
   "unpriced": 0,
   "shopping": [
     {
-      "match": "Fulham – Brentford",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09128611260807418,
-      "surebet": false
-    },
-    {
       "match": "Marseille – Nice",
       "books": [
         "winamax",
         "pmu",
-        "netbet"
+        "netbet",
+        "betclic"
       ],
-      "margin": 0.09529585029888255,
+      "margin": 0.07938876303496878,
       "surebet": false
     },
     {
@@ -32,7 +24,7 @@
         "winamax",
         "netbet"
       ],
-      "margin": 0.09668380400087706,
+      "margin": 0.09019029750737051,
       "surebet": false
     },
     {
@@ -50,7 +42,7 @@
         "winamax",
         "netbet"
       ],
-      "margin": 0.0988483325205387,
+      "margin": 0.1000894697942194,
       "surebet": false
     },
     {
@@ -99,21 +91,21 @@
       "surebet": false
     },
     {
-      "match": "Rennes – AS Monaco",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10381179498826554,
-      "surebet": false
-    },
-    {
       "match": "Arsenal – Bournemouth",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.10455934793683141,
+      "surebet": false
+    },
+    {
+      "match": "Rennes – AS Monaco",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10491554203099418,
       "surebet": false
     },
     {
@@ -141,6 +133,15 @@
         "netbet"
       ],
       "margin": 0.10660596576089532,
+      "surebet": false
+    },
+    {
+      "match": "Fulham – Brentford",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10781375487257838,
       "surebet": false
     },
     {
@@ -196,7 +197,7 @@
       "ok": true,
       "detail": "9 matchs de football avant-match dans la page publique",
       "events": 9,
-      "elapsed_s": 1.01
+      "elapsed_s": 0.948
     },
     {
       "name": "unibet",
@@ -212,7 +213,7 @@
       "ok": true,
       "detail": "ligue 1: 10, ligue 2: 1, premier league: 10, laliga: 13, serie a: 13, bundesliga: 9, champions league: 18",
       "events": 74,
-      "elapsed_s": 3.758
+      "elapsed_s": 3.768
     },
     {
       "name": "netbet",
@@ -220,7 +221,7 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 9 (page partielle), laliga: 12 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 38,
-      "elapsed_s": 5.562
+      "elapsed_s": 9.363
     },
     {
       "name": "smarkets",
@@ -228,7 +229,7 @@
       "ok": true,
       "detail": "185 matchs listés sur 4 page(s), prix chargés après appariement",
       "events": 185,
-      "elapsed_s": 2.069
+      "elapsed_s": 1.943
     },
     {
       "name": "matchbook",
@@ -236,15 +237,15 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.661
+      "elapsed_s": 1.012
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "225 matchs nommés sur 72 h, prix après appariement",
-      "events": 225,
-      "elapsed_s": 0.341
+      "detail": "222 matchs nommés sur 72 h, prix après appariement",
+      "events": 222,
+      "elapsed_s": 0.343
     },
     {
       "name": "the-odds-api",
@@ -257,10 +258,10 @@
     {
       "name": "betclic",
       "kind": "book",
-      "ok": false,
-      "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
-      "events": 0,
-      "elapsed_s": 4.103
+      "ok": true,
+      "detail": "1 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
+      "events": 1,
+      "elapsed_s": 4.461
     },
     {
       "name": "olybet",
@@ -292,7 +293,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.319
+      "elapsed_s": 0.32
     }
   ],
   "performance": {
