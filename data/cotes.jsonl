@@ -24371,3 +24371,4 @@
 {"at": "2026-12-06T00:45:59.633231+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Milan AC", "away": "Parme", "kickoff": "2026-12-06T19:45:00+00:00", "odds": [1.17, 6.0, 11.0], "probs": null}
 {"at": "2026-12-06T01:09:59.704370+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Osasuna", "away": "Elche", "kickoff": "2026-12-06T13:00:00+00:00", "odds": [1.91, 3.3, 3.5], "probs": null}
 {"at": "2026-12-06T01:21:59.563761+00:00", "kind": "book", "source": "netbet", "competition": "premier league", "home": "Tottenham", "away": "Arsenal", "kickoff": "2026-12-06T16:30:00+00:00", "odds": [3.75, 3.3, 1.88], "probs": null}
+{"at": "2026-12-06T01:39:59.854403+00:00", "kind": "sharp", "source": "matchbook", "competition": "", "home": "Sanfrecce Hiroshima", "away": "Vissel Kobe", "kickoff": "2026-12-06T05:00:00+00:00", "odds": null, "probs": [0.49271762229917826, 0.24404471653117354, 0.26333816602402726]}
