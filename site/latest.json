@@ -1,20 +1,9 @@
 {
-  "generated_at": "2026-12-06T18:30:50.055829+01:00",
+  "generated_at": "2026-12-06T18:36:49.288160+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
-  "skipped": [
-    {
-      "match": "Getafe – Valence",
-      "bookmaker": "winamax",
-      "reason": "coup d'envoi passé"
-    },
-    {
-      "match": "PAOK Salonique – NFC Volos",
-      "bookmaker": "winamax",
-      "reason": "coup d'envoi passé"
-    }
-  ],
+  "skipped": [],
   "unmatched": 101,
   "unpriced": 0,
   "shopping": [
@@ -206,9 +195,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "9 matchs de football avant-match dans la page publique",
-      "events": 9,
-      "elapsed_s": 0.946
+      "detail": "7 matchs de football avant-match dans la page publique",
+      "events": 7,
+      "elapsed_s": 0.94
     },
     {
       "name": "unibet",
@@ -222,9 +211,9 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 10, ligue 2: 1, premier league: 10, laliga: 13, serie a: 13, bundesliga: 9, champions league: 18",
-      "events": 74,
-      "elapsed_s": 3.833
+      "detail": "ligue 1: 10, ligue 2: 1, premier league: 10, laliga: 12, serie a: 13, bundesliga: 9, champions league: 18",
+      "events": 73,
+      "elapsed_s": 3.803
     },
     {
       "name": "netbet",
@@ -232,15 +221,15 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 9 (page partielle), laliga: 11 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 37,
-      "elapsed_s": 5.59
+      "elapsed_s": 5.266
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "182 matchs listés sur 4 page(s), prix chargés après appariement",
-      "events": 182,
-      "elapsed_s": 2.39
+      "detail": "179 matchs listés sur 4 page(s), prix chargés après appariement",
+      "events": 179,
+      "elapsed_s": 2.16
     },
     {
       "name": "matchbook",
@@ -248,7 +237,7 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.637
+      "elapsed_s": 0.895
     },
     {
       "name": "pinnacle",
@@ -256,7 +245,7 @@
       "ok": true,
       "detail": "209 matchs nommés sur 72 h, prix après appariement",
       "events": 209,
-      "elapsed_s": 0.326
+      "elapsed_s": 0.331
     },
     {
       "name": "the-odds-api",
@@ -270,9 +259,9 @@
       "name": "betclic",
       "kind": "book",
       "ok": true,
-      "detail": "1 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
+      "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.335
+      "elapsed_s": 4.084
     },
     {
       "name": "olybet",
@@ -304,7 +293,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.294
+      "elapsed_s": 0.298
     }
   ],
   "performance": {
