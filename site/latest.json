@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:36:49.157295+01:00",
+  "generated_at": "2026-12-06T16:42:49.197198+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -8,23 +8,13 @@
   "unpriced": 0,
   "shopping": [
     {
-      "match": "Tottenham – Arsenal",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09357564163876941,
-      "surebet": false
-    },
-    {
       "match": "Rennes – Brest",
       "books": [
         "winamax",
         "pmu",
         "netbet"
       ],
-      "margin": 0.09440603927223368,
+      "margin": 0.08230034545824005,
       "surebet": false
     },
     {
@@ -62,6 +52,16 @@
         "netbet"
       ],
       "margin": 0.09912894123420424,
+      "surebet": false
+    },
+    {
+      "match": "Tottenham – Arsenal",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09967320261437917,
       "surebet": false
     },
     {
@@ -198,13 +198,13 @@
       "ok": true,
       "detail": "11 matchs de football avant-match dans la page publique",
       "events": 11,
-      "elapsed_s": 0.936
+      "elapsed_s": 0.949
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-06T15:42:02.415843+00:00 après HTTP 403",
+      "detail": "HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -214,7 +214,7 @@
       "ok": true,
       "detail": "ligue 1: 11, ligue 2: 1, premier league: 11, laliga: 13, serie a: 14, bundesliga: 10, champions league: 18",
       "events": 78,
-      "elapsed_s": 3.782
+      "elapsed_s": 3.785
     },
     {
       "name": "netbet",
@@ -222,15 +222,15 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 37,
-      "elapsed_s": 4.7
+      "elapsed_s": 13.334
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "229 matchs listés sur 5 page(s), prix chargés après appariement",
-      "events": 229,
-      "elapsed_s": 2.349
+      "detail": "231 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 231,
+      "elapsed_s": 3.042
     },
     {
       "name": "matchbook",
@@ -238,7 +238,7 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.71
+      "elapsed_s": 0.666
     },
     {
       "name": "pinnacle",
@@ -246,7 +246,7 @@
       "ok": true,
       "detail": "291 matchs nommés sur 72 h, prix après appariement",
       "events": 291,
-      "elapsed_s": 0.369
+      "elapsed_s": 0.522
     },
     {
       "name": "the-odds-api",
@@ -262,31 +262,31 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.259
+      "elapsed_s": 4.614
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-06T15:42:02.415843+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.094
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-06T15:42:02.415843+00:00 après HTTP 403",
+      "detail": "HTTP 403, pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.059
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "recul jusqu'à 2026-12-06T15:42:02.415843+00:00 après HTTP 403",
+      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
       "events": 0,
-      "elapsed_s": 0.0
+      "elapsed_s": 0.175
     },
     {
       "name": "vbet",
@@ -294,7 +294,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.35
+      "elapsed_s": 0.33
     }
   ],
   "performance": {
