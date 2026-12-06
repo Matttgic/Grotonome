@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-06T15:30:49.534658+01:00",
+  "generated_at": "2026-12-06T15:36:49.209010+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [
-    {
-      "match": "DAC Dunajská Streda – Skalica",
-      "bookmaker": "winamax",
-      "reason": "coup d'envoi passé"
-    },
     {
       "match": "ESTAC Troyes – Lyon",
       "bookmaker": "betclic",
@@ -19,16 +14,6 @@
   "unpriced": 0,
   "shopping": [
     {
-      "match": "Athletic Bilbao – Real Madrid",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.08119658119658113,
-      "surebet": false
-    },
-    {
       "match": "Marseille – Nice",
       "books": [
         "winamax",
@@ -36,6 +21,16 @@
         "netbet"
       ],
       "margin": 0.0852481085821426,
+      "surebet": false
+    },
+    {
+      "match": "Athletic Bilbao – Real Madrid",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.08537467233119411,
       "surebet": false
     },
     {
@@ -208,9 +203,9 @@
       "name": "winamax",
       "kind": "book",
       "ok": true,
-      "detail": "16 matchs de football avant-match dans la page publique",
-      "events": 16,
-      "elapsed_s": 0.984
+      "detail": "15 matchs de football avant-match dans la page publique",
+      "events": 15,
+      "elapsed_s": 0.931
     },
     {
       "name": "unibet",
@@ -226,7 +221,7 @@
       "ok": true,
       "detail": "ligue 1: 11, ligue 2: 1, premier league: 11, laliga: 14, serie a: 14, bundesliga: 10, champions league: 18",
       "events": 79,
-      "elapsed_s": 3.907
+      "elapsed_s": 3.902
     },
     {
       "name": "netbet",
@@ -234,15 +229,15 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 11 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 38,
-      "elapsed_s": 4.701
+      "elapsed_s": 4.995
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "240 matchs listés sur 5 page(s), prix chargés après appariement",
-      "events": 240,
-      "elapsed_s": 2.506
+      "detail": "239 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 239,
+      "elapsed_s": 2.586
     },
     {
       "name": "matchbook",
@@ -250,7 +245,7 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.723
+      "elapsed_s": 0.94
     },
     {
       "name": "pinnacle",
@@ -258,7 +253,7 @@
       "ok": true,
       "detail": "375 matchs nommés sur 72 h, prix après appariement",
       "events": 375,
-      "elapsed_s": 0.497
+      "elapsed_s": 0.46
     },
     {
       "name": "the-odds-api",
@@ -274,7 +269,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 5.265
+      "elapsed_s": 4.382
     },
     {
       "name": "olybet",
@@ -306,7 +301,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.33
+      "elapsed_s": 0.344
     }
   ],
   "performance": {
