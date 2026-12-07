@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:27:39.498478+01:00",
+  "generated_at": "2026-12-07T01:28:30.857741+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 6, premier league: 10, laliga: 11, serie a: 12, bundesliga: 9, champions league: 18",
       "events": 75,
-      "elapsed_s": 3.804
+      "elapsed_s": 3.618
     },
     {
       "name": "netbet",
@@ -219,7 +219,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 9 (page partielle), laliga: 10 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 3.776
+      "elapsed_s": 4.047
     },
     {
       "name": "smarkets",
@@ -227,15 +227,15 @@
       "ok": true,
       "detail": "163 matchs listés sur 4 page(s), prix chargés après appariement",
       "events": 163,
-      "elapsed_s": 1.748
+      "elapsed_s": 1.694
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "17 matchs avec liquidité suffisante sur la page reçue",
-      "events": 17,
-      "elapsed_s": 0.488
+      "detail": "16 matchs avec liquidité suffisante sur la page reçue",
+      "events": 16,
+      "elapsed_s": 0.422
     },
     {
       "name": "pinnacle",
@@ -243,7 +243,7 @@
       "ok": true,
       "detail": "199 matchs nommés sur 72 h, prix après appariement",
       "events": 199,
-      "elapsed_s": 0.296
+      "elapsed_s": 0.301
     },
     {
       "name": "the-odds-api",
@@ -259,7 +259,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 3.865
+      "elapsed_s": 3.855
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.337
+      "elapsed_s": 0.299
     }
   ],
   "performance": {
