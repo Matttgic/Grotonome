@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:09:03.011991+01:00",
+  "generated_at": "2026-12-07T06:15:02.849000+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -8,21 +8,22 @@
   "unpriced": 0,
   "shopping": [
     {
-      "match": "Udinese – Frosinone",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.08989508361084253,
-      "surebet": false
-    },
-    {
       "match": "Arsenal – Real Madrid",
       "books": [
         "winamax",
         "pmu"
       ],
       "margin": 0.09299139678886514,
+      "surebet": false
+    },
+    {
+      "match": "Fiorentina – Cagliari",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09381406857546848,
       "surebet": false
     },
     {
@@ -80,6 +81,15 @@
       "surebet": false
     },
     {
+      "match": "Udinese – Frosinone",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09985261606484896,
+      "surebet": false
+    },
+    {
       "match": "Brest – Troyes",
       "books": [
         "pmu",
@@ -95,16 +105,6 @@
         "pmu"
       ],
       "margin": 0.10104529616724744,
-      "surebet": false
-    },
-    {
-      "match": "Fiorentina – Cagliari",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.1013419216317768,
       "surebet": false
     },
     {
@@ -180,12 +180,12 @@
       "surebet": false
     },
     {
-      "match": "Bayern Munich – Slavia Prague",
+      "match": "Venise – Sassuolo",
       "books": [
         "winamax",
-        "pmu"
+        "netbet"
       ],
-      "margin": 0.10673796791443846,
+      "margin": 0.10614192009540835,
       "surebet": false
     }
   ],
@@ -196,7 +196,7 @@
       "ok": true,
       "detail": "41 matchs de football avant-match dans la page publique",
       "events": 41,
-      "elapsed_s": 0.496
+      "elapsed_s": 0.823
     },
     {
       "name": "unibet",
@@ -212,7 +212,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 6, premier league: 10, laliga: 11, serie a: 12, bundesliga: 9, champions league: 18",
       "events": 75,
-      "elapsed_s": 3.315
+      "elapsed_s": 3.425
     },
     {
       "name": "netbet",
@@ -220,7 +220,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 11 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 40,
-      "elapsed_s": 4.152
+      "elapsed_s": 4.308
     },
     {
       "name": "smarkets",
@@ -228,15 +228,15 @@
       "ok": true,
       "detail": "169 matchs listés sur 4 page(s), prix chargés après appariement",
       "events": 169,
-      "elapsed_s": 1.555
+      "elapsed_s": 1.435
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "9 matchs avec liquidité suffisante sur la page reçue",
-      "events": 9,
-      "elapsed_s": 0.426
+      "detail": "5 matchs avec liquidité suffisante sur la page reçue",
+      "events": 5,
+      "elapsed_s": 0.399
     },
     {
       "name": "pinnacle",
@@ -244,7 +244,7 @@
       "ok": true,
       "detail": "214 matchs nommés sur 72 h, prix après appariement",
       "events": 214,
-      "elapsed_s": 0.222
+      "elapsed_s": 0.227
     },
     {
       "name": "the-odds-api",
@@ -260,7 +260,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 3.663
+      "elapsed_s": 3.675
     },
     {
       "name": "olybet",
@@ -292,7 +292,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.152
+      "elapsed_s": 0.149
     }
   ],
   "performance": {
