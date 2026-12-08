@@ -1247,3 +1247,4 @@
 {"home": "Sevilla", "away": "Málaga", "kickoff": "2026-12-07T20:00:00+00:00", "observed_at": "2026-12-07T19:53:09.686629+00:00", "fair_p": [0.6760494986544253, 0.20189094106299108, 0.12205956028258362], "sources": ["matchbook", "smarkets", "pinnacle"]}
 {"home": "Sevilla", "away": "Málaga", "kickoff": "2026-12-07T20:05:00+00:00", "observed_at": "2026-12-07T19:59:09.774265+00:00", "fair_p": [0.6712326026991589, 0.20331110700567345, 0.12545629029516772], "sources": ["matchbook", "smarkets", "pinnacle"]}
 {"home": "Villarreal", "away": "Sabah FK", "kickoff": "2026-12-08T17:45:00+00:00", "observed_at": "2026-12-08T17:32:10.731492+00:00", "fair_p": [0.8208731554985382, 0.11197037812841108, 0.06715646637305066], "sources": ["pinnacle"]}
+{"home": "Villarreal", "away": "Sabah FK", "kickoff": "2026-12-08T17:45:00+00:00", "observed_at": "2026-12-08T17:38:10.829811+00:00", "fair_p": [0.8208731554985382, 0.11197037812841108, 0.06715646637305066], "sources": ["pinnacle"]}
