@@ -26249,3 +26249,4 @@
 {"at": "2026-12-08T06:06:17.926242+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Auxerre", "away": "Toulouse", "kickoff": "2026-12-11T19:45:00+00:00", "odds": [3.8, 3.45, 1.75], "probs": null}
 {"at": "2026-12-08T06:06:17.926242+00:00", "kind": "book", "source": "netbet", "competition": "premier league", "home": "Manchester City", "away": "Chelsea", "kickoff": "2026-12-12T17:30:00+00:00", "odds": [1.43, 4.4, 5.0], "probs": null}
 {"at": "2026-12-08T06:12:17.558848+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Lecce", "away": "Sassuolo", "kickoff": "2026-12-12T17:00:00+00:00", "odds": [2.42, 3.25, 2.52], "probs": null}
+{"at": "2026-12-08T06:24:17.710806+00:00", "kind": "book", "source": "pmu", "competition": "champions league", "home": "Napoli", "away": "FC Bruges", "kickoff": "2026-12-08T20:00:00+00:00", "odds": [1.68, 3.85, 3.45], "probs": null, "movement_at": "2026-12-08T06:21:55+00:00"}
