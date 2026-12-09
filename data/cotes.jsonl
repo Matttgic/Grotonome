@@ -27002,3 +27002,4 @@
 {"at": "2026-12-09T10:15:39.622849+00:00", "kind": "book", "source": "pmu", "competition": "champions league", "home": "Liverpool", "away": "FC Porto", "kickoff": "2026-12-09T20:00:00+00:00", "odds": [1.44, 4.25, 5.5], "probs": null, "movement_at": "2026-12-09T10:11:53+00:00"}
 {"at": "2026-12-09T10:15:39.622849+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Elche", "away": "Séville", "kickoff": "2026-12-11T20:00:00+00:00", "odds": [3.5, 3.3, 1.9], "probs": null}
 {"at": "2026-12-09T10:15:39.622849+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Parme", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "odds": [4.8, 3.9, 1.53], "probs": null}
+{"at": "2026-12-09T10:21:39.995317+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Parme", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "odds": [4.9, 3.9, 1.52], "probs": null}
