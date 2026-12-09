@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:05:09.083866+01:00",
+  "generated_at": "2026-12-09T22:11:09.927852+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -213,7 +213,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 15, champions league: 0",
       "events": 93,
-      "elapsed_s": 3.803
+      "elapsed_s": 3.879
     },
     {
       "name": "netbet",
@@ -221,7 +221,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 5.062
+      "elapsed_s": 5.488
     },
     {
       "name": "smarkets",
@@ -229,7 +229,7 @@
       "ok": true,
       "detail": "289 matchs listés sur 6 page(s), prix chargés après appariement",
       "events": 289,
-      "elapsed_s": 2.611
+      "elapsed_s": 2.759
     },
     {
       "name": "matchbook",
@@ -237,7 +237,7 @@
       "ok": true,
       "detail": "6 matchs avec liquidité suffisante sur la page reçue",
       "events": 6,
-      "elapsed_s": 0.713
+      "elapsed_s": 0.52
     },
     {
       "name": "pinnacle",
@@ -245,7 +245,7 @@
       "ok": true,
       "detail": "328 matchs nommés sur 72 h, prix après appariement",
       "events": 328,
-      "elapsed_s": 0.487
+      "elapsed_s": 0.438
     },
     {
       "name": "the-odds-api",
@@ -261,7 +261,7 @@
       "ok": true,
       "detail": "2 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
       "events": 2,
-      "elapsed_s": 4.332
+      "elapsed_s": 4.121
     },
     {
       "name": "olybet",
@@ -293,7 +293,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.54
+      "elapsed_s": 0.351
     }
   ],
   "performance": {
