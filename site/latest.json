@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:16:24.616317+01:00",
+  "generated_at": "2026-12-11T00:22:24.735157+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -212,7 +212,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 18, champions league: 18",
       "events": 114,
-      "elapsed_s": 4.266
+      "elapsed_s": 4.387
     },
     {
       "name": "netbet",
@@ -220,7 +220,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 7.302
+      "elapsed_s": 6.578
     },
     {
       "name": "smarkets",
@@ -228,15 +228,15 @@
       "ok": true,
       "detail": "357 matchs listés sur 8 page(s), prix chargés après appariement",
       "events": 357,
-      "elapsed_s": 4.708
+      "elapsed_s": 4.576
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "23 matchs avec liquidité suffisante sur la page reçue",
-      "events": 23,
-      "elapsed_s": 0.702
+      "detail": "22 matchs avec liquidité suffisante sur la page reçue",
+      "events": 22,
+      "elapsed_s": 0.999
     },
     {
       "name": "pinnacle",
@@ -244,7 +244,7 @@
       "ok": true,
       "detail": "619 matchs nommés sur 72 h, prix après appariement",
       "events": 619,
-      "elapsed_s": 0.637
+      "elapsed_s": 0.612
     },
     {
       "name": "the-odds-api",
@@ -260,7 +260,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 7:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.797
+      "elapsed_s": 4.781
     },
     {
       "name": "olybet",
@@ -292,7 +292,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.467
+      "elapsed_s": 0.863
     }
   ],
   "performance": {
