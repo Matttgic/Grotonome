@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:07:04.827188+01:00",
+  "generated_at": "2026-12-10T08:13:04.192920+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -202,7 +202,7 @@
       "ok": true,
       "detail": "36 matchs de football avant-match dans la page publique",
       "events": 36,
-      "elapsed_s": 0.934
+      "elapsed_s": 0.945
     },
     {
       "name": "unibet",
@@ -218,7 +218,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 15, champions league: 0",
       "events": 93,
-      "elapsed_s": 3.79
+      "elapsed_s": 3.853
     },
     {
       "name": "netbet",
@@ -226,23 +226,23 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 5.634
+      "elapsed_s": 6.0
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "309 matchs listés sur 7 page(s), prix chargés après appariement",
-      "events": 309,
-      "elapsed_s": 5.252
+      "detail": "310 matchs listés sur 7 page(s), prix chargés après appariement",
+      "events": 310,
+      "elapsed_s": 3.831
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "8 matchs avec liquidité suffisante sur la page reçue",
-      "events": 8,
-      "elapsed_s": 0.937
+      "detail": "6 matchs avec liquidité suffisante sur la page reçue",
+      "events": 6,
+      "elapsed_s": 0.829
     },
     {
       "name": "pinnacle",
@@ -250,7 +250,7 @@
       "ok": true,
       "detail": "394 matchs nommés sur 72 h, prix après appariement",
       "events": 394,
-      "elapsed_s": 0.458
+      "elapsed_s": 0.367
     },
     {
       "name": "the-odds-api",
@@ -266,7 +266,7 @@
       "ok": true,
       "detail": "3 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 3,
-      "elapsed_s": 4.129
+      "elapsed_s": 4.145
     },
     {
       "name": "olybet",
@@ -298,7 +298,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.318
+      "elapsed_s": 0.293
     }
   ],
   "performance": {
