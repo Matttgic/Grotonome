@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:07:04.598216+01:00",
+  "generated_at": "2026-12-10T07:13:04.453121+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -49,6 +49,15 @@
       "surebet": false
     },
     {
+      "match": "Atletico Madrid – Valence",
+      "books": [
+        "winamax",
+        "netbet"
+      ],
+      "margin": 0.08986928104575154,
+      "surebet": false
+    },
+    {
       "match": "Auxerre – Toulouse",
       "books": [
         "pmu",
@@ -59,15 +68,6 @@
       "surebet": false
     },
     {
-      "match": "Atletico Madrid – Valence",
-      "books": [
-        "winamax",
-        "netbet"
-      ],
-      "margin": 0.09285714285714297,
-      "surebet": false
-    },
-    {
       "match": "Le Havre – Le Mans",
       "books": [
         "pmu",
@@ -75,6 +75,16 @@
         "betclic"
       ],
       "margin": 0.09351611791752101,
+      "surebet": false
+    },
+    {
+      "match": "Brest – Troyes",
+      "books": [
+        "winamax",
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.0966008024831555,
       "surebet": false
     },
     {
@@ -105,16 +115,6 @@
       "surebet": false
     },
     {
-      "match": "Brest – Troyes",
-      "books": [
-        "winamax",
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10360360360360366,
-      "surebet": false
-    },
-    {
       "match": "Nice – Lens",
       "books": [
         "pmu",
@@ -133,6 +133,15 @@
       "surebet": false
     },
     {
+      "match": "Real Sociedad – Getafe",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10826210826210825,
+      "surebet": false
+    },
+    {
       "match": "Rennes – AS Monaco",
       "books": [
         "pmu",
@@ -148,24 +157,6 @@
         "netbet"
       ],
       "margin": 0.11066981798689124,
-      "surebet": false
-    },
-    {
-      "match": "Real Sociedad – Getafe",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.11175616835994195,
-      "surebet": false
-    },
-    {
-      "match": "Hull City – Tottenham",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.1127455558668784,
       "surebet": false
     },
     {
@@ -194,6 +185,15 @@
       ],
       "margin": 0.11585557299843008,
       "surebet": false
+    },
+    {
+      "match": "Sunderland – Nottingham Forest",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.11621202190902769,
+      "surebet": false
     }
   ],
   "sources": [
@@ -219,7 +219,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 15, champions league: 0",
       "events": 93,
-      "elapsed_s": 3.809
+      "elapsed_s": 4.067
     },
     {
       "name": "netbet",
@@ -227,7 +227,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 6.25
+      "elapsed_s": 5.806
     },
     {
       "name": "smarkets",
@@ -235,15 +235,15 @@
       "ok": true,
       "detail": "308 matchs listés sur 7 page(s), prix chargés après appariement",
       "events": 308,
-      "elapsed_s": 3.794
+      "elapsed_s": 3.993
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "9 matchs avec liquidité suffisante sur la page reçue",
-      "events": 9,
-      "elapsed_s": 0.953
+      "detail": "6 matchs avec liquidité suffisante sur la page reçue",
+      "events": 6,
+      "elapsed_s": 1.037
     },
     {
       "name": "pinnacle",
@@ -251,7 +251,7 @@
       "ok": true,
       "detail": "381 matchs nommés sur 72 h, prix après appariement",
       "events": 381,
-      "elapsed_s": 0.373
+      "elapsed_s": 0.372
     },
     {
       "name": "the-odds-api",
@@ -267,7 +267,7 @@
       "ok": true,
       "detail": "3 matchs via SportyTrader, horloge 8:00:00. betclic.fr lui-même reste en 403.",
       "events": 3,
-      "elapsed_s": 4.162
+      "elapsed_s": 4.189
     },
     {
       "name": "olybet",
@@ -299,7 +299,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.299
+      "elapsed_s": 0.273
     }
   ],
   "performance": {
