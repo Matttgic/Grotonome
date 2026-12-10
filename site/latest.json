@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T09:37:04.697167+01:00",
+  "generated_at": "2026-12-10T09:38:46.094912+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 132,
+  "unmatched": 128,
   "unpriced": 28,
   "shopping": [
     {
@@ -202,7 +202,7 @@
       "ok": true,
       "detail": "34 matchs de football avant-match dans la page publique",
       "events": 34,
-      "elapsed_s": 0.967
+      "elapsed_s": 0.956
     },
     {
       "name": "unibet",
@@ -218,7 +218,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 15, champions league: 0",
       "events": 93,
-      "elapsed_s": 4.226
+      "elapsed_s": 4.219
     },
     {
       "name": "netbet",
@@ -226,7 +226,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 6.215
+      "elapsed_s": 4.447
     },
     {
       "name": "smarkets",
@@ -234,15 +234,15 @@
       "ok": true,
       "detail": "312 matchs listés sur 7 page(s), prix chargés après appariement",
       "events": 312,
-      "elapsed_s": 3.521
+      "elapsed_s": 3.962
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "5 matchs avec liquidité suffisante sur la page reçue",
-      "events": 5,
-      "elapsed_s": 0.831
+      "detail": "4 matchs avec liquidité suffisante sur la page reçue",
+      "events": 4,
+      "elapsed_s": 0.558
     },
     {
       "name": "pinnacle",
@@ -250,7 +250,7 @@
       "ok": true,
       "detail": "469 matchs nommés sur 72 h, prix après appariement",
       "events": 469,
-      "elapsed_s": 0.463
+      "elapsed_s": 0.61
     },
     {
       "name": "the-odds-api",
@@ -266,7 +266,7 @@
       "ok": true,
       "detail": "3 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
       "events": 3,
-      "elapsed_s": 4.118
+      "elapsed_s": 4.155
     },
     {
       "name": "olybet",
@@ -298,7 +298,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.775
+      "elapsed_s": 1.129
     }
   ],
   "performance": {
