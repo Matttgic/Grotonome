@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:01:20.606734+01:00",
+  "generated_at": "2026-12-11T13:07:21.018193+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -72,21 +72,30 @@
       "surebet": false
     },
     {
-      "match": "Sunderland – Nottingham Forest",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.10318385318385315,
-      "surebet": false
-    },
-    {
       "match": "Brest – Troyes",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.10362726195038552,
+      "surebet": false
+    },
+    {
+      "match": "Sunderland – Nottingham Forest",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10395763656633217,
+      "surebet": false
+    },
+    {
+      "match": "Udinese – Frosinone",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10463462114405497,
       "surebet": false
     },
     {
@@ -105,15 +114,6 @@
         "netbet"
       ],
       "margin": 0.10564272328978208,
-      "surebet": false
-    },
-    {
-      "match": "Udinese – Frosinone",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.1058444546709616,
       "surebet": false
     },
     {
@@ -180,12 +180,12 @@
       "surebet": false
     },
     {
-      "match": "Brighton – Everton",
+      "match": "Angers – Strasbourg",
       "books": [
         "pmu",
         "netbet"
       ],
-      "margin": 0.11000690131124902,
+      "margin": 0.11121829914035208,
       "surebet": false
     }
   ],
@@ -196,7 +196,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.329
+      "elapsed_s": 0.514
     },
     {
       "name": "unibet",
@@ -212,7 +212,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 9, premier league: 20, laliga: 20, serie a: 20, bundesliga: 18, champions league: 18",
       "events": 114,
-      "elapsed_s": 3.853
+      "elapsed_s": 3.866
     },
     {
       "name": "netbet",
@@ -220,31 +220,31 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 10 (page partielle), laliga: 10 (page partielle), serie a: 10 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 39,
-      "elapsed_s": 4.64
+      "elapsed_s": 5.03
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "394 matchs listés sur 8 page(s), prix chargés après appariement",
-      "events": 394,
-      "elapsed_s": 5.232
+      "detail": "390 matchs listés sur 8 page(s), prix chargés après appariement",
+      "events": 390,
+      "elapsed_s": 3.781
     },
     {
       "name": "matchbook",
       "kind": "sharp",
-      "ok": false,
-      "detail": "0 matchs avec liquidité suffisante sur la page reçue",
-      "events": 0,
-      "elapsed_s": 1.451
+      "ok": true,
+      "detail": "2 matchs avec liquidité suffisante sur la page reçue",
+      "events": 2,
+      "elapsed_s": 0.405
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "701 matchs nommés sur 72 h, prix après appariement",
-      "events": 701,
-      "elapsed_s": 0.594
+      "detail": "703 matchs nommés sur 72 h, prix après appariement",
+      "events": 703,
+      "elapsed_s": 0.58
     },
     {
       "name": "the-odds-api",
@@ -260,7 +260,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.159
+      "elapsed_s": 4.47
     },
     {
       "name": "olybet",
@@ -292,7 +292,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.304
+      "elapsed_s": 0.297
     }
   ],
   "performance": {
