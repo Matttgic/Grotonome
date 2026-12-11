@@ -28267,3 +28267,4 @@
 {"at": "2026-12-11T06:24:24.376291+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Brest", "away": "Troyes", "kickoff": "2026-12-12T19:45:00+00:00", "odds": [1.68, 3.6, 4.1], "probs": null}
 {"at": "2026-12-11T06:24:24.376291+00:00", "kind": "book", "source": "netbet", "competition": "premier league", "home": "Liverpool", "away": "Leeds", "kickoff": "2026-12-12T15:00:00+00:00", "odds": [1.7, 3.55, 3.95], "probs": null}
 {"at": "2026-12-11T06:24:24.376291+00:00", "kind": "sharp", "source": "matchbook", "competition": "", "home": "Mohammedan Dhaka", "away": "City Club", "kickoff": "2026-12-11T08:30:00+00:00", "odds": null, "probs": [0.6363635169879901, 0.2039963427645724, 0.15528312582466336]}
+{"at": "2026-12-11T06:30:24.839837+00:00", "kind": "book", "source": "betclic", "competition": "ligue 1", "home": "PSG", "away": "Paris FC", "kickoff": "2026-12-12T16:15:00+00:00", "odds": [1.38, 4.9, 6.25], "probs": null}
