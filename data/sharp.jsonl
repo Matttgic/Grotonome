@@ -1293,3 +1293,4 @@
 {"home": "Stade Lavallois", "away": "Dunkerque", "kickoff": "2026-12-11T19:00:00+00:00", "observed_at": "2026-12-11T18:55:45.305512+00:00", "fair_p": [0.3942357755308583, 0.2778891411095719, 0.32787508335956983], "sources": ["pinnacle"]}
 {"home": "Boulogne", "away": "Rodez", "kickoff": "2026-12-11T19:00:00+00:00", "observed_at": "2026-12-11T18:55:45.305512+00:00", "fair_p": [0.4268705218120093, 0.2797046635922447, 0.29342481459574593], "sources": ["matchbook", "smarkets", "pinnacle"]}
 {"home": "Nantes", "away": "Annecy FC", "kickoff": "2026-12-11T19:00:00+00:00", "observed_at": "2026-12-11T18:55:45.305512+00:00", "fair_p": [0.5964450623107095, 0.23931284444665113, 0.16424209324263941], "sources": ["smarkets"]}
+{"home": "Hamburger SV", "away": "FC Schalke 04", "kickoff": "2026-12-11T19:30:00+00:00", "observed_at": "2026-12-11T19:19:45.239854+00:00", "fair_p": [0.4394591755452981, 0.2694267556860881, 0.29111406876861384], "sources": ["matchbook", "pinnacle"]}
