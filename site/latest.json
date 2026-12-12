@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:21:06.225511+01:00",
+  "generated_at": "2026-12-12T06:27:06.163260+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -212,7 +212,7 @@
       "ok": true,
       "detail": "ligue 1: 8, ligue 2: 4, premier league: 20, laliga: 19, serie a: 19, bundesliga: 17, champions league: 18",
       "events": 105,
-      "elapsed_s": 4.001
+      "elapsed_s": 4.031
     },
     {
       "name": "netbet",
@@ -220,15 +220,15 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 10 (page partielle), laliga: 9 (page partielle), serie a: 9 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 36,
-      "elapsed_s": 4.799
+      "elapsed_s": 4.824
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "451 matchs listés sur 10 page(s), prix chargés après appariement",
-      "events": 451,
-      "elapsed_s": 5.618
+      "detail": "452 matchs listés sur 10 page(s), prix chargés après appariement",
+      "events": 452,
+      "elapsed_s": 4.817
     },
     {
       "name": "matchbook",
@@ -236,7 +236,7 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.693
+      "elapsed_s": 0.726
     },
     {
       "name": "pinnacle",
@@ -244,7 +244,7 @@
       "ok": true,
       "detail": "969 matchs nommés sur 72 h, prix après appariement",
       "events": 969,
-      "elapsed_s": 0.532
+      "elapsed_s": 0.596
     },
     {
       "name": "the-odds-api",
@@ -260,7 +260,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.9
+      "elapsed_s": 4.954
     },
     {
       "name": "olybet",
@@ -292,7 +292,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.533
+      "elapsed_s": 0.506
     }
   ],
   "performance": {
