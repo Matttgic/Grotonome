@@ -1,16 +1,33 @@
 {
-  "generated_at": "2026-12-12T16:48:39.174300+01:00",
+  "generated_at": "2026-12-12T16:50:11.052106+01:00",
   "devig": "power",
   "bankroll_eur": null,
-  "bets": [],
-  "skipped": [
+  "bets": [
     {
       "match": "PSG – Paris FC",
+      "competition": "ligue 1",
+      "selection": "Nul",
       "bookmaker": "betclic",
-      "reason": "cote Betclic figée, sharp bougé d'au moins 2 points"
+      "odds": 4.9,
+      "fair_p": 0.2126828150797121,
+      "ev": 0.04214579389058937,
+      "stake_fraction": 0.0027016534545249594,
+      "stake_eur": null,
+      "kickoff": "2026-12-12T17:15:00+01:00",
+      "devig": "power",
+      "overround": 0.061575490146918765,
+      "sharp_sources": [
+        "smarkets",
+        "pinnacle"
+      ],
+      "warnings": [
+        "cote relayée, à vérifier dans l'appli Betclic"
+      ],
+      "movement_at": null
     }
   ],
-  "unmatched": 75,
+  "skipped": [],
+  "unmatched": 80,
   "unpriced": 8,
   "shopping": [
     {
@@ -182,7 +199,7 @@
         "pmu",
         "netbet"
       ],
-      "margin": 0.10977161610072983,
+      "margin": 0.10617415602752844,
       "surebet": false
     },
     {
@@ -202,7 +219,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.204
+      "elapsed_s": 0.776
     },
     {
       "name": "unibet",
@@ -218,7 +235,7 @@
       "ok": true,
       "detail": "ligue 1: 8, ligue 2: 2, premier league: 17, laliga: 17, serie a: 18, bundesliga: 13, champions league: 18",
       "events": 93,
-      "elapsed_s": 4.114
+      "elapsed_s": 3.988
     },
     {
       "name": "netbet",
@@ -226,7 +243,7 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 7 (page partielle), laliga: 7 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 30,
-      "elapsed_s": 4.073
+      "elapsed_s": 4.784
     },
     {
       "name": "smarkets",
@@ -234,7 +251,7 @@
       "ok": true,
       "detail": "240 matchs listés sur 5 page(s), prix chargés après appariement",
       "events": 240,
-      "elapsed_s": 2.328
+      "elapsed_s": 2.431
     },
     {
       "name": "matchbook",
@@ -242,7 +259,7 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.669
+      "elapsed_s": 0.692
     },
     {
       "name": "pinnacle",
@@ -250,7 +267,7 @@
       "ok": true,
       "detail": "580 matchs nommés sur 72 h, prix après appariement",
       "events": 580,
-      "elapsed_s": 0.573
+      "elapsed_s": 0.525
     },
     {
       "name": "the-odds-api",
@@ -266,7 +283,7 @@
       "ok": true,
       "detail": "1 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
       "events": 1,
-      "elapsed_s": 4.358
+      "elapsed_s": 4.37
     },
     {
       "name": "olybet",
@@ -298,11 +315,11 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.441
+      "elapsed_s": 0.418
     }
   ],
   "performance": {
-    "n_bets": 5,
+    "n_bets": 6,
     "n_settled": 1,
     "n_with_clv": 5,
     "n_roi_matches": 1,
