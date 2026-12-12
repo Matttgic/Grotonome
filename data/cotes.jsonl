@@ -29022,3 +29022,6 @@
 {"at": "2026-12-12T06:33:45.056454+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Levante", "away": "Alaves", "kickoff": "2026-12-12T13:00:00+00:00", "odds": [2.6, 3.25, 2.37], "probs": null}
 {"at": "2026-12-12T06:33:45.056454+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Malaga", "away": "FC Barcelone", "kickoff": "2026-12-12T17:30:00+00:00", "odds": [13.0, 8.5, 1.12], "probs": null}
 {"at": "2026-12-12T06:33:45.056454+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Côme", "away": "Bologne", "kickoff": "2026-12-12T19:45:00+00:00", "odds": [1.53, 3.85, 5.4], "probs": null}
+{"at": "2026-12-12T06:45:44.743662+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Paris SG", "away": "Paris FC", "kickoff": "2026-12-12T16:15:00+00:00", "odds": [1.41, 4.8, 5.9], "probs": null}
+{"at": "2026-12-12T06:45:44.743662+00:00", "kind": "book", "source": "netbet", "competition": "premier league", "home": "Liverpool", "away": "Leeds", "kickoff": "2026-12-12T15:00:00+00:00", "odds": [1.88, 3.5, 3.55], "probs": null}
+{"at": "2026-12-12T06:45:44.743662+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Real Madrid", "away": "Osasuna", "kickoff": "2026-12-13T20:00:00+00:00", "odds": [1.08, 9.25, 16.0], "probs": null}
