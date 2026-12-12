@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:11:00.310593+01:00",
+  "generated_at": "2026-12-12T15:17:00.372759+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -53,21 +53,21 @@
       "surebet": false
     },
     {
+      "match": "Villarreal – Rayo Vallecano",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.08845911691440156,
+      "surebet": false
+    },
+    {
       "match": "Rennes – AS Monaco",
       "books": [
         "pmu",
         "netbet"
       ],
       "margin": 0.0898792837118827,
-      "surebet": false
-    },
-    {
-      "match": "Villarreal – Rayo Vallecano",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09229317871947762,
       "surebet": false
     },
     {
@@ -113,15 +113,6 @@
         "netbet"
       ],
       "margin": 0.09554256485202783,
-      "surebet": false
-    },
-    {
-      "match": "Fulham – Brentford",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09655880842321518,
       "surebet": false
     },
     {
@@ -186,6 +177,15 @@
       ],
       "margin": 0.09966777408637872,
       "surebet": false
+    },
+    {
+      "match": "Fulham – Brentford",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.10004151100041514,
+      "surebet": false
     }
   ],
   "sources": [
@@ -195,7 +195,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.701
+      "elapsed_s": 0.256
     },
     {
       "name": "unibet",
@@ -211,7 +211,7 @@
       "ok": true,
       "detail": "ligue 1: 8, ligue 2: 2, premier league: 20, laliga: 18, serie a: 18, bundesliga: 17, champions league: 18",
       "events": 101,
-      "elapsed_s": 4.078
+      "elapsed_s": 4.294
     },
     {
       "name": "netbet",
@@ -219,15 +219,15 @@
       "ok": true,
       "detail": "ligue 1: 8 (page partielle), premier league: 10 (page partielle), laliga: 8 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 34,
-      "elapsed_s": 5.318
+      "elapsed_s": 5.289
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "363 matchs listés sur 8 page(s), prix chargés après appariement",
-      "events": 363,
-      "elapsed_s": 4.008
+      "detail": "361 matchs listés sur 8 page(s), prix chargés après appariement",
+      "events": 361,
+      "elapsed_s": 4.901
     },
     {
       "name": "matchbook",
@@ -235,15 +235,15 @@
       "ok": false,
       "detail": "0 matchs avec liquidité suffisante sur la page reçue",
       "events": 0,
-      "elapsed_s": 0.737
+      "elapsed_s": 0.638
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "839 matchs nommés sur 72 h, prix après appariement",
-      "events": 839,
-      "elapsed_s": 0.586
+      "detail": "838 matchs nommés sur 72 h, prix après appariement",
+      "events": 838,
+      "elapsed_s": 0.602
     },
     {
       "name": "the-odds-api",
@@ -259,7 +259,7 @@
       "ok": false,
       "detail": "0 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
       "events": 0,
-      "elapsed_s": 4.967
+      "elapsed_s": 4.741
     },
     {
       "name": "olybet",
@@ -291,7 +291,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.586
+      "elapsed_s": 0.489
     }
   ],
   "performance": {
