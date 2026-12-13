@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:55:46.694854+01:00",
+  "generated_at": "2026-12-13T12:01:46.294708+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -202,7 +202,7 @@
       "ok": true,
       "detail": "ligue 1: 12, ligue 2: 1, premier league: 16, laliga: 15, serie a: 16, bundesliga: 12, champions league: 18",
       "events": 90,
-      "elapsed_s": 3.88
+      "elapsed_s": 3.905
     },
     {
       "name": "netbet",
@@ -210,31 +210,31 @@
       "ok": true,
       "detail": "ligue 1: 6 (page partielle), premier league: 8 (page partielle), laliga: 8 (page partielle), serie a: 6 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 28,
-      "elapsed_s": 4.094
+      "elapsed_s": 4.263
     },
     {
       "name": "smarkets",
       "kind": "sharp",
       "ok": true,
-      "detail": "253 matchs listés sur 6 page(s), prix chargés après appariement",
-      "events": 253,
-      "elapsed_s": 2.817
+      "detail": "239 matchs listés sur 5 page(s), prix chargés après appariement",
+      "events": 239,
+      "elapsed_s": 2.052
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.423
+      "detail": "7 matchs avec liquidité suffisante sur la page reçue",
+      "events": 7,
+      "elapsed_s": 0.454
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "667 matchs nommés sur 72 h, prix après appariement",
-      "events": 667,
-      "elapsed_s": 0.357
+      "detail": "583 matchs nommés sur 72 h, prix après appariement",
+      "events": 583,
+      "elapsed_s": 0.345
     },
     {
       "name": "the-odds-api",
@@ -250,7 +250,7 @@
       "ok": true,
       "detail": "2 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 2,
-      "elapsed_s": 4.326
+      "elapsed_s": 4.531
     },
     {
       "name": "olybet",
@@ -282,7 +282,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.301
+      "elapsed_s": 0.417
     }
   ],
   "performance": {
