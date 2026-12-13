@@ -1445,3 +1445,4 @@
 {"home": "Real Sociedad", "away": "Getafe", "kickoff": "2026-12-13T17:30:00+00:00", "observed_at": "2026-12-13T17:20:52.691438+00:00", "fair_p": [0.6028130221123895, 0.23683886374281188, 0.16034811414479871], "sources": ["smarkets", "pinnacle"]}
 {"home": "Real Sociedad", "away": "Getafe", "kickoff": "2026-12-13T17:35:00+00:00", "observed_at": "2026-12-13T17:26:52.657486+00:00", "fair_p": [0.5994008929880044, 0.23809771194334237, 0.16250139506865333], "sources": ["smarkets", "pinnacle"]}
 {"home": "Real Sociedad", "away": "Getafe", "kickoff": "2026-12-13T17:30:00+00:00", "observed_at": "2026-12-13T17:26:52.657486+00:00", "fair_p": [0.5994008929880044, 0.23809771194334237, 0.16250139506865333], "sources": ["smarkets", "pinnacle"]}
+{"home": "Real Sociedad", "away": "Getafe", "kickoff": "2026-12-13T17:40:00+00:00", "observed_at": "2026-12-13T17:32:53.074333+00:00", "fair_p": [0.606424110240904, 0.23619510260731638, 0.15738078715177953], "sources": ["smarkets"]}
