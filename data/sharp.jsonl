@@ -1439,3 +1439,4 @@
 {"home": "Parma", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "observed_at": "2026-12-13T16:53:31.315735+00:00", "fair_p": [0.16915803543125812, 0.2540442963617022, 0.5767976682070397], "sources": ["smarkets", "pinnacle"]}
 {"home": "Parma", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "observed_at": "2026-12-13T16:54:18.762204+00:00", "fair_p": [0.16915803543125812, 0.2540442963617022, 0.5767976682070397], "sources": ["smarkets", "pinnacle"]}
 {"home": "Parma", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "observed_at": "2026-12-13T16:55:05.154009+00:00", "fair_p": [0.16853747422841292, 0.254237424671923, 0.5772251010996641], "sources": ["smarkets", "pinnacle"]}
+{"home": "Parma", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "observed_at": "2026-12-13T16:55:53.457090+00:00", "fair_p": [0.16840109626672456, 0.25403144169615266, 0.5775674620371227], "sources": ["smarkets", "pinnacle"]}
