@@ -1434,3 +1434,4 @@
 {"home": "Coventry City", "away": "Aston Villa", "kickoff": "2026-12-13T16:30:00+00:00", "observed_at": "2026-12-13T16:26:22.557680+00:00", "fair_p": [0.2398673719713485, 0.2684922056156159, 0.4916404224130357], "sources": ["pinnacle"]}
 {"home": "Parma", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "observed_at": "2026-12-13T16:50:22.439092+00:00", "fair_p": [0.1688798795675241, 0.2536278287246125, 0.5774922917078634], "sources": ["smarkets", "pinnacle"]}
 {"home": "Parma", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "observed_at": "2026-12-13T16:51:11.955369+00:00", "fair_p": [0.1682609118199896, 0.25381970946949595, 0.5779193787105146], "sources": ["smarkets", "pinnacle"]}
+{"home": "Parma", "away": "Fiorentina", "kickoff": "2026-12-13T17:00:00+00:00", "observed_at": "2026-12-13T16:51:58.198087+00:00", "fair_p": [0.1682609118199896, 0.25381970946949595, 0.5779193787105146], "sources": ["smarkets", "pinnacle"]}
