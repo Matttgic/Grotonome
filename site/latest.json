@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:56:52.142005+01:00",
+  "generated_at": "2026-12-13T20:02:52.532945+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -14,15 +14,6 @@
         "netbet"
       ],
       "margin": 0.07404144146513603,
-      "surebet": false
-    },
-    {
-      "match": "Crystal Palace – Manchester United",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.09237130490007517,
       "surebet": false
     },
     {
@@ -133,7 +124,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.267
+      "elapsed_s": 0.253
     },
     {
       "name": "unibet",
@@ -147,17 +138,17 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 10, ligue 2: 1, premier league: 12, laliga: 12, serie a: 13, bundesliga: 9, champions league: 18",
-      "events": 75,
-      "elapsed_s": 3.881
+      "detail": "ligue 1: 10, ligue 2: 1, premier league: 11, laliga: 12, serie a: 13, bundesliga: 9, champions league: 18",
+      "events": 74,
+      "elapsed_s": 3.985
     },
     {
       "name": "netbet",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 4 (page partielle), premier league: 4 (page partielle), laliga: 5 (page partielle), serie a: 3 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
-      "events": 16,
-      "elapsed_s": 4.883
+      "detail": "ligue 1: 4 (page partielle), premier league: 3 (page partielle), laliga: 5 (page partielle), serie a: 3 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
+      "events": 15,
+      "elapsed_s": 4.833
     },
     {
       "name": "smarkets",
@@ -165,23 +156,23 @@
       "ok": true,
       "detail": "93 matchs listés sur 2 page(s), prix chargés après appariement",
       "events": 93,
-      "elapsed_s": 0.857
+      "elapsed_s": 0.932
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "10 matchs avec liquidité suffisante sur la page reçue",
-      "events": 10,
-      "elapsed_s": 0.755
+      "detail": "8 matchs avec liquidité suffisante sur la page reçue",
+      "events": 8,
+      "elapsed_s": 0.726
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "156 matchs nommés sur 72 h, prix après appariement",
-      "events": 156,
-      "elapsed_s": 0.29
+      "detail": "152 matchs nommés sur 72 h, prix après appariement",
+      "events": 152,
+      "elapsed_s": 0.343
     },
     {
       "name": "the-odds-api",
@@ -197,7 +188,7 @@
       "ok": true,
       "detail": "4 matchs via SportyTrader, horloge 6:00:00. betclic.fr lui-même reste en 403.",
       "events": 4,
-      "elapsed_s": 4.209
+      "elapsed_s": 4.566
     },
     {
       "name": "olybet",
@@ -229,7 +220,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.326
+      "elapsed_s": 0.285
     }
   ],
   "performance": {
