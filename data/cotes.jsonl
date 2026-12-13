@@ -29896,3 +29896,4 @@
 {"at": "2026-12-13T07:13:46.726861+00:00", "kind": "book", "source": "pmu", "competition": "premier league", "home": "Arsenal", "away": "Bournemouth", "kickoff": "2026-12-13T14:00:00+00:00", "odds": [1.54, 3.7, 5.1], "probs": null, "movement_at": "2026-12-13T07:10:15+00:00"}
 {"at": "2026-12-13T07:13:46.726861+00:00", "kind": "book", "source": "netbet", "competition": "premier league", "home": "Brighton", "away": "Everton", "kickoff": "2026-12-13T14:00:00+00:00", "odds": [1.68, 3.6, 4.4], "probs": null}
 {"at": "2026-12-13T07:13:46.726861+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Real Sociedad", "away": "Getafe", "kickoff": "2026-12-13T17:30:00+00:00", "odds": [1.48, 4.0, 5.8], "probs": null}
+{"at": "2026-12-13T07:19:46.076546+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Lazio Rome", "away": "AS Rome", "kickoff": "2026-12-13T11:30:00+00:00", "odds": [3.3, 3.45, 1.98], "probs": null}
