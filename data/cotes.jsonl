@@ -30675,3 +30675,4 @@
 {"at": "2026-12-14T07:27:51.494346+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "Espanyol Barcelone", "away": "Celta Vigo", "kickoff": "2026-12-14T20:00:00+00:00", "odds": [2.47, 3.0, 2.75], "probs": null}
 {"at": "2026-12-14T07:27:51.494346+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Sassuolo", "away": "Parme", "kickoff": "2026-12-19T14:00:00+00:00", "odds": [1.72, 3.5, 4.1], "probs": null}
 {"at": "2026-12-14T07:27:51.494346+00:00", "kind": "sharp", "source": "matchbook", "competition": "", "home": "PSIM Yogyakarta", "away": "Arema", "kickoff": "2026-12-14T08:30:00+00:00", "odds": null, "probs": [0.4902423747744258, 0.24562699501218618, 0.2615363642222255]}
+{"at": "2026-12-14T07:33:51.377792+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Torino", "away": "Cagliari", "kickoff": "2026-12-20T14:00:00+00:00", "odds": [1.99, 3.05, 3.55], "probs": null}
