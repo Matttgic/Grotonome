@@ -30682,3 +30682,4 @@
 {"at": "2026-12-14T07:45:51.392905+00:00", "kind": "book", "source": "netbet", "competition": "laliga", "home": "FC Barcelone", "away": "Real Sociedad", "kickoff": "2026-12-19T20:00:00+00:00", "odds": [1.07, 8.75, 14.5], "probs": null}
 {"at": "2026-12-14T07:45:51.392905+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Atalanta Bergame", "away": "Genoa", "kickoff": "2026-12-14T17:30:00+00:00", "odds": [1.73, 3.65, 4.0], "probs": null}
 {"at": "2026-12-14T07:51:51.663877+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Atalanta Bergame", "away": "Genoa", "kickoff": "2026-12-14T17:30:00+00:00", "odds": [1.75, 3.65, 3.95], "probs": null}
+{"at": "2026-12-14T07:54:51.493811+00:00", "kind": "sharp", "source": "matchbook", "competition": "", "home": "FC Van", "away": "Alashkert", "kickoff": "2026-12-14T10:30:00+00:00", "odds": null, "probs": [0.10783602436911882, 0.190630902927061, 0.7018318117933091]}
