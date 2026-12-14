@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T09:40:26.023444+01:00",
+  "generated_at": "2026-12-14T09:46:25.264412+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
   "skipped": [],
-  "unmatched": 117,
+  "unmatched": 120,
   "unpriced": 0,
   "shopping": [
     {
@@ -14,6 +14,15 @@
         "netbet"
       ],
       "margin": 0.08555010760322146,
+      "surebet": false
+    },
+    {
+      "match": "Hull City – Tottenham",
+      "books": [
+        "pmu",
+        "netbet"
+      ],
+      "margin": 0.09356819650937287,
       "surebet": false
     },
     {
@@ -33,15 +42,6 @@
         "netbet"
       ],
       "margin": 0.09627222982216144,
-      "surebet": false
-    },
-    {
-      "match": "Hull City – Tottenham",
-      "books": [
-        "pmu",
-        "netbet"
-      ],
-      "margin": 0.0967327534713982,
       "surebet": false
     },
     {
@@ -201,13 +201,13 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.296
+      "elapsed_s": 0.274
     },
     {
       "name": "unibet",
       "kind": "book",
       "ok": false,
-      "detail": "HTTP 403",
+      "detail": "recul jusqu'à 2026-12-14T10:40:26.023444+00:00 après HTTP 403",
       "events": 0,
       "elapsed_s": 0.0
     },
@@ -215,9 +215,9 @@
       "name": "pmu",
       "kind": "book",
       "ok": true,
-      "detail": "ligue 1: 9, ligue 2: 1, premier league: 11, laliga: 21, serie a: 12, bundesliga: 9, champions league: 18",
-      "events": 81,
-      "elapsed_s": 3.499
+      "detail": "ligue 1: 9, ligue 2: 1, premier league: 14, laliga: 21, serie a: 12, bundesliga: 9, champions league: 18",
+      "events": 84,
+      "elapsed_s": 3.632
     },
     {
       "name": "netbet",
@@ -225,7 +225,7 @@
       "ok": true,
       "detail": "ligue 1: 9 (page partielle), premier league: 9 (page partielle), laliga: 9 (page partielle), serie a: 8 (page partielle). Couverture limitée aux matchs présents dans le HTML.",
       "events": 35,
-      "elapsed_s": 4.833
+      "elapsed_s": 5.245
     },
     {
       "name": "smarkets",
@@ -233,15 +233,15 @@
       "ok": true,
       "detail": "111 matchs listés sur 3 page(s), prix chargés après appariement",
       "events": 111,
-      "elapsed_s": 1.221
+      "elapsed_s": 1.324
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "7 matchs avec liquidité suffisante sur la page reçue",
-      "events": 7,
-      "elapsed_s": 0.565
+      "detail": "8 matchs avec liquidité suffisante sur la page reçue",
+      "events": 8,
+      "elapsed_s": 0.472
     },
     {
       "name": "pinnacle",
@@ -249,7 +249,7 @@
       "ok": true,
       "detail": "193 matchs nommés sur 72 h, prix après appariement",
       "events": 193,
-      "elapsed_s": 0.267
+      "elapsed_s": 0.285
     },
     {
       "name": "the-odds-api",
@@ -265,31 +265,31 @@
       "ok": true,
       "detail": "6 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 6,
-      "elapsed_s": 3.721
+      "elapsed_s": 3.746
     },
     {
       "name": "olybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-12-14T10:40:26.023444+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.06
+      "elapsed_s": 0.0
     },
     {
       "name": "betsson",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, pas de contournement",
+      "detail": "recul jusqu'à 2026-12-14T10:40:26.023444+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.033
+      "elapsed_s": 0.0
     },
     {
       "name": "genybet",
       "kind": "probe",
       "ok": false,
-      "detail": "HTTP 403, accès refusé (géoblocage probable), pas de contournement",
+      "detail": "recul jusqu'à 2026-12-14T10:40:26.023444+00:00 après HTTP 403",
       "events": 0,
-      "elapsed_s": 0.496
+      "elapsed_s": 0.0
     },
     {
       "name": "vbet",
@@ -297,7 +297,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.477
+      "elapsed_s": 0.502
     }
   ],
   "performance": {
