@@ -31290,3 +31290,5 @@
 {"at": "2026-12-15T05:35:54.223589+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Lecce", "away": "Inter Milan", "kickoff": "2026-12-18T19:45:00+00:00", "odds": [8.0, 5.6, 1.24], "probs": null}
 {"at": "2026-12-15T05:53:54.486627+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Troyes", "away": "Rennes", "kickoff": "2027-01-02T20:00:00+00:00", "odds": [3.25, 3.4, 1.83], "probs": null}
 {"at": "2026-12-15T05:53:54.486627+00:00", "kind": "book", "source": "netbet", "competition": "serie a", "home": "Sassuolo", "away": "Parme", "kickoff": "2026-12-19T14:00:00+00:00", "odds": [1.73, 3.5, 4.0], "probs": null}
+{"at": "2026-12-15T05:59:54.864834+00:00", "kind": "book", "source": "netbet", "competition": "ligue 1", "home": "Lille", "away": "Strasbourg", "kickoff": "2027-01-03T16:15:00+00:00", "odds": [1.7, 3.35, 3.8], "probs": null}
+{"at": "2026-12-15T05:59:54.864834+00:00", "kind": "sharp", "source": "matchbook", "competition": "", "home": "Zamora CF", "away": "Real Betis", "kickoff": "2026-12-15T18:00:00+00:00", "odds": null, "probs": [0.11160350350465646, 0.18362489687573183, 0.706793143709411]}
