@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:37:40.763972+01:00",
+  "generated_at": "2026-12-16T05:43:40.445103+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -69,7 +69,7 @@
       "ok": false,
       "detail": "0 matchs de football avant-match dans la page publique",
       "events": 0,
-      "elapsed_s": 0.719
+      "elapsed_s": 0.597
     },
     {
       "name": "unibet",
@@ -85,7 +85,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 0, premier league: 20, laliga: 20, serie a: 20, bundesliga: 9, champions league: 18",
       "events": 96,
-      "elapsed_s": 4.278
+      "elapsed_s": 4.024
     },
     {
       "name": "netbet",
@@ -93,7 +93,7 @@
       "ok": false,
       "detail": "ligue 1: 0 (page partielle), premier league: 0 (page partielle), laliga: 0 (page partielle), serie a: 0 (page partielle)",
       "events": 0,
-      "elapsed_s": 6.937
+      "elapsed_s": 7.042
     },
     {
       "name": "smarkets",
@@ -101,15 +101,15 @@
       "ok": true,
       "detail": "130 matchs listés sur 3 page(s), prix chargés après appariement",
       "events": 130,
-      "elapsed_s": 1.326
+      "elapsed_s": 1.442
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "3 matchs avec liquidité suffisante sur la page reçue",
-      "events": 3,
-      "elapsed_s": 0.999
+      "detail": "6 matchs avec liquidité suffisante sur la page reçue",
+      "events": 6,
+      "elapsed_s": 0.942
     },
     {
       "name": "pinnacle",
@@ -117,7 +117,7 @@
       "ok": true,
       "detail": "217 matchs nommés sur 72 h, prix après appariement",
       "events": 217,
-      "elapsed_s": 0.348
+      "elapsed_s": 0.377
     },
     {
       "name": "the-odds-api",
@@ -133,7 +133,7 @@
       "ok": true,
       "detail": "6 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 6,
-      "elapsed_s": 4.197
+      "elapsed_s": 4.154
     },
     {
       "name": "olybet",
@@ -165,7 +165,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.427
+      "elapsed_s": 0.485
     }
   ],
   "performance": {
