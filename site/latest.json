@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:09:26.139024+01:00",
+  "generated_at": "2026-12-17T01:15:26.226572+01:00",
   "devig": "power",
   "bankroll_eur": null,
   "bets": [],
@@ -85,7 +85,7 @@
       "ok": true,
       "detail": "ligue 1: 9, ligue 2: 0, premier league: 20, laliga: 20, serie a: 20, bundesliga: 9, champions league: 18",
       "events": 96,
-      "elapsed_s": 4.074
+      "elapsed_s": 4.195
     },
     {
       "name": "netbet",
@@ -93,7 +93,7 @@
       "ok": false,
       "detail": "ligue 1: 0 (page partielle), premier league: 0 (page partielle), laliga: 0 (page partielle), serie a: 0 (page partielle)",
       "events": 0,
-      "elapsed_s": 7.165
+      "elapsed_s": 6.991
     },
     {
       "name": "smarkets",
@@ -101,22 +101,22 @@
       "ok": true,
       "detail": "254 matchs listés sur 6 page(s), prix chargés après appariement",
       "events": 254,
-      "elapsed_s": 3.035
+      "elapsed_s": 3.005
     },
     {
       "name": "matchbook",
       "kind": "sharp",
       "ok": true,
-      "detail": "6 matchs avec liquidité suffisante sur la page reçue",
-      "events": 6,
-      "elapsed_s": 0.933
+      "detail": "7 matchs avec liquidité suffisante sur la page reçue",
+      "events": 7,
+      "elapsed_s": 0.934
     },
     {
       "name": "pinnacle",
       "kind": "sharp",
       "ok": true,
-      "detail": "305 matchs nommés sur 72 h, prix après appariement",
-      "events": 305,
+      "detail": "306 matchs nommés sur 72 h, prix après appariement",
+      "events": 306,
       "elapsed_s": 0.409
     },
     {
@@ -133,7 +133,7 @@
       "ok": true,
       "detail": "6 matchs via SportyTrader, horloge 5:00:00. betclic.fr lui-même reste en 403.",
       "events": 6,
-      "elapsed_s": 4.162
+      "elapsed_s": 4.188
     },
     {
       "name": "olybet",
@@ -165,7 +165,7 @@
       "ok": false,
       "detail": "page ouverte mais aucune cote structurée branchée",
       "events": 0,
-      "elapsed_s": 0.402
+      "elapsed_s": 0.351
     }
   ],
   "performance": {
