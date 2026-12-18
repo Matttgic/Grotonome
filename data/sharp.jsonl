@@ -1482,3 +1482,4 @@
 {"home": "Frosinone", "away": "Lazio", "kickoff": "2026-12-18T17:35:00+00:00", "observed_at": "2026-12-18T17:30:11.696005+00:00", "fair_p": [0.3174706323419146, 0.24398900274931268, 0.4385403649087728], "sources": ["smarkets"]}
 {"home": "Bayern Munich", "away": "Werder Bremen", "kickoff": "2026-12-18T19:30:00+00:00", "observed_at": "2026-12-18T19:18:11.999889+00:00", "fair_p": [0.7754538029436254, 0.13281198457709664, 0.09173421247927797], "sources": ["pinnacle"]}
 {"home": "Bayern Munich", "away": "Werder Bremen", "kickoff": "2026-12-18T19:30:00+00:00", "observed_at": "2026-12-18T19:24:11.519650+00:00", "fair_p": [0.7822888134362816, 0.1294854273805082, 0.08822575918321017], "sources": ["smarkets", "pinnacle"]}
+{"home": "Bayern Munich", "away": "Werder Bremen", "kickoff": "2026-12-18T19:40:00+00:00", "observed_at": "2026-12-18T19:30:11.991427+00:00", "fair_p": [0.7880653328699797, 0.1273891674527131, 0.08454549967730726], "sources": ["smarkets"]}
