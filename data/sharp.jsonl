@@ -1512,3 +1512,4 @@
 {"home": "Bournemouth", "away": "Coventry City", "kickoff": "2026-12-19T15:05:00+00:00", "observed_at": "2026-12-19T14:58:54.662895+00:00", "fair_p": [0.6966555523757073, 0.1862693473537479, 0.11707510027054491], "sources": ["pinnacle"]}
 {"home": "Valencia", "away": "Espanyol", "kickoff": "2026-12-19T15:15:00+00:00", "observed_at": "2026-12-19T15:04:54.204486+00:00", "fair_p": [0.42797075289737285, 0.3003468120159836, 0.27168243508664347], "sources": ["smarkets", "pinnacle"]}
 {"home": "Valencia", "away": "Espanyol", "kickoff": "2026-12-19T15:15:00+00:00", "observed_at": "2026-12-19T15:10:55.013211+00:00", "fair_p": [0.4265312263855471, 0.30336252558788446, 0.2701062480265685], "sources": ["smarkets", "pinnacle"]}
+{"home": "Valencia", "away": "Espanyol", "kickoff": "2026-12-19T15:25:00+00:00", "observed_at": "2026-12-19T15:16:54.426659+00:00", "fair_p": [0.42156520001997705, 0.3027518353893023, 0.2756829645907207], "sources": ["smarkets"]}
