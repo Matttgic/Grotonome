@@ -1510,3 +1510,4 @@
 {"home": "Manchester City", "away": "Hull City", "kickoff": "2026-12-19T15:05:00+00:00", "observed_at": "2026-12-19T14:58:54.662895+00:00", "fair_p": [0.8182476139616687, 0.11267803356739339, 0.06907435247093797], "sources": ["pinnacle"]}
 {"home": "Leeds United", "away": "Fulham", "kickoff": "2026-12-19T15:05:00+00:00", "observed_at": "2026-12-19T14:58:54.662895+00:00", "fair_p": [0.510698744502522, 0.28863897482993545, 0.2006622806675426], "sources": ["pinnacle"]}
 {"home": "Bournemouth", "away": "Coventry City", "kickoff": "2026-12-19T15:05:00+00:00", "observed_at": "2026-12-19T14:58:54.662895+00:00", "fair_p": [0.6966555523757073, 0.1862693473537479, 0.11707510027054491], "sources": ["pinnacle"]}
+{"home": "Valencia", "away": "Espanyol", "kickoff": "2026-12-19T15:15:00+00:00", "observed_at": "2026-12-19T15:04:54.204486+00:00", "fair_p": [0.42797075289737285, 0.3003468120159836, 0.27168243508664347], "sources": ["smarkets", "pinnacle"]}
